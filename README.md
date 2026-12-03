@@ -2,6 +2,8 @@
 
 Predicting which new AutoInland vehicle insurance policies will lead to a claim within three months of the policy start date.
 
+**Live app: [autoinland-claim-predictor-claude.streamlit.app](https://autoinland-claim-predictor-claude.streamlit.app)**
+
 ## About the Project
 
 AutoInland is a vehicle insurer in Nigeria. A claim in the first 90 days of a policy is especially costly because it arrives before the insurer has earned most of the premium. This project builds an end-to-end machine learning solution that uses only the information known when a policy is written to estimate the probability of an early claim. Underwriters can use it to decide which policies to review, inspect or price differently.
