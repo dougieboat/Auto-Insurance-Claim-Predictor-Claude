@@ -5,7 +5,7 @@ from imblearn.over_sampling import SMOTE
 from imblearn.pipeline import Pipeline as ImbPipeline
 from lightgbm import LGBMClassifier
 from sklearn.compose import ColumnTransformer
-from sklearn.ensemble import RandomForestClassifier
+from sklearn.ensemble import HistGradientBoostingClassifier, RandomForestClassifier
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
@@ -13,14 +13,20 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from xgboost import XGBClassifier
 
 from src.cleaning import PolicyCleaner
-from src.config import AGE_FEATURES, CATEGORICAL_FEATURES, NUMERIC_FEATURES, RANDOM_STATE
+from src.config import (AGE_FEATURES, BASE_NUMERIC_FEATURES, CATEGORICAL_FEATURES, MONTH_FEATURE,
+                        RANDOM_STATE)
 from src.features import CatBoostCategoricalClassifier, SegmentAgeImputer
 
 # Ratio of non-claims to claims in Train.csv (~7.3 : 1), used for cost-sensitive weighting.
 NEGATIVE_TO_POSITIVE = 7.3
 
 
-def build_preprocessor(native_categories=False, min_frequency=20):
+def numeric_features(include_month=True):
+    """Numeric model inputs; the start month is optional (see the out-of-time check)."""
+    return BASE_NUMERIC_FEATURES + ([MONTH_FEATURE] if include_month else [])
+
+
+def build_preprocessor(native_categories=False, min_frequency=20, include_month=True):
     """ColumnTransformer that imputes, scales and encodes cleaned policy columns.
 
     native_categories=True keeps categories as text (for CatBoost, which encodes
@@ -48,7 +54,7 @@ def build_preprocessor(native_categories=False, min_frequency=20):
     return ColumnTransformer(
         [
             ("age", age, AGE_FEATURES),
-            ("num", numeric, NUMERIC_FEATURES),
+            ("num", numeric, numeric_features(include_month)),
             ("cat", categorical, CATEGORICAL_FEATURES),
         ],
         verbose_feature_names_out=False,
@@ -64,6 +70,11 @@ def build_model(name, weighted=False):
         return RandomForestClassifier(n_estimators=300, min_samples_leaf=5, n_jobs=-1,
                                       class_weight="balanced" if weighted else None,
                                       random_state=RANDOM_STATE)
+    if name == "HistGradientBoosting":
+        return HistGradientBoostingClassifier(max_iter=300, learning_rate=0.05, max_leaf_nodes=31,
+                                              l2_regularization=1.0,
+                                              class_weight="balanced" if weighted else None,
+                                              random_state=RANDOM_STATE)
     if name == "XGBoost":
         return XGBClassifier(n_estimators=300, learning_rate=0.05, max_depth=4, subsample=0.9,
                              colsample_bytree=0.8, eval_metric="logloss", n_jobs=-1,
@@ -82,7 +93,7 @@ def build_model(name, weighted=False):
     raise ValueError(f"Unknown model: {name}")
 
 
-def build_pipeline(model_name, strategy, lookup, model=None):
+def build_pipeline(model_name, strategy, lookup, model=None, include_month=True):
     """Full pipeline: raw policy rows -> cleaning -> preprocessing -> (resampling) -> model.
 
     strategy is one of 'none', 'weighted', 'smote', 'smoteenn'. Resampling sits
@@ -94,7 +105,7 @@ def build_pipeline(model_name, strategy, lookup, model=None):
         model = build_model(model_name, weighted=(strategy == "weighted"))
     steps = [
         ("clean", PolicyCleaner(lookup=lookup)),
-        ("prep", build_preprocessor(native_categories=native)),
+        ("prep", build_preprocessor(native_categories=native, include_month=include_month)),
     ]
     if strategy == "smote":
         steps.append(("resample", SMOTE(random_state=RANDOM_STATE)))

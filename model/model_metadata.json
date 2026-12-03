@@ -1,32 +1,182 @@
 {
-  "model": "LightGBM",
-  "imbalance_strategy": "weighted",
+  "model": "HistGradientBoosting",
+  "imbalance_strategy": "none",
   "best_params": {
-    "subsample": 0.9,
-    "reg_lambda": 5,
-    "num_leaves": 63,
-    "n_estimators": 200,
-    "min_child_samples": 10,
-    "learning_rate": 0.03,
-    "colsample_bytree": 1.0
+    "min_samples_leaf": 10,
+    "max_leaf_nodes": 63,
+    "max_iter": 500,
+    "learning_rate": 0.05,
+    "l2_regularization": 5
   },
-  "calibration": "isotonic, 5-fold",
-  "threshold": 0.2036,
-  "threshold_rule": "maximise out-of-fold F1 on the training set",
-  "cv_pr_auc_tuned": 0.3679,
+  "include_month": true,
+  "calibration": "sigmoid",
+  "threshold": 0.1851,
+  "thresholds": {
+    "Balanced (F1-optimal)": 0.1851,
+    "High coverage (cost 10:1)": 0.0685,
+    "Default 0.5": 0.5
+  },
+  "low_risk_cutoff": 0.05,
+  "cv_pr_auc_tuned": 0.4001,
   "holdout_metrics": {
-    "ROC-AUC": 0.8237,
-    "PR-AUC": 0.352,
-    "F1-score": 0.4141,
-    "Recall": 0.6254,
-    "Precision": 0.3095,
-    "False Positive Rate": 0.1911,
-    "Brier score": 0.0897
+    "ROC-AUC": 0.8328,
+    "PR-AUC": 0.4112,
+    "F1-score": 0.4313,
+    "Recall": 0.7113,
+    "Precision": 0.3094,
+    "False positive rate": 0.2175,
+    "Brier score": 0.0868,
+    "ECE": 0.01
   },
-  "training_rows": 9663,
-  "holdout_rows": 2416,
-  "claim_rate_train": 0.1205,
+  "holdout_operating_points": {
+    "Balanced (F1-optimal)": {
+      "Threshold": 0.1851,
+      "Share flagged": 0.277,
+      "Recall": 0.7113,
+      "Precision": 0.3094,
+      "False positive rate": 0.2175,
+      "F1-score": 0.4312,
+      "Claims caught": 207.0,
+      "Claims missed": 84.0,
+      "False alarms": 462.0
+    },
+    "High coverage (cost 10:1)": {
+      "Threshold": 0.0685,
+      "Share flagged": 0.5168,
+      "Recall": 0.9313,
+      "Precision": 0.2171,
+      "False positive rate": 0.46,
+      "F1-score": 0.3522,
+      "Claims caught": 271.0,
+      "Claims missed": 20.0,
+      "False alarms": 977.0
+    },
+    "Default 0.5": {
+      "Threshold": 0.5,
+      "Share flagged": 0.0257,
+      "Recall": 0.1271,
+      "Precision": 0.5968,
+      "False positive rate": 0.0118,
+      "F1-score": 0.2096,
+      "Claims caught": 37.0,
+      "Claims missed": 254.0,
+      "False alarms": 25.0
+    }
+  },
+  "holdout_lift": [
+    {
+      "policies": 242.0,
+      "claims": 101.0,
+      "actual_rate": 0.4174,
+      "predicted_rate": 0.4475,
+      "lift": 3.4636,
+      "cumulative_share_of_claims": 0.3471,
+      "cumulative_share_of_policies": 0.1002,
+      "decile": 1
+    },
+    {
+      "policies": 241.0,
+      "claims": 62.0,
+      "actual_rate": 0.2573,
+      "predicted_rate": 0.2813,
+      "lift": 2.135,
+      "cumulative_share_of_claims": 0.5601,
+      "cumulative_share_of_policies": 0.2,
+      "decile": 2
+    },
+    {
+      "policies": 242.0,
+      "claims": 54.0,
+      "actual_rate": 0.2231,
+      "predicted_rate": 0.2037,
+      "lift": 1.8518,
+      "cumulative_share_of_claims": 0.7457,
+      "cumulative_share_of_policies": 0.3002,
+      "decile": 3
+    },
+    {
+      "policies": 241.0,
+      "claims": 30.0,
+      "actual_rate": 0.1245,
+      "predicted_rate": 0.1439,
+      "lift": 1.0331,
+      "cumulative_share_of_claims": 0.8488,
+      "cumulative_share_of_policies": 0.4,
+      "decile": 4
+    },
+    {
+      "policies": 242.0,
+      "claims": 20.0,
+      "actual_rate": 0.0826,
+      "predicted_rate": 0.0949,
+      "lift": 0.6859,
+      "cumulative_share_of_claims": 0.9175,
+      "cumulative_share_of_policies": 0.5002,
+      "decile": 5
+    },
+    {
+      "policies": 241.0,
+      "claims": 14.0,
+      "actual_rate": 0.0581,
+      "predicted_rate": 0.0567,
+      "lift": 0.4821,
+      "cumulative_share_of_claims": 0.9656,
+      "cumulative_share_of_policies": 0.6,
+      "decile": 6
+    },
+    {
+      "policies": 241.0,
+      "claims": 7.0,
+      "actual_rate": 0.029,
+      "predicted_rate": 0.03,
+      "lift": 0.241,
+      "cumulative_share_of_claims": 0.9897,
+      "cumulative_share_of_policies": 0.6998,
+      "decile": 7
+    },
+    {
+      "policies": 242.0,
+      "claims": 2.0,
+      "actual_rate": 0.0083,
+      "predicted_rate": 0.0152,
+      "lift": 0.0686,
+      "cumulative_share_of_claims": 0.9966,
+      "cumulative_share_of_policies": 0.8,
+      "decile": 8
+    },
+    {
+      "policies": 241.0,
+      "claims": 1.0,
+      "actual_rate": 0.0041,
+      "predicted_rate": 0.0082,
+      "lift": 0.0344,
+      "cumulative_share_of_claims": 1.0,
+      "cumulative_share_of_policies": 0.8998,
+      "decile": 9
+    },
+    {
+      "policies": 242.0,
+      "claims": 0.0,
+      "actual_rate": 0.0,
+      "predicted_rate": 0.005,
+      "lift": 0.0,
+      "cumulative_share_of_claims": 1.0,
+      "cumulative_share_of_policies": 1.0,
+      "decile": 10
+    }
+  ],
+  "holdout_volume": {
+    "actual": 291,
+    "expected": 310.8,
+    "low_95": 281.6,
+    "high_95": 339.9
+  },
+  "training_rows": 9664,
+  "holdout_rows": 2415,
+  "claim_rate_train": 0.1204,
+  "split": "group-aware stratified 80/20 (identical profiles kept together)",
   "scikit_learn_version": "1.9.1",
+  "app_url": "https://auto-insurance-claim-predictor.streamlit.app",
   "input_options": {
     "Gender": [
       "Entity",
@@ -55,6 +205,7 @@
       "Motorcycle",
       "Pick Up",
       "Pick Up > 3 Tons",
+      "Placeholder Entry",
       "Saloon",
       "Station 4 Wheel",
       "Tipper Truck",
@@ -109,6 +260,7 @@
       "Nissan",
       "Opel",
       "Peugeot",
+      "Placeholder Entry",
       "Pontiac",
       "Porsche",
       "Raston",
@@ -159,6 +311,7 @@
       "Red & Blue",
       "Red & White",
       "Red & Yellow",
+      "Schedule Attached",
       "Silver",
       "White",
       "White & Blue",
@@ -398,5 +551,277 @@
       "Taraba State"
     ]
   },
-  "app_url": "https://autoinland-claim-predictor-claude.streamlit.app"
+  "state_lga": {
+    "Abia State": [
+      "Aba North",
+      "Aba South",
+      "Umuahia",
+      "Umuahia South"
+    ],
+    "Akwa Ibom State": [
+      "Akwa Ibom",
+      "Eket",
+      "Essien Udim",
+      "Ikot Ekpene",
+      "Nsit Ubium",
+      "Uyo"
+    ],
+    "Anambra State": [
+      "Anambra East",
+      "Awka",
+      "Awka North",
+      "Awka South",
+      "Idemili North",
+      "Nnewi North",
+      "Nnewi South",
+      "Onitsha North",
+      "Onitsha South",
+      "Oyi"
+    ],
+    "Bauchi State": [
+      "Bauchi",
+      "Katagum"
+    ],
+    "Bayelsa State": [
+      "Ekeremor",
+      "Yenagoa"
+    ],
+    "Benue State": [
+      "Irepodun",
+      "Ogudu",
+      "Olamabolo",
+      "Oturkpo"
+    ],
+    "Cross River State": [
+      "Bekwarra",
+      "Biase",
+      "Calabar",
+      "Calabar Municipal"
+    ],
+    "Delta State": [
+      "Aniocha South",
+      "Asaba",
+      "Ethiope East",
+      "Ika South",
+      "Isoko North",
+      "Isoko South",
+      "Ndokwa East",
+      "Okpe",
+      "Oshimili North",
+      "Sapele",
+      "Udu",
+      "Ughelli North",
+      "Uvwie",
+      "Warri North",
+      "Warri South",
+      "Warri South West"
+    ],
+    "Ebonyi State": [
+      "Abakaliki",
+      "Ohaukwu"
+    ],
+    "Edo State": [
+      "Akoko Edo",
+      "Benin",
+      "Egor",
+      "Esan Central",
+      "Esan West",
+      "Etsako West",
+      "Ikpoba Okha",
+      "Oredo",
+      "Ovia South West"
+    ],
+    "Ekiti State": [
+      "Ado Ekiti",
+      "Ekiti",
+      "Ekiti East",
+      "Ekiti South West"
+    ],
+    "Enugu State": [
+      "Enugu East",
+      "Enugu North",
+      "Enugu South",
+      "Udi"
+    ],
+    "Federal Capital Territory": [
+      "Abuja",
+      "Abuja Municipal Area Council",
+      "Bwari",
+      "Garki",
+      "Kuje"
+    ],
+    "Gombe State": [
+      "Gombe"
+    ],
+    "Imo State": [
+      "Aboh Mbaise",
+      "Njaba",
+      "Nwangele",
+      "Oguta",
+      "Orsu",
+      "Owerri",
+      "Owerri Municipal",
+      "Owerri North",
+      "Owerri West"
+    ],
+    "Kaduna State": [
+      "Kaduna",
+      "Kaduna North",
+      "Kaduna South",
+      "Zaria"
+    ],
+    "Kano State": [
+      "Garko",
+      "Kano",
+      "Kano Municipal",
+      "Kumbotso",
+      "Rogo"
+    ],
+    "Katsina State": [
+      "Jibia"
+    ],
+    "Kebbi State": [
+      "Argungu"
+    ],
+    "Kogi State": [
+      "Lokoja"
+    ],
+    "Kwara State": [
+      "Asa",
+      "Ilorin",
+      "Ilorin East",
+      "Ilorin West"
+    ],
+    "Lagos State": [
+      "Agege",
+      "Aguda",
+      "Ajeromi Ifelodun",
+      "Alimosho",
+      "Amuwo Odofin",
+      "Apapa",
+      "Badagry",
+      "Epe",
+      "Eti Osa",
+      "Iba",
+      "Ibeju Lekki",
+      "Ifako Ijaiye",
+      "Ikeja",
+      "Ikeja G R A",
+      "Ikorodu",
+      "Kosofe",
+      "Lagos",
+      "Lagos Island",
+      "Lagos Mainland",
+      "Mushin",
+      "Ojo",
+      "Orile Iganmu",
+      "Oshodi Isolo",
+      "Shomolu",
+      "Surulere"
+    ],
+    "Nasarawa State": [
+      "Karu",
+      "Keffi"
+    ],
+    "Niger State": [
+      "Bida",
+      "Bosso",
+      "Chanchaga",
+      "Katcha",
+      "Minna",
+      "Niger State"
+    ],
+    "Ogun State": [
+      "Abeokuta",
+      "Abeokuta North",
+      "Abeokuta South",
+      "Ado Odo Ota",
+      "Ifo",
+      "Ijebu East",
+      "Ijebu North",
+      "Ijebu Ode",
+      "Ikenne",
+      "Obafemi Owode",
+      "Ogun",
+      "Ogun Waterside",
+      "Shagamu"
+    ],
+    "Ondo State": [
+      "Akoko North West",
+      "Akure",
+      "Akure North",
+      "Akure South",
+      "Idanre",
+      "Ile Oluji Okeigbo",
+      "Ondo",
+      "Ondo West"
+    ],
+    "Osun State": [
+      "Ife Central",
+      "Ife North",
+      "Ilesa East",
+      "Ilesa West",
+      "Iwo",
+      "Orolu",
+      "Osogbo"
+    ],
+    "Oyo State": [
+      "Akinyele",
+      "Egbeda",
+      "Ibadan North",
+      "Ibadan North East",
+      "Ibadan North West",
+      "Ibadan South East",
+      "Ibadan South West",
+      "Ibadancentral",
+      "Ibarapa Central",
+      "Ido",
+      "Kajola",
+      "Lagelu",
+      "Ogbomosho South",
+      "Olorunsogo",
+      "Oluyole",
+      "Oyo",
+      "Oyo East",
+      "Oyo West"
+    ],
+    "Plateau State": [
+      "Jos North",
+      "Jos South",
+      "Qua An Pan"
+    ],
+    "Rivers State": [
+      "Akuku Toru",
+      "Asari Toru",
+      "Bonny",
+      "Eleme",
+      "Ikwerre",
+      "Obio Akpor",
+      "Ogba Egbema Ndoni",
+      "Okrika",
+      "Port Harcourt",
+      "Rivers",
+      "Tai"
+    ],
+    "Sokoto State": [
+      "Goronyo"
+    ],
+    "Taraba State": [
+      "Yorro"
+    ]
+  },
+  "typical_policy": {
+    "Gender": "Male",
+    "Age": 41.0,
+    "No_Pol": 1.0,
+    "Car_Category": "Saloon",
+    "Subject_Car_Colour": "Black",
+    "Subject_Car_Make": "Toyota",
+    "LGA_Name": "Eti Osa",
+    "State": "Lagos State",
+    "ProductName": "Car Classic",
+    "Age_Status": "Valid",
+    "Policy_Duration_Days": 364.0,
+    "Policy_Start_Month": 6.0
+  }
 }

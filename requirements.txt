@@ -1,5 +1,6 @@
 # Runtime (Streamlit app and saved pipeline). Versions match those used to train the model.
 streamlit==1.68.0
+altair==6.3.0
 pandas==3.1.2
 numpy==2.5.5
 scipy==1.18.1
@@ -19,3 +20,4 @@ nbformat==5.11.1
 nbconvert==7.17.2
 pytest==9.2.0
 python-pptx==1.0.2
+reportlab==5.1.3

@@ -1,8 +1,10 @@
 """Reproducible command-line training script.
 
-Re-trains the final pipeline chosen in the notebook (model, imbalance strategy and
-tuned hyperparameters are read from model/model_metadata.json), using data loaded
-straight from this repository's GitHub raw URLs, and saves it to model/.
+Re-trains the final pipeline chosen in the notebook. The model, imbalance strategy,
+tuned hyperparameters, whether the start month is used, and the calibration method
+are read from model/model_metadata.json. Data is loaded straight from this
+repository's GitHub raw URLs, split with the same group-aware 80/20 split as the
+notebook (identical policies kept together), and the result is saved to model/.
 
 Usage (from the repository root):
     python -m src.train
@@ -12,14 +14,12 @@ import json
 from pathlib import Path
 
 import joblib
-import numpy as np
 import pandas as pd
-from sklearn.calibration import CalibratedClassifierCV
-from sklearn.metrics import average_precision_score, f1_score, precision_recall_curve, roc_auc_score
-from sklearn.model_selection import StratifiedKFold, cross_val_predict, train_test_split
 
-from src.cleaning import build_location_lookup
+from src.cleaning import build_location_lookup, profile_key
 from src.config import RANDOM_STATE, STATES_URL, TARGET, TEST_SIZE, TRAIN_URL
+from src.evaluation import (cost_threshold, crossfit_calibrated, f1_threshold, fit_calibrated_model,
+                            group_cv, group_holdout_split, probability_report)
 from src.pipeline import build_pipeline
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -32,27 +32,31 @@ def main():
     train_raw = pd.read_csv(TRAIN_URL)
     lookup = build_location_lookup(pd.read_csv(STATES_URL))
     X, y = train_raw.drop(columns=TARGET), train_raw[TARGET]
-    X_train, X_test, y_train, y_test = train_test_split(
-        X, y, test_size=TEST_SIZE, stratify=y, random_state=RANDOM_STATE)
+    X_train, X_test, y_train, y_test, groups_train = group_holdout_split(
+        X, y, profile_key(X), TEST_SIZE, RANDOM_STATE)
 
-    pipeline = build_pipeline(meta["model"], meta["imbalance_strategy"], lookup)
+    pipeline = build_pipeline(meta["model"], meta["imbalance_strategy"], lookup,
+                              include_month=meta.get("include_month", True))
     pipeline.set_params(**{f"model__{k}": v for k, v in meta["best_params"].items()})
-    calibrated = CalibratedClassifierCV(pipeline, method="isotonic", cv=5)
 
-    # Threshold chosen on out-of-fold training predictions only.
-    cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=RANDOM_STATE)
-    oof = cross_val_predict(calibrated, X_train, y_train, cv=cv, method="predict_proba")[:, 1]
-    precision, recall, thresholds = precision_recall_curve(y_train, oof)
-    f1 = 2 * precision[:-1] * recall[:-1] / np.clip(precision[:-1] + recall[:-1], 1e-9, None)
-    threshold = float(thresholds[int(np.nanargmax(f1))])
+    cv = group_cv()
+    model, raw_oof = fit_calibrated_model(pipeline, X_train, y_train, groups_train, meta["calibration"], cv)
 
-    calibrated.fit(X_train, y_train)
-    proba = calibrated.predict_proba(X_test)[:, 1]
-    print(f"Holdout ROC-AUC {roc_auc_score(y_test, proba):.4f} | PR-AUC {average_precision_score(y_test, proba):.4f} "
-          f"| F1 {f1_score(y_test, proba >= threshold):.4f} at threshold {threshold:.3f}")
+    # Cut-offs chosen on cross-fitted, calibrated out-of-fold training predictions only.
+    oof = crossfit_calibrated(raw_oof, y_train, groups_train, meta["calibration"], cv)
+    thresholds = {
+        "Balanced (F1-optimal)": f1_threshold(y_train, oof),
+        "High coverage (cost 10:1)": cost_threshold(y_train, oof, fn_cost=10, fp_cost=1),
+        "Default 0.5": 0.5,
+    }
 
-    joblib.dump(calibrated, ROOT / "model" / "claim_model.joblib", compress=3)
-    meta["threshold"] = round(threshold, 4)
+    report = probability_report(y_test, model.predict_proba(X_test)[:, 1])
+    print("Holdout: " + " | ".join(f"{k} {v:.4f}" for k, v in report.items()))
+    print("Cut-offs: " + ", ".join(f"{k} {v:.3f}" for k, v in thresholds.items()))
+
+    joblib.dump(model, ROOT / "model" / "claim_model.joblib", compress=3)
+    meta["thresholds"] = {k: round(float(v), 4) for k, v in thresholds.items()}
+    meta["threshold"] = meta["thresholds"]["Balanced (F1-optimal)"]
     meta_path.write_text(json.dumps(meta, indent=2))
     print("Saved model/claim_model.joblib")
 

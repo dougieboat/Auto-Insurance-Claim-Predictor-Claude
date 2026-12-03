@@ -1,29 +1,124 @@
 {
-  "product_points": [
-    "Muuve: 69.9% claim early (93 policies).",
-    "CVTP 25.6% and Car Plus 21.2%: twice the 12% average.",
-    "CarSafe: only 0.4% of 3,774 claim early.",
-    "Mini buses, pick-ups and trucks claim at 25-28%."
+  "introduction": [
+    "AutoInland is a West African insurer focused on motor (vehicle) insurance, with most of its book in Nigeria. An insurer meets its customers at very few moments, and the most important of these is the filing and settlement of a claim. When claims arrive faster than the claims team expects, customers wait, service levels fall and satisfaction suffers.",
+    "AutoInland therefore wants to anticipate claims demand: to know, for each customer, how likely they are to submit a claim in the next three months, and, across the whole book, how many claims to expect. With that, the company can plan claims staff and cash ahead of time, contact likely claimants early, and keep the customer experience positive. Claims early in a policy also matter financially, because the insurer has earned only a small part of the premium when it pays out.",
+    "This project answers one question: using only the information available when a policy starts, how likely is a customer to submit a claim within the next three months? It then turns those likelihoods into a forecast of claims volume and packages everything in a web app."
   ],
-  "other_points": [
-    "Company (Entity) policies: 33.9% claim rate.",
-    "Under-25s 19.8% vs 6.1% for over-65s.",
-    "Four or more policies: 26.1% vs 10.9% for one.",
-    "January starts 15.7%; December 6.7%.",
-    "Missing location: 7.8% vs 17.0% when recorded."
+  "objectives": [
+    {"id": "O1", "title": "Make the policy data trustworthy: clean messy records with transparent rules that are applied identically to new customers.", "short": "Make the data trustworthy with transparent cleaning rules", "work": "Before and after histograms, cleaning rules for age, location, gender and vehicle fields, missing-data tests (sections 3 and 4)."},
+    {"id": "O2", "title": "Identify which customer, vehicle and policy characteristics drive claims in the next three months.", "short": "Find what drives claims", "work": "Claim rates by product, vehicle, customer type, age, policies held, term, month and State (section 5)."},
+    {"id": "O3", "title": "Build a leakage-free model that ranks customers by claim likelihood, and measure it honestly on policies it has never seen.", "short": "Rank customers by claim likelihood, tested honestly", "work": "Duplicate audit, group-aware split and cross-validation, 22 model and imbalance combinations, tuning, holdout test (sections 6 to 8)."},
+    {"id": "O4", "title": "Turn individual likelihoods into a reliable forecast of claims volume for planning staff and cash.", "short": "Forecast claims volume for staff and cash planning", "work": "Calibration audit, out-of-time check, forecast versus actual claims overall and by product (sections 7 to 9)."},
+    {"id": "O5", "title": "Package the model as one saved pipeline and a web app that claims and finance teams can use, with clear tiers and actions.", "short": "Deliver a usable tool with tiers and actions", "work": "Saved pipeline, Test.csv forecast, Streamlit app with single and batch forecasting (sections 9 and 13)."}
   ],
-  "model_points": [
-    "Five models, four imbalance strategies, 5-fold CV.",
-    "Class weighting beat SMOTE and SMOTEENN.",
-    "LightGBM won; tuning lifted PR-AUC 0.357 to 0.368.",
-    "Isotonic calibration: risk scores now match real claim rates."
+  "insights": [
+    {"id": "I1", "objective": "O1", "headline": "Some 'junk' values carry real signal",
+     "detail": "The default age of 120 (a birth year of 1890) claims at 21.3%, while other impossible ages claim at only 5.4%. Vehicles recorded with the colour 'As Attached' (details on a fleet schedule) claim at 23.5%, against 6.3% when the colour is blank. Missing details are informative too: customers without a recorded location claim at 7.8%, against 17.0% when it is recorded. Deleting or averaging these entries would have thrown the signal away, so each was kept as a labelled level.",
+     "slide": "Default age 120: 21% claim rate vs 5% for other bad ages. 'As Attached' colour: 23.5% vs 6.3% blank."},
+    {"id": "I2", "objective": "O2", "headline": "The product sold drives claims demand",
+     "detail": "Muuve customers claim at 69.9% within three months, CVTP at 25.6% and Car Plus at 21.2%, against a 12.0% average; CarSafe claims at only 0.4% across 3,774 policies. Because it is so large, Car Classic (54% of policies, 16.6% claim rate) produces about 74% of all claims. Muuve is where claims are most intense; Car Classic is where the volume is.",
+     "slide": "Muuve 70%, CVTP 26%, Car Plus 21% vs 12% average. Car Classic brings 74% of all claims by sheer size."},
+    {"id": "I3", "objective": "O2", "headline": "Companies, fleets and young drivers claim more",
+     "detail": "Company accounts claim at 33.9%, about three times individuals. Customers with four or more policies claim at 26.1%, against 10.9% with one. Under-25s claim at 19.8%, against 6.1% for those aged 65 and over. Mini buses, pick-ups and trucks claim at 25% to 28%, about twice saloons (13.6%), and sub-annual policies (91 to 360 days) claim at 19.8%, against 10.9% for annual covers.",
+     "slide": "Companies 34%, 4+ policies 26% vs 11%, under-25s 20% vs 6% for 65+, commercial vehicles about 2x."},
+    {"id": "I4", "objective": "O3", "headline": "Tested honestly, the model ranks claimants well",
+     "detail": "54% of all claims sit inside groups of identical policies. A plain random split would have let 137 of the 291 holdout claims have an identical twin in training. With the group-aware split, the model still scores a ROC-AUC of 0.83 and a PR-AUC of 0.41 (3.4 times random) on unseen profiles. The 30% of customers it ranks highest contain 75% of all claims; the bottom half contains only 8%.",
+     "slide": "On unseen profiles: ROC-AUC 0.83, PR-AUC 0.41. Top 30% of scores hold 75% of claims; bottom half 8%."},
+    {"id": "I5", "objective": "O4", "headline": "The claims forecast adds up, but patterns drift",
+     "detail": "Summing the calibrated likelihoods forecast 311 claims on the holdout policies; 291 happened, inside the 95% range of 282 to 340 and within 7%. The main products are close (Car Classic 227 forecast vs 204 actual, CVTP 28 vs 34). The out-of-time test shows drift: trained on January to September starts, the model predicted 7.0% for October to December starts when 9.4% claimed.",
+     "slide": "Holdout: 311 forecast vs 291 actual (range 282 to 340). Late-year starts were under-forecast: 7.0% vs 9.4%."},
+    {"id": "I6", "objective": "O5", "headline": "About 139 claims expected from the new customers",
+     "detail": "The saved pipeline scored the 1,202 Test.csv customers from their raw values. AutoInland should expect about 139 claims from them in the next three months (likely range 119 to 159), 109 of them from Car Classic. The balanced rule flags 298 customers (25%) for the claims-readiness list.",
+     "slide": "1,202 new customers: about 139 claims expected (119 to 159); 298 flagged for the readiness list."}
   ],
-  "holdout_text": "On 2,416 policies the model never saw, it ranks a claimer above a non-claimer 82% of the time (ROC-AUC 0.82). A flagged policy is 2.6 times more likely to claim than a random one, while about 1 in 5 non-claimers is flagged for review.",
-  "driver_points": [
-    "Product type is by far the strongest signal.",
-    "Age and vehicle make come next.",
-    "Policy dates and number of policies add smaller lifts.",
-    "Gender and colour add little once product is known."
+  "recommendations": [
+    {"id": "R1", "insight": "I5", "objective": "O4", "headline": "Plan claims capacity from the forecast",
+     "detail": "Each month, score new and renewing customers and add up their likelihoods by product and start month. Set claims-handler rosters and cash reserves to the upper end of the likely range (for example 159 rather than 139 for the Test.csv customers), so a busier month does not overwhelm the team.",
+     "effect": "On the holdout policies the forecast was within 7% of actual claims, so staffing and reserves can be set weeks ahead instead of reacting to backlogs.",
+     "slide": "Sum likelihoods by product and month; staff and reserve to the top of the range."},
+    {"id": "R2", "insight": "I4", "objective": "O3", "headline": "Run a claims-readiness list",
+     "detail": "Flag customers at or above the balanced cut-off (18.5%): about 28% of customers, who hold 71% of claims. Pre-assign a claims handler, confirm contact details and documents, and send a short claims guide. Where a contact is cheap, use the high-coverage cut-off (6.9%): 52% of customers flagged, 93% of claims covered.",
+     "effect": "About seven in ten claimants are already known to the claims team before they call, which shortens settlement time.",
+     "slide": "Flag 28% of customers to cover 71% of claims; prepare handlers and documents in advance."},
+    {"id": "R3", "insight": "I2, I3", "objective": "O2", "headline": "Dedicated capacity for high-demand segments",
+     "detail": "Give Muuve, CVTP and Car Plus customers, company accounts and multi-policy (fleet) customers a specialist claims desk and a named contact. Review Muuve's product terms with underwriting, since 70% of its customers claim within three months.",
+     "effect": "Effort is concentrated where claim rates are two to six times the average.",
+     "slide": "Specialist desk for Muuve, CVTP, Car Plus, companies and fleets; review Muuve terms."},
+    {"id": "R4", "insight": "I1", "objective": "O1", "headline": "Fix data capture at the point of sale",
+     "detail": "Make date of birth, State and LGA, vehicle make and category mandatory drop-downs; stop the 1890 default birth date; record fleet schedules with an explicit flag instead of 'As Attached'.",
+     "effect": "More than half of policies have no location today. Complete records sharpen both the individual likelihoods and the forecast.",
+     "slide": "Mandatory drop-downs for age, location and vehicle; an explicit fleet-schedule flag."},
+    {"id": "R5", "insight": "I6", "objective": "O5", "headline": "Put the app in the hands of claims and finance",
+     "detail": "Use Forecast a Portfolio for every new cohort of customers and Check a Customer in service conversations. Start with the Test.csv cohort: about 139 claims expected, 298 customers on the readiness list.",
+     "effect": "Teams plan from the same numbers, with the reasons behind each customer's likelihood visible.",
+     "slide": "Forecast every new cohort in the app; start with the 139 expected Test.csv claims."},
+    {"id": "R6", "insight": "I5", "objective": "O4", "headline": "Monitor monthly and retrain regularly",
+     "detail": "Compare forecast and actual claims every month by product. Retrain at least quarterly with recent policies (the data is from 2010 and patterns drift through the year), and replace the assumed 10:1 cost ratio with AutoInland's real costs.",
+     "effect": "Drift such as the late-year under-forecast is caught within a month rather than after a backlog builds.",
+     "slide": "Track forecast vs actual monthly; retrain quarterly; set real costs for the flagging rule."}
   ],
-  "flagged_share": "20.5%"
+  "cleaning_rules": [
+    {"field": "Age", "problem": "Negative ages (down to -6,099), a spike at 120 (default birth year 1890) and values of 320.", "rule": "Valid range 18 to 90 for people and 1 to 100 for companies; other values set to missing and filled inside the model. The reason is kept as Age_Status (Valid, Default 120, Other Invalid, Not Recorded)."},
+    {"field": "Gender", "problem": "NOT STATED, NO GENDER, SEX and blanks all mean 'not recorded'.", "rule": "Merged into one 'Unknown' level; Male, Female, Entity (company) and Joint Gender kept."},
+    {"field": "LGA and State", "problem": "Stray spaces, suffixes, upper case, LGAs and neighbourhoods typed into the State column, contradictions such as Kosofe recorded in Benue.", "rule": "Spelling normalised, LGA mapped to its official LGA and State with NigerianStateNames.csv, LGA treated as authoritative; missing locations kept as 'Missing'."},
+    {"field": "Vehicle make", "problem": "TOYOTA and Toyota, typos (Buik, Caddillac), model names as makes, placeholders ('.', 'As Attached', 'Black', 'Motorcycle').", "rule": "Title case with true acronyms kept, typos and models mapped to the manufacturer, placeholders grouped as 'Placeholder Entry'."},
+    {"field": "Vehicle category", "problem": "Sedan and Saloon both used; the form label 'Shape Of Vehicle Chasis' entered as a category.", "rule": "Sedan merged into Saloon; the form label grouped as 'Placeholder Entry'."},
+    {"field": "Vehicle colour", "problem": "American spellings, abbreviations, and 'As Attached' (details on a fleet schedule).", "rule": "British spellings and expanded names; 'As Attached' kept as 'Schedule Attached' because it claims far more often."},
+    {"field": "Dates", "problem": "First Transaction Date repeats the start date on every row.", "rule": "Dropped; policy duration (days) and start month engineered from the start and end dates."}
+  ],
+  "glossary": [
+    ["Claim", "A request by the customer for the insurer to pay for a covered loss."],
+    ["Claims volume", "The number of claims received in a period."],
+    ["Likelihood (probability)", "The model's estimate that a customer claims in the next three months."],
+    ["Calibration", "Making sure a predicted 20% really means about 20 in 100 such customers claim."],
+    ["Expected claims", "The sum of the likelihoods for a group: the number of claims to plan for."],
+    ["Holdout set", "Policies kept aside from all model building and used once, at the end, to measure performance honestly."],
+    ["Data leakage", "Information from the holdout set sneaking into training, making results look better than they are."],
+    ["Identical profiles", "Policies with exactly the same recorded details apart from the ID."],
+    ["Recall", "Share of real claimants that the flag catches."],
+    ["Precision", "Share of flagged customers who really claim."],
+    ["ROC-AUC", "Probability that a random claimant is scored above a random non-claimant (0.5 = coin toss)."],
+    ["PR-AUC", "Ranking quality focused on the rare claimants; random ranking scores the claim rate (0.12)."],
+    ["Brier score", "Average squared gap between the likelihood and what happened (lower is better)."],
+    ["Lift", "How many times more claims a group contains than a random group of the same size."],
+    ["SMOTE", "Synthetic Minority Over-sampling Technique: creates artificial examples of the rare class."],
+    ["VIF", "Variance Inflation Factor: how much a numeric feature repeats the others."]
+  ],
+  "driver_notes": [
+    "<b>Product.</b> Muuve claims at 69.9%, CVTP at 25.6% and Car Plus at 21.2%, while CarSafe almost never claims early (0.4% of 3,774 policies). Car Classic, at 16.6% and 54% of all policies, supplies about three-quarters of claims volume.",
+    "<b>Vehicle.</b> Mini buses (27.8%), pick-ups (26.7%) and trucks (24.7%) claim about twice as often as saloons (13.6%) and jeeps (12.3%). Policies with no recorded category claim least (8.8%).",
+    "<b>Customer.</b> Company accounts claim at 33.9%. The claim rate falls steadily with age, from 19.8% for under-25s to 6.1% for those aged 65 and over, and rises with the number of policies held, from 10.9% (one) to 26.1% (four or more).",
+    "<b>Policy term and timing.</b> Sub-annual policies (91 to 360 days) claim at 19.8%, against 10.9% for annual covers. The claim rate falls from 15.7% for January starts to 6.7% for December starts. This is consistent with a recording lag (late-year policies had less time for a claim to be recorded), though it could also be seasonality; section 7.1 tests what it means for the model.",
+    "<b>Location.</b> Customers with a recorded location claim at 17.0%, against 7.8% without one. Among States with at least 40 policies, Edo, Ogun, Delta, Benue and the FCT sit well above average; small States should be read with caution."
+  ],
+  "month_decision": "The start month improves ranking in both tests, so it is kept. Both versions, however, under-forecast late-year starts (7.0% and 7.5% predicted against 9.4% actual). Claim patterns drift through the year, so forecasts for a new period must be checked against actual claims as they arrive, and the model refreshed regularly (Recommendation R6).",
+  "limitations": [
+    "<b>Old data.</b> The policies start in 2010. Products, prices, driving conditions and claims handling have changed since, so the model must be re-validated on recent policies before it is relied on for planning.",
+    "<b>Drift within a year.</b> The out-of-time test under-forecast late-year starts (7.0% predicted against 9.4% actual). Forecasts for a new period should be compared with actual claims monthly.",
+    "<b>The forecast range assumes independent customers.</b> Fleet and company policies tend to claim together, so real volume can swing more than the 95% range suggests. Planning to the upper end of the range adds a margin.",
+    "<b>Identical profiles.</b> Groups of identical policies with different outcomes (619 groups) limit how precisely any model can separate claimants from non-claimants.",
+    "<b>Assumed costs.</b> The high-coverage rule uses an assumed 10:1 cost of a missed claimant against an unnecessary contact. AutoInland should replace it with its own figures.",
+    "<b>Correlation, not cause.</b> The drivers describe which customers claim more, not why. For example, the start-month pattern may partly reflect how the data was extracted."
+  ],
+  "deck": {
+    "intro_need": "Know in advance how many claims are coming, so claims staff and cash are ready and every customer is served quickly.",
+    "intro_question": "Using only what is known when a policy starts, how likely is a customer to claim in the next three months, and how many claims will a group of customers produce?",
+    "terms": [
+      ["Claims volume", "The number of claims received in a period."],
+      ["Likelihood", "The chance a customer claims in the next three months."],
+      ["Calibration", "A predicted 20% really means about 20 in 100 claim."],
+      ["Expected claims", "Sum of likelihoods: the number to plan for."],
+      ["Holdout set", "Policies kept aside and used once, at the end, to test honestly."],
+      ["Recall", "Share of real claimants that the flag catches."],
+      ["Precision", "Share of flagged customers who really claim."],
+      ["PR-AUC / ROC-AUC", "Overall ranking quality. PR-AUC focuses on the rare claimants."]
+    ],
+    "validation_note": "Every group of identical policies sits entirely in training or entirely in the test set. 22 model and imbalance combinations compared; SMOTE never beat simpler options.",
+    "volume_note": "Sigmoid calibration was chosen: it keeps the ranking intact and never gives a customer a likelihood of exactly 0% or 100%.",
+    "next_steps": [
+      "Re-validate on recent policies before relying on the forecast for planning",
+      "Compare forecast and actual claims monthly; retrain at least quarterly",
+      "Replace the assumed 10:1 cost ratio with AutoInland's real costs"
+    ]
+  }
 }

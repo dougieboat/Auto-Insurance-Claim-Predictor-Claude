@@ -1,0 +1,363 @@
+{
+  "rows": 12079,
+  "claim_rate": 0.12045699147280405,
+  "duplicates": {
+    "duplicate groups (2+ identical policies)": 1041.0,
+    "policies inside those groups": 2227.0,
+    "groups with conflicting outcomes (claim and no claim)": 619.0,
+    "share of all claims inside duplicate groups": 0.5443298969072164,
+    "largest group size": 6.0
+  },
+  "age_status": {
+    "Default 120": 0.2135,
+    "Other Invalid": 0.0539,
+    "Valid": 0.1205
+  },
+  "location": {
+    "states_before": 111,
+    "states_after": 32,
+    "lga_before": 258,
+    "lga_after": 193,
+    "benue_before": 626,
+    "benue_after": 54
+  },
+  "schedule_attached": {
+    "policies": 498,
+    "rate": 23.5,
+    "blank_rate": 6.3
+  },
+  "missing": {
+    "Age": {
+      "missing_%": 7.1,
+      "claim_rate_if_missing_%": 12.0,
+      "claim_rate_if_present_%": 12.0
+    },
+    "Gender": {
+      "missing_%": 5.3,
+      "claim_rate_if_missing_%": 12.4,
+      "claim_rate_if_present_%": 12.0
+    },
+    "Car_Category": {
+      "missing_%": 30.9,
+      "claim_rate_if_missing_%": 8.8,
+      "claim_rate_if_present_%": 13.5
+    },
+    "Subject_Car_Colour": {
+      "missing_%": 57.6,
+      "claim_rate_if_missing_%": 6.3,
+      "claim_rate_if_present_%": 19.9
+    },
+    "Subject_Car_Make": {
+      "missing_%": 20.5,
+      "claim_rate_if_missing_%": 3.8,
+      "claim_rate_if_present_%": 14.2
+    },
+    "LGA_Name": {
+      "missing_%": 53.9,
+      "claim_rate_if_missing_%": 7.8,
+      "claim_rate_if_present_%": 17.0
+    },
+    "State": {
+      "missing_%": 53.7,
+      "claim_rate_if_missing_%": 7.8,
+      "claim_rate_if_present_%": 17.0
+    }
+  },
+  "age_skew": {
+    "before": -58.90541699447449,
+    "after": 0.6865110332088786
+  },
+  "product_rates": {
+    "CarSafe": 0.4,
+    "Customized Motor": 7.7,
+    "CarFlex": 16.5,
+    "Car Classic": 16.6,
+    "Motor Cycle": 17.4,
+    "Car Plus": 21.2,
+    "CVTP": 25.6,
+    "Muuve": 69.9
+  },
+  "product_counts": {
+    "CarSafe": 3774,
+    "Customized Motor": 545,
+    "CarFlex": 176,
+    "Car Classic": 6485,
+    "Motor Cycle": 46,
+    "Car Plus": 486,
+    "CVTP": 469,
+    "Muuve": 93
+  },
+  "category_rates": {
+    "Missing": 8.8,
+    "Jeep": 12.3,
+    "Saloon": 13.6,
+    "Bus": 16.7,
+    "Truck": 24.7,
+    "Pick Up": 26.7,
+    "Mini Bus": 27.8
+  },
+  "gender_rates": {
+    "Joint Gender": 9.9,
+    "Female": 10.8,
+    "Male": 11.8,
+    "Unknown": 12.4,
+    "Entity": 33.9
+  },
+  "age_band_rates": {
+    "<25": 19.8,
+    "25-34": 17.1,
+    "35-44": 12.2,
+    "45-54": 7.8,
+    "55-64": 7.7,
+    "65+": 6.1,
+    "Invalid / missing": 12.0
+  },
+  "month_rates": {
+    "1": 15.7,
+    "2": 14.0,
+    "3": 14.0,
+    "4": 15.3,
+    "5": 13.4,
+    "6": 11.8,
+    "7": 11.6,
+    "8": 9.8,
+    "9": 10.3,
+    "10": 10.1,
+    "11": 10.5,
+    "12": 6.7
+  },
+  "no_pol_rates": {
+    "1": 10.9,
+    "2": 13.7,
+    "3": 20.2,
+    "4+": 26.1
+  },
+  "duration_rates": {
+    "Up to 90 days": 5.6,
+    "91-360 days": 19.8,
+    "Annual (361-366)": 10.9,
+    "Over a year": 8.1
+  },
+  "split": {
+    "train_rows": 9664,
+    "holdout_rows": 2415,
+    "random_twin_claims": 137,
+    "random_claims": 291,
+    "group_twin_claims": 0
+  },
+  "benchmark": {
+    "Logistic Regression": {
+      "strategy": "none",
+      "pr_auc": 0.3364,
+      "pr_auc_std": 0.0172,
+      "roc_auc": 0.7985
+    },
+    "CatBoost": {
+      "strategy": "weighted",
+      "pr_auc": 0.3643,
+      "pr_auc_std": 0.0185,
+      "roc_auc": 0.8159
+    },
+    "Random Forest": {
+      "strategy": "none",
+      "pr_auc": 0.3739,
+      "pr_auc_std": 0.0214,
+      "roc_auc": 0.8197
+    },
+    "XGBoost": {
+      "strategy": "none",
+      "pr_auc": 0.379,
+      "pr_auc_std": 0.0255,
+      "roc_auc": 0.8214
+    },
+    "HistGradientBoosting": {
+      "strategy": "none",
+      "pr_auc": 0.3965,
+      "pr_auc_std": 0.0142,
+      "roc_auc": 0.8234
+    },
+    "LightGBM": {
+      "strategy": "none",
+      "pr_auc": 0.3997,
+      "pr_auc_std": 0.0161,
+      "roc_auc": 0.8249
+    }
+  },
+  "out_of_time": [
+    {
+      "start month used": true,
+      "CV PR-AUC": 0.3974,
+      "CV ROC-AUC": 0.8245,
+      "Oct-Dec PR-AUC": 0.264,
+      "Oct-Dec ROC-AUC": 0.8139,
+      "Oct-Dec mean predicted %": 6.97,
+      "Oct-Dec actual claim rate %": 9.3932
+    },
+    {
+      "start month used": false,
+      "CV PR-AUC": 0.3921,
+      "CV ROC-AUC": 0.8224,
+      "Oct-Dec PR-AUC": 0.2552,
+      "Oct-Dec ROC-AUC": 0.8222,
+      "Oct-Dec mean predicted %": 7.488,
+      "Oct-Dec actual claim rate %": 9.3932
+    }
+  ],
+  "include_month": true,
+  "calibration_audit": {
+    "none": {
+      "PR-AUC": 0.3974,
+      "ROC-AUC": 0.8245,
+      "Brier score": 0.0898,
+      "Log-loss": 0.298,
+      "ECE": 0.0345,
+      "Mean predicted": 0.1006,
+      "Actual rate": 0.1204
+    },
+    "sigmoid": {
+      "PR-AUC": 0.3969,
+      "ROC-AUC": 0.8244,
+      "Brier score": 0.0881,
+      "Log-loss": 0.2869,
+      "ECE": 0.0093,
+      "Mean predicted": 0.1205,
+      "Actual rate": 0.1204
+    },
+    "isotonic": {
+      "PR-AUC": 0.3854,
+      "ROC-AUC": 0.8216,
+      "Brier score": 0.088,
+      "Log-loss": 0.2871,
+      "ECE": 0.0052,
+      "Mean predicted": 0.1203,
+      "Actual rate": 0.1204
+    }
+  },
+  "calibration_method": "sigmoid",
+  "importance": {
+    "ProductName": 0.188,
+    "Age": 0.1099,
+    "Policy End Date": 0.056,
+    "Policy Start Date": 0.0542,
+    "Subject_Car_Make": 0.0526,
+    "No_Pol": 0.0475,
+    "Gender": 0.039,
+    "LGA_Name": 0.0351,
+    "Car_Category": 0.0163,
+    "Subject_Car_Colour": 0.0011,
+    "State": -0.0007
+  },
+  "test": {
+    "customers": 1202,
+    "expected": {
+      "expected": 138.8705,
+      "low_95": 118.94962790960997,
+      "high_95": 158.79137209039
+    },
+    "flagged": 298,
+    "tiers": {
+      "Low": 543,
+      "Medium": 361,
+      "High": 298
+    },
+    "by_product": {
+      "Car Classic": 109.3,
+      "CVTP": 7.7,
+      "Car Plus": 6.6,
+      "CarSafe": 4.8,
+      "Customized Motor": 3.6,
+      "Muuve": 3.2,
+      "CarFlex": 3.0,
+      "Motor Cycle": 0.6
+    },
+    "by_month": {
+      "1": 18.2,
+      "2": 13.2,
+      "3": 13.9,
+      "4": 15.6,
+      "5": 10.8,
+      "6": 11.3,
+      "7": 14.0,
+      "8": 5.2,
+      "9": 7.4,
+      "10": 12.3,
+      "11": 8.6,
+      "12": 8.3
+    }
+  },
+  "holdout": {
+    "metrics": {
+      "ROC-AUC": 0.8328,
+      "PR-AUC": 0.4112,
+      "F1-score": 0.4313,
+      "Recall": 0.7113,
+      "Precision": 0.3094,
+      "False positive rate": 0.2175,
+      "Brier score": 0.0868,
+      "ECE": 0.01
+    },
+    "volume": {
+      "actual": 291,
+      "expected": 310.8,
+      "low_95": 281.6,
+      "high_95": 339.9
+    },
+    "top_decile_lift": 3.4636193235068586,
+    "top30_capture": 0.7457044673539519,
+    "bottom50_capture": 0.08247422680412375,
+    "volume_by_product": {
+      "Car Classic": {
+        "policies": 1287,
+        "actual_claims": 204,
+        "expected_claims": 226.8
+      },
+      "CVTP": {
+        "policies": 111,
+        "actual_claims": 34,
+        "expected_claims": 27.6
+      },
+      "Car Plus": {
+        "policies": 104,
+        "actual_claims": 26,
+        "expected_claims": 20.8
+      },
+      "Muuve": {
+        "policies": 17,
+        "actual_claims": 12,
+        "expected_claims": 10.3
+      },
+      "Customized Motor": {
+        "policies": 110,
+        "actual_claims": 8,
+        "expected_claims": 10.3
+      },
+      "CarSafe": {
+        "policies": 749,
+        "actual_claims": 4,
+        "expected_claims": 9.7
+      },
+      "CarFlex": {
+        "policies": 29,
+        "actual_claims": 3,
+        "expected_claims": 4.0
+      },
+      "Car Vintage": {
+        "policies": 1,
+        "actual_claims": 0,
+        "expected_claims": 0.0
+      },
+      "Motor Cycle": {
+        "policies": 7,
+        "actual_claims": 0,
+        "expected_claims": 1.3
+      }
+    }
+  },
+  "model": {
+    "name": "HistGradientBoosting",
+    "strategy": "none",
+    "calibration": "sigmoid",
+    "cv_pr_auc_default": 0.3965280915932218,
+    "cv_pr_auc_tuned": 0.4000829069151862
+  }
+}

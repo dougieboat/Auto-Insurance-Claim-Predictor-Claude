@@ -4,3 +4,4 @@ primaryColor = "#257de0"
 
 [server]
 headless = true
+maxUploadSize = 20

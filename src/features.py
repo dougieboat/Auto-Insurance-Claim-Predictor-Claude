@@ -87,3 +87,70 @@ class CatBoostCategoricalClassifier(ClassifierMixin, BaseEstimator):
 
     def predict(self, X):
         return self.classes_[np.argmax(self.predict_proba(X), axis=1)]
+
+
+class ProbabilityCalibrator(BaseEstimator):
+    """Maps raw model scores to calibrated probabilities.
+
+    method: 'none' (identity), 'sigmoid' (Platt scaling: a logistic curve on the
+    log-odds of the score) or 'isotonic' (a monotone step function). It is fitted on
+    out-of-fold scores, so it never sees a score the model produced for its own
+    training rows.
+    """
+
+    def __init__(self, method="isotonic"):
+        self.method = method
+
+    @staticmethod
+    def _logit(p):
+        p = np.clip(np.asarray(p, dtype=float), 1e-6, 1 - 1e-6)
+        return np.log(p / (1 - p)).reshape(-1, 1)
+
+    def fit(self, scores, y):
+        from sklearn.isotonic import IsotonicRegression
+        from sklearn.linear_model import LogisticRegression
+
+        if self.method == "isotonic":
+            self.model_ = IsotonicRegression(y_min=0.0, y_max=1.0, out_of_bounds="clip").fit(scores, y)
+        elif self.method == "sigmoid":
+            self.model_ = LogisticRegression(C=1e6).fit(self._logit(scores), y)
+        elif self.method != "none":
+            raise ValueError(f"Unknown calibration method: {self.method}")
+        return self
+
+    def transform(self, scores):
+        scores = np.asarray(scores, dtype=float)
+        if self.method == "isotonic":
+            return self.model_.predict(scores)
+        if self.method == "sigmoid":
+            return self.model_.predict_proba(self._logit(scores))[:, 1]
+        return scores
+
+
+class CalibratedClaimModel(ClassifierMixin, BaseEstimator):
+    """A fitted pipeline plus a calibrator, saved and served as one object.
+
+    Built with `fit_calibrated_model` in src/evaluation.py: the calibrator is fitted
+    on group-aware out-of-fold scores, the pipeline is then refitted on all training
+    rows. predict_proba returns calibrated claim probabilities.
+    """
+
+    def __init__(self, pipeline=None, calibrator=None):
+        self.pipeline = pipeline
+        self.calibrator = calibrator
+
+    @property
+    def classes_(self):
+        return np.array([0, 1])
+
+    def fit(self, X, y):  # present for the scikit-learn API; use fit_calibrated_model
+        self.pipeline.fit(X, y)
+        return self
+
+    def predict_proba(self, X):
+        raw = self.pipeline.predict_proba(X)[:, 1]
+        p = np.clip(self.calibrator.transform(raw), 0.0, 1.0)
+        return np.column_stack([1 - p, p])
+
+    def predict(self, X):
+        return (self.predict_proba(X)[:, 1] >= 0.5).astype(int)

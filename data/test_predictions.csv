@@ -1,1203 +1,1203 @@
-ID,ProductName,Gender,Age,State,claim_probability,predicted_claim,risk_band
-ID_01QM0NU,Car Classic,Female,46,Abuja-Municipal,0.142,0,Medium
-ID_024NJLZ,Car Classic,Male,32,Benue,0.05,0,Low
-ID_02NOVWQ,Car Classic,Female,45,Abuja,0.0922,0,Medium
-ID_02VSP68,CarSafe,Female,58,,0.0048,0,Low
-ID_02YB37K,Car Classic,,120,Lagos,0.0765,0,Medium
-ID_04OFD80,Car Classic,Male,64,Lagos,0.1248,0,Medium
-ID_04UA1UO,Car Classic,Female,120,Lagos,0.1628,0,Medium
-ID_06QWOUO,Car Classic,Female,35,Lagos,0.1851,0,Medium
-ID_06SOU7C,Car Classic,,22,Lagos,0.1208,0,Medium
-ID_0CRE393,Car Classic,Male,38,Obia-Akpor,0.1257,0,Medium
-ID_0D598MI,Car Classic,Female,40,Obia-Akpor,0.1465,0,Medium
-ID_0EUIYTC,CarSafe,Male,39,,0.0048,0,Low
-ID_0FBQCMF,Car Classic,Female,72,,0.101,0,Medium
-ID_0G32KK0,Car Classic,Male,36,,0.0224,0,Low
-ID_0G8LN29,Car Classic,NOT STATED,7,,0.0247,0,Low
-ID_0HZ0SGK,Car Classic,Male,36,Obia-Akpor,0.2783,1,High
-ID_0IEWNLE,CarSafe,Female,20,,0.0048,0,Low
-ID_0IG9TFC,Car Classic,Male,37,,0.2725,1,High
-ID_0J11QD0,Car Classic,Male,36,Benue,0.1988,0,Medium
-ID_0KI5LO5,Car Classic,Male,48,Lagos,0.1106,0,Medium
-ID_0KIV90L,Car Classic,Female,66,,0.1283,0,Medium
-ID_0MOXT38,CarSafe,Male,39,,0.0048,0,Low
-ID_0N6C2N6,CarSafe,Male,46,,0.0048,0,Low
-ID_0NJQCGC,CVTP,,34,Lagos,0.1979,0,Medium
-ID_0OY6BWD,Car Classic,Female,70,Ijebu-Ode,0.1428,0,Medium
-ID_0P00KVT,CarSafe,Male,39,,0.0,0,Low
-ID_0PAPPE2,Car Classic,,42,Lagos,0.1068,0,Medium
-ID_0PX089J,Car Classic,Male,45,Lagos,0.2459,1,High
-ID_0SJ3H22,Car Classic,Male,61,,0.0197,0,Low
-ID_0U1TI1O,CarSafe,Male,39,,0.0,0,Low
-ID_0VSJD2V,Car Classic,Female,51,Lagos,0.1988,0,Medium
-ID_0VW4ENS,Car Classic,Male,37,Lagos,0.2524,1,High
-ID_0WI1PKC,Car Classic,Female,28,,0.0956,0,Medium
-ID_0XBP65Y,Car Plus,Male,58,,0.1799,0,Medium
-ID_0XWTUD1,CarSafe,Male,39,,0.0048,0,Low
-ID_0XYBQSZ,CarSafe,Male,45,,0.0048,0,Low
-ID_0YY2WTH,Car Classic,Male,36,,0.0173,0,Low
-ID_0Z10C2X,CVTP,Entity,20,Osun,0.1824,0,Medium
-ID_113L0WC,Car Classic,Entity,20,Eti-Osa,0.1231,0,Medium
-ID_12LAA0M,CarSafe,Male,50,,0.023,0,Low
-ID_14E64YO,CVTP,NO GENDER,25,Lagos,0.3703,1,High
-ID_14PTJAR,Car Classic,Male,60,Warri-Central,0.0995,0,Medium
-ID_15E6VNK,Car Classic,Female,44,Lagos,0.185,0,Medium
-ID_18GG600,Customized Motor,,75,Oyo,0.021,0,Low
-ID_18YKWD3,Car Classic,Joint Gender,38,,0.0825,0,Medium
-ID_19Y74F3,CVTP,Male,50,,0.123,0,Medium
-ID_1A892BZ,Car Classic,Male,60,,0.0964,0,Medium
-ID_1BB9A3U,Car Classic,Female,42,Lagos,0.0368,0,Low
-ID_1BHINKZ,Car Classic,Female,38,,0.1738,0,Medium
-ID_1CE0FXA,Car Classic,Female,48,,0.0048,0,Low
-ID_1DGETB8,Car Classic,,20,Benue,0.0383,0,Low
-ID_1DY15LV,Car Classic,Female,38,,0.0123,0,Low
-ID_1F7S4BX,Car Classic,NO GENDER,20,Benue,0.0297,0,Low
-ID_1FON9ZU,CarSafe,Female,20,,0.0,0,Low
-ID_1FONKDO,Car Classic,Female,56,,0.2457,1,High
-ID_1GJMKH8,CarSafe,Male,26,,0.0048,0,Low
-ID_1GORHQO,Car Classic,Female,32,,0.2039,1,High
-ID_1MHPLTV,CarSafe,Male,45,,0.0048,0,Low
-ID_1O6QEW2,Car Classic,Male,120,Lagos,0.1533,0,Medium
-ID_1OIPLKX,Car Classic,Male,34,Eti-Osa,0.3481,1,High
-ID_1QAE16E,Car Classic,Male,120,Lagos,0.0887,0,Medium
-ID_1QQW9CU,Car Classic,Male,27,,0.0434,0,Low
-ID_1RR0Y6C,Car Classic,Male,37,,0.252,1,High
-ID_1RZN8I3,CarSafe,Male,2,,0.0048,0,Low
-ID_1UON1RT,Car Classic,Female,69,Anambra,0.0526,0,Medium
-ID_1VP88Q5,Car Classic,Male,35,,0.3608,1,High
-ID_1WLRCU0,CarSafe,Female,60,,0.0,0,Low
-ID_1YRBDWT,Car Classic,Male,46,Kaduna,0.1098,0,Medium
-ID_1YW7WT1,CarSafe,NOT STATED,40,,0.0048,0,Low
-ID_1ZI8ZSZ,Car Classic,Male,-12,Lagos,0.131,0,Medium
-ID_1ZZU3IR,Customized Motor,Female,45,,0.0181,0,Low
-ID_244J85K,Car Classic,Male,36,,0.3657,1,High
-ID_25U943Y,Car Classic,Male,63,Enugu-North,0.0333,0,Low
-ID_267N5A8,Car Classic,,45,Benue,0.0932,0,Medium
-ID_289CWU4,CarSafe,Male,81,,0.0,0,Low
-ID_2AI4597,CVTP,Male,34,Lagos,0.112,0,Medium
-ID_2B2FYSI,CarSafe,Male,32,,0.0,0,Low
-ID_2B3U82F,CarFlex,Female,36,,0.1112,0,Medium
-ID_2C29BYK,Customized Motor,Female,56,Lagos,0.0545,0,Medium
-ID_2D0ZF96,CarSafe,Female,49,Benue,0.0048,0,Low
-ID_2H2K4QE,CarSafe,Female,33,,0.0039,0,Low
-ID_2L2XPWT,CarSafe,Female,68,,0.0048,0,Low
-ID_2O8MDN1,Car Plus,Male,30,,0.0508,0,Medium
-ID_2P5J05Q,Car Classic,Male,36,Ibeju-Lekki,0.1851,0,Medium
-ID_2QGOGUG,Car Classic,Male,58,Abuja-Municipal,0.1239,0,Medium
-ID_2U5W13T,Car Classic,Female,37,,0.2527,1,High
-ID_2VKUIGB,CarSafe,Female,41,,0.0011,0,Low
-ID_2Y0JRLS,Car Classic,Female,120,Lagos,0.1351,0,Medium
-ID_2Z3GNJ7,Car Classic,Male,37,Ifako-Ijaye,0.4391,1,High
-ID_2Z7D1E4,Car Classic,Male,80,,0.0956,0,Medium
-ID_30MTKD4,CarSafe,Female,40,,0.0048,0,Low
-ID_32FN3HQ,CarSafe,Male,56,,0.0,0,Low
-ID_33CICFM,Car Classic,Male,47,,0.2852,1,High
-ID_34KLMJ7,CarSafe,Male,41,,0.0048,0,Low
-ID_35JICYR,Car Classic,SEX,33,,0.0048,0,Low
-ID_3780D61,CarSafe,Male,39,,0.0,0,Low
-ID_37SOGMD,Car Classic,Female,37,Oshodi-Isolo,0.2088,1,High
-ID_38SMIQ3,Car Classic,Male,50,Lagos,0.1187,0,Medium
-ID_39IKGU7,Car Classic,Female,38,Obia-Akpor,0.3254,1,High
-ID_3ADSMO6,Car Classic,Female,38,,0.1766,0,Medium
-ID_3B2AGCH,Car Classic,Entity,45,Lagos,0.112,0,Medium
-ID_3CFOCEH,Car Classic,Entity,120,Lagos,0.2365,1,High
-ID_3F65EZE,CarSafe,Male,36,,0.0,0,Low
-ID_3I0E5SI,Car Classic,Male,50,Lagos,0.0499,0,Low
-ID_3I78S34,CarSafe,Male,40,,0.0,0,Low
-ID_3MSHMQW,CarFlex,Male,37,,0.0109,0,Low
-ID_3OA0G45,Car Classic,Joint Gender,35,Ibadan-West,0.2226,1,High
-ID_3OACKAV,Car Classic,Female,38,,0.1777,0,Medium
-ID_3OH4H7Z,CarSafe,Female,40,,0.0048,0,Low
-ID_3OLL3A8,CarSafe,Female,35,,0.002,0,Low
-ID_3PSQ5Y1,Car Classic,Female,42,,0.1961,0,Medium
-ID_3Q78KPI,Car Classic,Female,45,Eti-Osa,0.1176,0,Medium
-ID_3RQ6DDU,CarSafe,Male,41,,0.0048,0,Low
-ID_3SCYD4I,CarSafe,Male,40,,0.0048,0,Low
-ID_3SS1WAG,Car Classic,Male,66,,0.0173,0,Low
-ID_3TKP4M2,Car Classic,Female,40,Abuja-Municipal,0.1722,0,Medium
-ID_3VAANJU,Car Classic,Female,41,,0.0201,0,Low
-ID_3ZWA47Q,Car Classic,Female,76,,0.046,0,Low
-ID_41QVH42,Car Classic,Male,53,,0.1571,0,Medium
-ID_42YEFMZ,Car Classic,Male,54,Lagos,0.1544,0,Medium
-ID_43AGYEM,Car Classic,Female,31,,0.2403,1,High
-ID_44JR273,CarSafe,Male,46,,0.0048,0,Low
-ID_44NBH9P,Car Classic,Male,43,,0.2412,1,High
-ID_44PIBC6,Muuve,NO GENDER,120,Lagos,0.4447,1,High
-ID_44XEX1S,Car Classic,Male,44,Lagos,0.2263,1,High
-ID_45S72TX,Car Classic,Male,41,,0.1691,0,Medium
-ID_48BP60K,CarSafe,Female,48,,0.0039,0,Low
-ID_48BZKV6,CarSafe,Female,50,,0.0,0,Low
-ID_48R3MES,Car Classic,Male,36,Lagos,0.3143,1,High
-ID_48Y2QMS,CarSafe,Male,68,,0.002,0,Low
-ID_49K22M5,Car Classic,Male,39,,0.3679,1,High
-ID_49Q5M8L,Car Classic,Male,31,,0.2675,1,High
-ID_4AN1ETY,CarSafe,Male,28,Lagos,0.0011,0,Low
-ID_4E3EGN3,Car Plus,Female,71,,0.1061,0,Medium
-ID_4E551E7,Car Classic,Male,57,Lagos,0.1591,0,Medium
-ID_4G6OD17,CarSafe,Female,30,,0.0028,0,Low
-ID_4HOZPIV,CarSafe,Male,41,,0.0,0,Low
-ID_4HWMHOJ,CarSafe,Male,20,,0.0039,0,Low
-ID_4IV59U8,CarSafe,Female,56,,0.0048,0,Low
-ID_4KK2ECZ,Car Classic,Male,45,Warri-Central,0.1899,0,Medium
-ID_4KM1M1P,Car Classic,Female,36,,0.0173,0,Low
-ID_4KSURGT,CarSafe,Male,57,,0.0261,0,Low
-ID_4KVCIBH,CarSafe,Male,45,,0.0048,0,Low
-ID_4MA0ULH,Car Classic,Female,40,,0.173,0,Medium
-ID_4NRO90W,Car Classic,Male,39,Lagos,0.2695,1,High
-ID_4QH4OCN,Car Classic,Female,28,,0.3279,1,High
-ID_4SMZ3ZC,Car Classic,Male,32,Oshodi-Isolo,0.3418,1,High
-ID_4VW1JG8,CarSafe,Male,53,,0.0048,0,Low
-ID_4W7O08X,CarSafe,Male,46,,0.0048,0,Low
-ID_4YNX5VX,Car Classic,Female,39,Lagos,0.152,0,Medium
-ID_542SPU2,Car Classic,Male,43,Lagos,0.2551,1,High
-ID_543T4OB,CarSafe,Female,35,,0.0048,0,Low
-ID_55FCXPG,Car Classic,Male,1,,0.268,1,High
-ID_56KMB77,Customized Motor,,20,Lagos,0.0346,0,Low
-ID_58W38SL,Car Classic,Female,35,Obia-Akpor,0.2066,1,High
-ID_59N3T1Y,CarSafe,Male,40,,0.0039,0,Low
-ID_5AR9T9X,CarSafe,Male,36,,0.0048,0,Low
-ID_5B6V98F,Car Classic,Female,35,,0.1717,0,Medium
-ID_5BUL87R,CarFlex,Female,35,,0.2421,1,High
-ID_5FWCPID,Car Classic,Male,33,Benue,0.2548,1,High
-ID_5HUPGBM,Car Classic,Female,29,,0.0077,0,Low
-ID_5IC2193,Car Classic,Male,61,Lagelu-North,0.0197,0,Low
-ID_5J8G32Q,CarSafe,NOT STATED,40,,0.0,0,Low
-ID_5JJQGZX,CVTP,Male,120,Lagos,0.3045,1,High
-ID_5JS3778,CarSafe,Male,50,,0.0048,0,Low
-ID_5K809A9,CarSafe,Female,30,,0.0,0,Low
-ID_5KD0JFS,Car Classic,Male,60,,0.1587,0,Medium
-ID_5LNAVH7,Car Classic,Female,66,Lagos,0.0451,0,Low
-ID_5MAHPKR,CarSafe,Male,40,,0.0048,0,Low
-ID_5MXINK3,CarSafe,Female,40,,0.0048,0,Low
-ID_5RH3ML9,CarSafe,Male,50,,0.0077,0,Low
-ID_5SVOBDN,Customized Motor,Male,54,Lagos,0.6146,1,High
-ID_5TK6Q6V,Car Classic,Male,45,,0.2718,1,High
-ID_5TRKUIB,Car Classic,Male,31,,0.2266,1,High
-ID_5UNWWXZ,CarSafe,Female,39,,0.0048,0,Low
-ID_5W5B7G5,CarSafe,Male,20,,0.0039,0,Low
-ID_5X0TO3K,Car Classic,Male,43,Lagos,0.3139,1,High
-ID_5Z6I5U9,Customized Motor,,38,Lagos,0.008,0,Low
-ID_5ZETLRN,Car Classic,Male,52,Lagos,0.3028,1,High
-ID_601083A,CarSafe,Male,41,,0.0048,0,Low
-ID_606NEYQ,Car Classic,Male,46,Lagos,0.0463,0,Low
-ID_60ZAZSF,Car Plus,Female,41,Lagos,0.1781,0,Medium
-ID_61V7TLI,CarSafe,Female,41,,0.0,0,Low
-ID_61WJKEQ,CarSafe,Male,40,,0.0028,0,Low
-ID_61YHUPM,Car Classic,Male,43,Ibadan-West,0.1457,0,Medium
-ID_636FWY8,Car Classic,Male,45,,0.2753,1,High
-ID_65F160A,CarSafe,Male,30,,0.002,0,Low
-ID_65MICD7,CarSafe,Female,50,,0.0028,0,Low
-ID_65W54GY,Car Classic,Male,35,,0.0223,0,Low
-ID_65ZO1JA,Car Classic,Male,-12,Lagos,0.1403,0,Medium
-ID_6AC7IOY,CarSafe,Male,1,,0.0128,0,Low
-ID_6E7U3J2,Car Classic,Male,75,Lagos,0.1569,0,Medium
-ID_6I37JUV,Car Classic,Female,39,Obia-Akpor,0.2504,1,High
-ID_6IOTXI6,Car Classic,Male,67,Warri-Central,0.068,0,Medium
-ID_6J67ZMY,CarSafe,Female,51,,0.0037,0,Low
-ID_6JEYVLP,CarSafe,Male,35,,0.0048,0,Low
-ID_6JKHKXU,Car Classic,Male,39,Abuja-Municipal,0.3139,1,High
-ID_6K3O0LW,CarSafe,Female,46,Abuja-Municipal,0.0011,0,Low
-ID_6KAEC3N,Car Classic,Female,24,,0.0753,0,Medium
-ID_6LQBFPC,Car Classic,Female,7,Lagos,0.113,0,Medium
-ID_6NH3AX4,CarSafe,Male,35,,0.0048,0,Low
-ID_6NW6V26,CarSafe,Male,55,Warri-Central,0.0028,0,Low
-ID_6RE9WU7,Car Classic,Female,42,,0.0173,0,Low
-ID_6VQYSYR,CarSafe,Male,31,,0.0039,0,Low
-ID_6W55QIO,Car Classic,Male,50,Lagos,0.1297,0,Medium
-ID_6XLUCSR,Car Classic,Male,46,Benue,0.2148,1,High
-ID_6ZMGQZM,Car Classic,Female,36,Lagos,0.1472,0,Medium
-ID_6ZYACOB,Car Classic,Female,35,Benue,0.0873,0,Medium
-ID_74DW007,CarSafe,Male,36,,0.0048,0,Low
-ID_76ILCPX,Car Classic,Female,45,Eti-Osa,0.04,0,Low
-ID_76PJNB8,Car Classic,Female,41,Ibadan-North,0.1503,0,Medium
-ID_770ADXK,Car Classic,Male,32,,0.0301,0,Low
-ID_78CCJ1W,Car Classic,Male,48,Lagos,0.0764,0,Medium
-ID_78N1D07,CarSafe,Male,44,,0.0048,0,Low
-ID_78Y5THE,CarFlex,Male,42,,0.2795,1,High
-ID_79L4P0R,Car Classic,Male,42,Lagos,0.233,1,High
-ID_7ATNABD,CarSafe,Male,31,,0.0,0,Low
-ID_7AXWSZ8,Car Classic,Female,28,,0.0956,0,Medium
-ID_7B58W8F,Car Classic,Male,46,,0.0173,0,Low
-ID_7CPR6R1,Car Classic,Male,30,,0.4251,1,High
-ID_7DJ6GXA,CarSafe,Male,41,,0.0039,0,Low
-ID_7DP4IRV,CarSafe,Joint Gender,60,,0.0077,0,Low
-ID_7ESW1SZ,CarSafe,Male,4,,0.0048,0,Low
-ID_7HJQ7CZ,CarSafe,Male,40,,0.0048,0,Low
-ID_7HSCQJM,Car Classic,Male,35,,0.3819,1,High
-ID_7I1HYH0,Car Classic,Female,67,Lagos,0.062,0,Medium
-ID_7JRLHSQ,Car Classic,SEX,33,,0.0048,0,Low
-ID_7K74VWH,Car Classic,Male,42,Lagos,0.2509,1,High
-ID_7L11AQF,Car Classic,Joint Gender,53,Lagos,0.105,0,Medium
-ID_7L5CZWD,CarSafe,Female,30,,0.0028,0,Low
-ID_7MB3CWX,CarSafe,Male,40,Lagos,0.0048,0,Low
-ID_7MI9SFB,Car Classic,Male,40,,0.218,1,High
-ID_7MKNEUA,Car Classic,Female,35,Lagos,0.2858,1,High
-ID_7RVPYO5,Car Classic,Male,45,Eti-Osa,0.1293,0,Medium
-ID_7SMI4MK,CarSafe,Male,61,,0.0,0,Low
-ID_7URN926,Car Classic,Female,44,Lagos,0.066,0,Medium
-ID_7VMJ2O9,Car Classic,Female,48,Lagos,0.1899,0,Medium
-ID_7X1VG7O,Car Classic,,120,Lagos,0.0639,0,Medium
-ID_7XDFNX5,Car Classic,Female,38,Port-Harcourt,0.0341,0,Low
-ID_7XUSFIH,Car Classic,Male,48,,0.1434,0,Medium
-ID_801WUDB,Customized Motor,Joint Gender,20,Lagos,0.018,0,Low
-ID_80IG240,Car Classic,Male,74,Benue,0.1336,0,Medium
-ID_80J2EKL,CarSafe,Female,35,,0.0039,0,Low
-ID_80UY1GB,Car Classic,,120,Lagos,0.044,0,Low
-ID_817MAPV,Car Classic,Female,37,,0.1878,0,Medium
-ID_81FOB1Z,CarSafe,Male,51,Abuja-Municipal,0.0037,0,Low
-ID_82ZMS27,CarSafe,Male,31,,0.0048,0,Low
-ID_83M3D6U,CarSafe,Male,21,,0.0,0,Low
-ID_83NJU2D,Muuve,,120,Lagos,0.816,1,High
-ID_84XWM6C,CarSafe,Male,50,,0.0048,0,Low
-ID_85JUGZR,CarSafe,Male,51,,0.0037,0,Low
-ID_86IDRUH,Car Classic,Male,29,AJAO-ESTATE,0.1071,0,Medium
-ID_86XSH2I,Car Plus,Male,40,Lagos,0.1824,0,Medium
-ID_8B73ONC,Car Classic,Female,72,Benue,0.1533,0,Medium
-ID_8BGO1Y3,CarSafe,Male,40,,0.0048,0,Low
-ID_8BKKZM2,Customized Motor,Male,59,Oyo,0.0494,0,Low
-ID_8C66E3Z,Car Classic,Male,48,Ogun,0.1138,0,Medium
-ID_8DAVEUZ,CarSafe,Male,35,,0.0,0,Low
-ID_8DU6ZHR,Car Classic,Male,43,Lagos,0.1345,0,Medium
-ID_8HGGZJE,CarSafe,Male,65,,0.0048,0,Low
-ID_8HQMEO6,Car Classic,Female,34,Eti-Osa,0.2136,1,High
-ID_8JB9PB3,Car Classic,Male,38,Benue,0.1609,0,Medium
-ID_8LK5E68,Car Classic,,37,Abuja,0.0346,0,Low
-ID_8PLHP12,Car Plus,Male,28,,0.3127,1,High
-ID_8QB3YXM,Car Classic,Female,79,,0.0912,0,Medium
-ID_8SJRLC0,CarSafe,Male,38,,0.0048,0,Low
-ID_8SSN3XJ,CVTP,NOT STATED,18,Lagos,0.1141,0,Medium
-ID_8T4A0PY,CarSafe,Male,61,,0.0048,0,Low
-ID_8TU80AY,CarSafe,Female,45,,0.0028,0,Low
-ID_8UIW64K,CarSafe,Male,37,,0.0048,0,Low
-ID_8V4I3J3,Car Classic,Male,31,Lagos,0.154,0,Medium
-ID_8WII4K8,Car Classic,Male,33,Benue,0.1919,0,Medium
-ID_8YZ9EZW,Customized Motor,Female,65,Lagos,0.0277,0,Low
-ID_8Z5TOFH,Car Classic,Male,41,,0.1514,0,Medium
-ID_8ZSID4U,Car Classic,Male,37,,0.2725,1,High
-ID_8ZYS3LL,Car Classic,SEX,40,,0.0077,0,Low
-ID_9109CJ3,CarSafe,Female,45,,0.0028,0,Low
-ID_92LGNIM,Car Classic,Male,34,Onitsha-South,0.1568,0,Medium
-ID_92YSVHG,CarSafe,Male,51,,0.0048,0,Low
-ID_93J9V24,Car Classic,Male,48,,0.1377,0,Medium
-ID_94EWRCD,CVTP,Male,20,Lagos,0.1346,0,Medium
-ID_96R43NJ,Car Classic,Female,27,Lagos,0.2015,0,Medium
-ID_99WA45E,CVTP,Male,41,Lagos,0.2293,1,High
-ID_9ALJE5E,Car Classic,Male,35,,0.2691,1,High
-ID_9BYFZ8W,CarSafe,Male,20,,0.0,0,Low
-ID_9E1NCG0,Car Classic,Male,34,Lagos,0.2215,1,High
-ID_9EE2IJX,Customized Motor,Male,48,Oshodi-Isolo,0.021,0,Low
-ID_9EM97L6,CVTP,Entity,120,Lagos,0.1189,0,Medium
-ID_9GI6YKH,Car Classic,Female,37,Lagos,0.0474,0,Low
-ID_9H79TBJ,Car Classic,Female,40,Benue,0.2941,1,High
-ID_9KFTCP6,Car Classic,Male,45,Lagos,0.1827,0,Medium
-ID_9LEMRZ6,Car Classic,Male,40,,0.1163,0,Medium
-ID_9LR9KY6,Car Classic,NO GENDER,33,Lagos,0.2056,1,High
-ID_9M3KVVR,Car Classic,Male,29,,0.2281,1,High
-ID_9O1JGZH,Car Classic,Female,67,Benue,0.0354,0,Low
-ID_9OBM15I,Car Classic,Male,34,Warri-Central,0.2846,1,High
-ID_9QGR23A,CarSafe,Male,1,,0.0048,0,Low
-ID_9RCGSQG,Car Classic,Female,73,Ogun,0.0682,0,Medium
-ID_9S4N8ZN,CarSafe,Female,36,,0.0039,0,Low
-ID_9S8OYKH,Car Classic,Male,58,,0.0427,0,Low
-ID_9SJFJXD,CarSafe,Male,37,,0.0,0,Low
-ID_9SWSG86,Car Classic,Female,41,Lagos,0.1504,0,Medium
-ID_9TJAIEG,CarSafe,Female,40,,0.0048,0,Low
-ID_9VCH5K0,Car Classic,Female,67,Ifako-Ijaye,0.079,0,Medium
-ID_9VHAM97,Car Classic,Male,36,,0.3317,1,High
-ID_9XI4SHG,Customized Motor,Female,73,Amuwo-Odofin,0.0305,0,Low
-ID_A1GC9KN,CarSafe,Male,50,,0.0028,0,Low
-ID_A1YSYCA,CarSafe,Male,45,,0.0,0,Low
-ID_A31H9ND,Car Classic,Male,32,,0.0392,0,Low
-ID_A6MR659,CarSafe,Male,46,Lagos,0.0011,0,Low
-ID_A8Y237Y,CarSafe,Male,41,,0.0,0,Low
-ID_A92JKLT,CarSafe,Female,58,,0.0028,0,Low
-ID_A97IQ89,Car Classic,Female,26,Lagos,0.1097,0,Medium
-ID_A986X8E,Car Classic,Male,35,,0.2949,1,High
-ID_A9IUECA,Car Classic,Male,39,,0.0169,0,Low
-ID_AE89QN2,Car Classic,Male,38,Lagos,0.181,0,Medium
-ID_AEETQ8W,Customized Motor,Male,45,Eti-Osa,0.0174,0,Low
-ID_AFIMQ6E,Car Classic,Male,37,,0.1553,0,Medium
-ID_AGKC77D,Car Classic,Male,42,,0.2913,1,High
-ID_AGMJY5T,CarSafe,Male,48,,0.0048,0,Low
-ID_AHTUV55,Car Classic,Male,41,,0.2494,1,High
-ID_AJG3CAC,Car Classic,Female,66,,0.1127,0,Medium
-ID_AJHPJI6,CarSafe,Female,38,,0.0011,0,Low
-ID_AJPPU9E,Car Classic,Male,68,,0.1373,0,Medium
-ID_AJWX7XT,Car Classic,Female,42,Benue,0.1306,0,Medium
-ID_AKVAKMC,Car Classic,Female,28,,0.218,1,High
-ID_AL3KEWU,Car Classic,Male,62,Abuja-Municipal,0.079,0,Medium
-ID_AMDNLXG,Car Classic,Male,44,Eti-Osa,0.1477,0,Medium
-ID_ANG2MMD,CarSafe,Male,51,,0.0048,0,Low
-ID_AP6N4ZS,CarSafe,Male,42,,0.0011,0,Low
-ID_AQENFN0,Car Plus,Entity,26,Lagos,0.2786,1,High
-ID_AR1SMSP,Car Classic,Male,38,Lagos,0.1188,0,Medium
-ID_AR6W7UV,Car Classic,Male,49,Lagos,0.0584,0,Medium
-ID_ARWU38Q,CarSafe,Male,42,,0.0048,0,Low
-ID_AS3SFJP,Car Classic,Female,34,Amuwo-Odofin,0.1764,0,Medium
-ID_ASDEP72,CarSafe,Male,31,,0.0039,0,Low
-ID_ATF0Q95,Customized Motor,,72,Lagos,0.026,0,Low
-ID_ATUGFV8,Car Classic,Male,42,Ilorin-West,0.074,0,Medium
-ID_AUCNYLV,CarSafe,Male,46,,0.0048,0,Low
-ID_AVEQQ82,Car Plus,Male,41,Lagos,0.1714,0,Medium
-ID_AVM2820,Car Classic,Female,40,,0.0048,0,Low
-ID_AWGSUL4,Car Classic,Female,45,,0.0301,0,Low
-ID_AYYY0A3,Car Classic,Male,42,,0.3143,1,High
-ID_AZ0ISYU,Car Classic,Male,41,Lagos,0.2136,1,High
-ID_AZK93V5,Customized Motor,Male,53,Lagos,0.2681,1,High
-ID_AZY7EC6,CarSafe,Male,36,,0.0,0,Low
-ID_B05GH9K,Car Classic,Male,44,,0.2786,1,High
-ID_B1GAVTG,Car Classic,Male,61,,0.2278,1,High
-ID_B1GV8LW,CarSafe,Male,49,,0.0077,0,Low
-ID_B2XCG0K,Car Classic,Female,38,Lagos,0.079,0,Medium
-ID_B332EPW,Car Classic,Male,64,Kaduna-North,0.0196,0,Low
-ID_B4HDDLX,CarSafe,Female,56,,0.0,0,Low
-ID_B4VMPP9,CarSafe,Male,46,,0.002,0,Low
-ID_B8NX7IF,Customized Motor,,76,Lagos,0.0173,0,Low
-ID_B8PRXZO,CarSafe,Male,41,,0.0048,0,Low
-ID_B9UGW0D,CarSafe,Male,41,,0.0,0,Low
-ID_BA5HNHU,CarSafe,Male,40,,0.0215,0,Low
-ID_BAH84LK,Car Classic,Male,39,Lagos,0.2,0,Medium
-ID_BD6739G,Car Classic,Male,40,Lagos,0.1298,0,Medium
-ID_BEM8FSQ,Car Classic,Male,35,,0.3207,1,High
-ID_BFG7I9X,Customized Motor,Male,48,Imo,0.0048,0,Low
-ID_BHG9VIT,Customized Motor,Male,42,Lagos,0.0436,0,Low
-ID_BHMALH2,CarSafe,Female,40,,0.0011,0,Low
-ID_BI611IJ,CarSafe,Male,50,,0.0077,0,Low
-ID_BI83II5,CVTP,Male,81,Lagos,0.0849,0,Medium
-ID_BKQDDWK,Car Classic,Female,27,Obia-Akpor,0.3404,1,High
-ID_BL483I6,Car Classic,Female,44,,0.2196,1,High
-ID_BOM463R,CarSafe,Female,37,,0.0039,0,Low
-ID_BOPL2VU,Customized Motor,,120,Lagos,0.0048,0,Low
-ID_BP4HAN5,Car Classic,Male,45,Enugu-North,0.1159,0,Medium
-ID_BQ0INL0,Car Classic,Male,53,Ibeju-Lekki,0.1633,0,Medium
-ID_BQ4NUZJ,Car Classic,Male,39,Benue,0.418,1,High
-ID_BQLKXVF,Car Classic,Female,54,Eti-Osa,0.0613,0,Medium
-ID_BQTKP2X,Car Classic,Male,40,,0.0181,0,Low
-ID_BQTXFO2,Car Classic,Male,40,Eti-Osa,0.1212,0,Medium
-ID_BSHOKGG,Car Classic,Male,36,Lagos,0.3742,1,High
-ID_BU3JH1P,Car Classic,Male,34,,0.273,1,High
-ID_BVLHKA6,CarSafe,Male,50,,0.0077,0,Low
-ID_BW545IP,Car Classic,Female,53,,0.0392,0,Low
-ID_BX1PNZ6,CarSafe,Entity,93,Lagos,0.0128,0,Low
-ID_BXEW3DI,CarFlex,Male,35,,0.2367,1,High
-ID_BXHF7I6,Car Classic,,30,Abuja,0.2007,0,Medium
-ID_BXOR2L2,Car Classic,Male,31,Benue,0.0631,0,Medium
-ID_BYJ6T5I,CarSafe,Male,50,,0.0,0,Low
-ID_BZHFQCF,CarSafe,Male,1,,0.0028,0,Low
-ID_BZXPYDI,Car Classic,Male,44,Amuwo-Odofin,0.1539,0,Medium
-ID_C06VJ0D,Car Classic,Female,30,Benue,0.1796,0,Medium
-ID_C1OSR8U,Customized Motor,Female,73,Amuwo-Odofin,0.0196,0,Low
-ID_C24C4ZI,Car Plus,Male,32,Abuja,0.3404,1,High
-ID_C2GERS9,Car Classic,SEX,30,,0.0123,0,Low
-ID_C3QZT5Q,CarSafe,Joint Gender,50,,0.0028,0,Low
-ID_C4KKETQ,CarSafe,Male,37,,0.0048,0,Low
-ID_C56MFN3,Car Classic,Female,43,Benue,0.0545,0,Medium
-ID_C5IHY1C,Car Classic,Male,37,Benue,0.144,0,Medium
-ID_C6TX181,Customized Motor,Male,12,Lagos,0.0174,0,Low
-ID_C71D3A7,CarSafe,Male,1,,0.0048,0,Low
-ID_C8CCIA2,Car Classic,Male,41,Lagos,0.0369,0,Low
-ID_CA5JTDM,CarSafe,Male,-26,,0.0048,0,Low
-ID_CA7ZGED,Car Plus,Female,33,,0.0512,0,Medium
-ID_CAYB8EF,Customized Motor,NO GENDER,71,Lagos,0.0228,0,Low
-ID_CB61XZO,Car Classic,Male,38,Amuwo-Odofin,0.1839,0,Medium
-ID_CC1G80E,Car Classic,Male,34,Benue,0.173,0,Medium
-ID_CCQ9BMN,Car Classic,Male,45,,0.3289,1,High
-ID_CDCOJF0,Car Classic,Male,39,,0.2334,1,High
-ID_CE2O47Y,CarSafe,Male,44,Lagos,0.0048,0,Low
-ID_CEFAGHF,Car Classic,Female,83,Lagos,0.0383,0,Low
-ID_CF3LVGW,Car Classic,Male,37,Lagos,0.1691,0,Medium
-ID_CHL6YQ1,Car Classic,Female,73,Lagos,0.2116,1,High
-ID_CHQ2Q0I,CarSafe,Female,46,,0.0028,0,Low
-ID_CIXNIAP,CarSafe,Male,61,Benue,0.0048,0,Low
-ID_CKE1AM1,CarSafe,Male,46,,0.0,0,Low
-ID_CLS9I02,Motor Cycle,Female,52,Lagos,0.1203,0,Medium
-ID_CMI6RQG,Car Classic,Entity,12,Lagos,0.0724,0,Medium
-ID_CMRTJBR,Car Classic,Male,39,Abuja,0.1477,0,Medium
-ID_CMYI7J5,CarSafe,Female,37,,0.0,0,Low
-ID_CNS5HE6,Car Classic,Male,32,Lagos,0.1793,0,Medium
-ID_CQ2AYPT,Car Classic,Male,81,,0.0451,0,Low
-ID_CR8Q1P3,Car Classic,Male,34,,0.0323,0,Low
-ID_CRKGW6W,CarSafe,Female,40,,0.0,0,Low
-ID_CS8N34X,Car Classic,Male,68,Benue,0.0287,0,Low
-ID_CSFMSWE,CarSafe,Male,1,,0.0048,0,Low
-ID_CV2ZI8A,Car Classic,Female,36,Abuja-Municipal,0.3341,1,High
-ID_CVGHV4Z,Car Classic,Female,34,,0.0291,0,Low
-ID_CW7EMY5,CarFlex,Female,26,,0.259,1,High
-ID_CWKRR27,CVTP,Male,120,Lagos,0.178,0,Medium
-ID_CX2VNG5,Car Classic,Male,43,Lagos,0.1839,0,Medium
-ID_CX6AUI4,Car Classic,Female,64,,0.0463,0,Low
-ID_CX9F4HQ,Car Classic,Male,57,Lagos,0.1079,0,Medium
-ID_D0J8CM2,Car Classic,Female,33,,0.2362,1,High
-ID_D129846,Car Classic,Female,41,Lagos,0.1812,0,Medium
-ID_D1A2Y4C,Car Classic,NOT STATED,31,,0.0296,0,Low
-ID_D1DDZOH,Car Classic,Female,33,,0.1299,0,Medium
-ID_D1HE2OH,CVTP,Male,44,Ogun,0.2981,1,High
-ID_D1I9WUT,CarSafe,Male,44,,0.0011,0,Low
-ID_D1SFWTH,Car Classic,Male,51,Lagos,0.1242,0,Medium
-ID_D1X94IB,Car Classic,Female,49,,0.09,0,Medium
-ID_D2PWK2I,CarSafe,Male,37,,0.0048,0,Low
-ID_D33HFLQ,Customized Motor,,120,Lagos,0.0077,0,Low
-ID_D4B39A9,CVTP,Entity,120,Lagos,0.2041,1,High
-ID_D6QF4ZS,CarFlex,Male,41,,0.2401,1,High
-ID_D6ZJ8ZX,CarSafe,Female,41,,0.0,0,Low
-ID_D7GRYHH,Car Classic,Male,50,Eti-Osa,0.1216,0,Medium
-ID_D8B80VB,Car Classic,Male,42,Lagos,0.2369,1,High
-ID_D8GN1Y7,CarSafe,Male,44,,0.0,0,Low
-ID_DALAH00,Car Classic,Male,45,,0.0315,0,Low
-ID_DBRNSHR,Car Classic,Male,51,,0.2535,1,High
-ID_DBX22WN,CarSafe,Male,40,,0.0039,0,Low
-ID_DE3HDS6,CarSafe,Female,37,,0.0048,0,Low
-ID_DEJW3IQ,CarSafe,Male,1,,0.0039,0,Low
-ID_DF2ULTO,Car Classic,Female,45,,0.1382,0,Medium
-ID_DLL6003,CarSafe,Male,36,Benue,0.0039,0,Low
-ID_DLWKQR0,Car Classic,Male,39,,0.0972,0,Medium
-ID_DLZS4AT,CarSafe,Male,1,,0.0048,0,Low
-ID_DM13VTV,Car Classic,Male,40,,0.2047,1,High
-ID_DMLC7T1,Car Classic,Female,37,Port-Harcourt,0.1904,0,Medium
-ID_DP5QDU3,Car Classic,Male,34,Lagos,0.2954,1,High
-ID_DQVT7EJ,CarFlex,Female,36,,0.0238,0,Low
-ID_DQVY09B,CarSafe,Male,42,,0.0449,0,Low
-ID_DTOCSH6,Car Classic,Male,53,Lagos,0.1747,0,Medium
-ID_DTW1LHO,CarSafe,Male,50,,0.0037,0,Low
-ID_DU1GJ98,CarSafe,Male,50,,0.0,0,Low
-ID_DU9OUVE,CarSafe,Female,31,,0.0048,0,Low
-ID_DVJFDXP,CarSafe,Male,48,,0.002,0,Low
-ID_DWHAI23,Car Plus,Male,45,,0.2092,1,High
-ID_DWSRG0C,CarSafe,Male,35,,0.0048,0,Low
-ID_DX2QVTX,Car Classic,Male,44,Edo,0.3057,1,High
+ID,ProductName,Gender,Age,State,claim_probability,flagged,risk_tier
+ID_01QM0NU,Car Classic,Female,46,Abuja-Municipal,0.109,0,Medium
+ID_024NJLZ,Car Classic,Male,32,Benue,0.1443,0,Medium
+ID_02NOVWQ,Car Classic,Female,45,Abuja,0.0919,0,Medium
+ID_02VSP68,CarSafe,Female,58,,0.009,0,Low
+ID_02YB37K,Car Classic,,120,Lagos,0.1032,0,Medium
+ID_04OFD80,Car Classic,Male,64,Lagos,0.0537,0,Medium
+ID_04UA1UO,Car Classic,Female,120,Lagos,0.1397,0,Medium
+ID_06QWOUO,Car Classic,Female,35,Lagos,0.2405,1,High
+ID_06SOU7C,Car Classic,,22,Lagos,0.1655,0,Medium
+ID_0CRE393,Car Classic,Male,38,Obia-Akpor,0.1014,0,Medium
+ID_0D598MI,Car Classic,Female,40,Obia-Akpor,0.241,1,High
+ID_0EUIYTC,CarSafe,Male,39,,0.0405,0,Low
+ID_0FBQCMF,Car Classic,Female,72,,0.1067,0,Medium
+ID_0G32KK0,Car Classic,Male,36,,0.0578,0,Medium
+ID_0G8LN29,Car Classic,NOT STATED,7,,0.0226,0,Low
+ID_0HZ0SGK,Car Classic,Male,36,Obia-Akpor,0.2151,1,High
+ID_0IEWNLE,CarSafe,Female,20,,0.0034,0,Low
+ID_0IG9TFC,Car Classic,Male,37,,0.3111,1,High
+ID_0J11QD0,Car Classic,Male,36,Benue,0.1862,1,High
+ID_0KI5LO5,Car Classic,Male,48,Lagos,0.0714,0,Medium
+ID_0KIV90L,Car Classic,Female,66,,0.142,0,Medium
+ID_0MOXT38,CarSafe,Male,39,,0.0278,0,Low
+ID_0N6C2N6,CarSafe,Male,46,,0.0095,0,Low
+ID_0NJQCGC,CVTP,,34,Lagos,0.1563,0,Medium
+ID_0OY6BWD,Car Classic,Female,70,Ijebu-Ode,0.0382,0,Low
+ID_0P00KVT,CarSafe,Male,39,,0.0059,0,Low
+ID_0PAPPE2,Car Classic,,42,Lagos,0.0503,0,Medium
+ID_0PX089J,Car Classic,Male,45,Lagos,0.206,1,High
+ID_0SJ3H22,Car Classic,Male,61,,0.0539,0,Medium
+ID_0U1TI1O,CarSafe,Male,39,,0.005,0,Low
+ID_0VSJD2V,Car Classic,Female,51,Lagos,0.1511,0,Medium
+ID_0VW4ENS,Car Classic,Male,37,Lagos,0.3125,1,High
+ID_0WI1PKC,Car Classic,Female,28,,0.1069,0,Medium
+ID_0XBP65Y,Car Plus,Male,58,,0.1636,0,Medium
+ID_0XWTUD1,CarSafe,Male,39,,0.0255,0,Low
+ID_0XYBQSZ,CarSafe,Male,45,,0.0176,0,Low
+ID_0YY2WTH,Car Classic,Male,36,,0.0288,0,Low
+ID_0Z10C2X,CVTP,Entity,20,Osun,0.1009,0,Medium
+ID_113L0WC,Car Classic,Entity,20,Eti-Osa,0.0338,0,Low
+ID_12LAA0M,CarSafe,Male,50,,0.0338,0,Low
+ID_14E64YO,CVTP,NO GENDER,25,Lagos,0.6648,1,High
+ID_14PTJAR,Car Classic,Male,60,Warri-Central,0.0603,0,Medium
+ID_15E6VNK,Car Classic,Female,44,Lagos,0.1951,1,High
+ID_18GG600,Customized Motor,,75,Oyo,0.012,0,Low
+ID_18YKWD3,Car Classic,Joint Gender,38,,0.0508,0,Medium
+ID_19Y74F3,CVTP,Male,50,,0.0468,0,Low
+ID_1A892BZ,Car Classic,Male,60,,0.0493,0,Low
+ID_1BB9A3U,Car Classic,Female,42,Lagos,0.0716,0,Medium
+ID_1BHINKZ,Car Classic,Female,38,,0.1699,0,Medium
+ID_1CE0FXA,Car Classic,Female,48,,0.022,0,Low
+ID_1DGETB8,Car Classic,,20,Benue,0.0069,0,Low
+ID_1DY15LV,Car Classic,Female,38,,0.0195,0,Low
+ID_1F7S4BX,Car Classic,NO GENDER,20,Benue,0.0215,0,Low
+ID_1FON9ZU,CarSafe,Female,20,,0.0039,0,Low
+ID_1FONKDO,Car Classic,Female,56,,0.2583,1,High
+ID_1GJMKH8,CarSafe,Male,26,,0.0114,0,Low
+ID_1GORHQO,Car Classic,Female,32,,0.1685,0,Medium
+ID_1MHPLTV,CarSafe,Male,45,,0.0113,0,Low
+ID_1O6QEW2,Car Classic,Male,120,Lagos,0.0989,0,Medium
+ID_1OIPLKX,Car Classic,Male,34,Eti-Osa,0.3475,1,High
+ID_1QAE16E,Car Classic,Male,120,Lagos,0.124,0,Medium
+ID_1QQW9CU,Car Classic,Male,27,,0.0686,0,Medium
+ID_1RR0Y6C,Car Classic,Male,37,,0.3016,1,High
+ID_1RZN8I3,CarSafe,Male,2,,0.0067,0,Low
+ID_1UON1RT,Car Classic,Female,69,Anambra,0.0266,0,Low
+ID_1VP88Q5,Car Classic,Male,35,,0.3839,1,High
+ID_1WLRCU0,CarSafe,Female,60,,0.0059,0,Low
+ID_1YRBDWT,Car Classic,Male,46,Kaduna,0.1495,0,Medium
+ID_1YW7WT1,CarSafe,NOT STATED,40,,0.0106,0,Low
+ID_1ZI8ZSZ,Car Classic,Male,-12,Lagos,0.0799,0,Medium
+ID_1ZZU3IR,Customized Motor,Female,45,,0.0175,0,Low
+ID_244J85K,Car Classic,Male,36,,0.4368,1,High
+ID_25U943Y,Car Classic,Male,63,Enugu-North,0.018,0,Low
+ID_267N5A8,Car Classic,,45,Benue,0.0907,0,Medium
+ID_289CWU4,CarSafe,Male,81,,0.0053,0,Low
+ID_2AI4597,CVTP,Male,34,Lagos,0.1088,0,Medium
+ID_2B2FYSI,CarSafe,Male,32,,0.0063,0,Low
+ID_2B3U82F,CarFlex,Female,36,,0.1182,0,Medium
+ID_2C29BYK,Customized Motor,Female,56,Lagos,0.0435,0,Low
+ID_2D0ZF96,CarSafe,Female,49,Benue,0.007,0,Low
+ID_2H2K4QE,CarSafe,Female,33,,0.009,0,Low
+ID_2L2XPWT,CarSafe,Female,68,,0.0067,0,Low
+ID_2O8MDN1,Car Plus,Male,30,,0.0814,0,Medium
+ID_2P5J05Q,Car Classic,Male,36,Ibeju-Lekki,0.2099,1,High
+ID_2QGOGUG,Car Classic,Male,58,Abuja-Municipal,0.0601,0,Medium
+ID_2U5W13T,Car Classic,Female,37,,0.2788,1,High
+ID_2VKUIGB,CarSafe,Female,41,,0.0045,0,Low
+ID_2Y0JRLS,Car Classic,Female,120,Lagos,0.1103,0,Medium
+ID_2Z3GNJ7,Car Classic,Male,37,Ifako-Ijaye,0.6132,1,High
+ID_2Z7D1E4,Car Classic,Male,80,,0.1725,0,Medium
+ID_30MTKD4,CarSafe,Female,40,,0.019,0,Low
+ID_32FN3HQ,CarSafe,Male,56,,0.0043,0,Low
+ID_33CICFM,Car Classic,Male,47,,0.2743,1,High
+ID_34KLMJ7,CarSafe,Male,41,,0.0052,0,Low
+ID_35JICYR,Car Classic,SEX,33,,0.0072,0,Low
+ID_3780D61,CarSafe,Male,39,,0.0065,0,Low
+ID_37SOGMD,Car Classic,Female,37,Oshodi-Isolo,0.1428,0,Medium
+ID_38SMIQ3,Car Classic,Male,50,Lagos,0.1538,0,Medium
+ID_39IKGU7,Car Classic,Female,38,Obia-Akpor,0.4024,1,High
+ID_3ADSMO6,Car Classic,Female,38,,0.1596,0,Medium
+ID_3B2AGCH,Car Classic,Entity,45,Lagos,0.1305,0,Medium
+ID_3CFOCEH,Car Classic,Entity,120,Lagos,0.0392,0,Low
+ID_3F65EZE,CarSafe,Male,36,,0.0053,0,Low
+ID_3I0E5SI,Car Classic,Male,50,Lagos,0.0463,0,Low
+ID_3I78S34,CarSafe,Male,40,,0.0053,0,Low
+ID_3MSHMQW,CarFlex,Male,37,,0.0204,0,Low
+ID_3OA0G45,Car Classic,Joint Gender,35,Ibadan-West,0.1168,0,Medium
+ID_3OACKAV,Car Classic,Female,38,,0.1992,1,High
+ID_3OH4H7Z,CarSafe,Female,40,,0.0156,0,Low
+ID_3OLL3A8,CarSafe,Female,35,,0.0065,0,Low
+ID_3PSQ5Y1,Car Classic,Female,42,,0.2461,1,High
+ID_3Q78KPI,Car Classic,Female,45,Eti-Osa,0.0706,0,Medium
+ID_3RQ6DDU,CarSafe,Male,41,,0.0151,0,Low
+ID_3SCYD4I,CarSafe,Male,40,,0.014,0,Low
+ID_3SS1WAG,Car Classic,Male,66,,0.0171,0,Low
+ID_3TKP4M2,Car Classic,Female,40,Abuja-Municipal,0.3266,1,High
+ID_3VAANJU,Car Classic,Female,41,,0.0277,0,Low
+ID_3ZWA47Q,Car Classic,Female,76,,0.0703,0,Medium
+ID_41QVH42,Car Classic,Male,53,,0.0894,0,Medium
+ID_42YEFMZ,Car Classic,Male,54,Lagos,0.1322,0,Medium
+ID_43AGYEM,Car Classic,Female,31,,0.2438,1,High
+ID_44JR273,CarSafe,Male,46,,0.0089,0,Low
+ID_44NBH9P,Car Classic,Male,43,,0.2111,1,High
+ID_44PIBC6,Muuve,NO GENDER,120,Lagos,0.3954,1,High
+ID_44XEX1S,Car Classic,Male,44,Lagos,0.2918,1,High
+ID_45S72TX,Car Classic,Male,41,,0.1658,0,Medium
+ID_48BP60K,CarSafe,Female,48,,0.017,0,Low
+ID_48BZKV6,CarSafe,Female,50,,0.0046,0,Low
+ID_48R3MES,Car Classic,Male,36,Lagos,0.3159,1,High
+ID_48Y2QMS,CarSafe,Male,68,,0.0104,0,Low
+ID_49K22M5,Car Classic,Male,39,,0.3642,1,High
+ID_49Q5M8L,Car Classic,Male,31,,0.3243,1,High
+ID_4AN1ETY,CarSafe,Male,28,Lagos,0.0065,0,Low
+ID_4E3EGN3,Car Plus,Female,71,,0.0686,0,Medium
+ID_4E551E7,Car Classic,Male,57,Lagos,0.1611,0,Medium
+ID_4G6OD17,CarSafe,Female,30,,0.0055,0,Low
+ID_4HOZPIV,CarSafe,Male,41,,0.0058,0,Low
+ID_4HWMHOJ,CarSafe,Male,20,,0.0061,0,Low
+ID_4IV59U8,CarSafe,Female,56,,0.0122,0,Low
+ID_4KK2ECZ,Car Classic,Male,45,Warri-Central,0.2543,1,High
+ID_4KM1M1P,Car Classic,Female,36,,0.0407,0,Low
+ID_4KSURGT,CarSafe,Male,57,,0.0189,0,Low
+ID_4KVCIBH,CarSafe,Male,45,,0.0109,0,Low
+ID_4MA0ULH,Car Classic,Female,40,,0.1447,0,Medium
+ID_4NRO90W,Car Classic,Male,39,Lagos,0.1107,0,Medium
+ID_4QH4OCN,Car Classic,Female,28,,0.4526,1,High
+ID_4SMZ3ZC,Car Classic,Male,32,Oshodi-Isolo,0.3646,1,High
+ID_4VW1JG8,CarSafe,Male,53,,0.008,0,Low
+ID_4W7O08X,CarSafe,Male,46,,0.0097,0,Low
+ID_4YNX5VX,Car Classic,Female,39,Lagos,0.075,0,Medium
+ID_542SPU2,Car Classic,Male,43,Lagos,0.2665,1,High
+ID_543T4OB,CarSafe,Female,35,,0.0085,0,Low
+ID_55FCXPG,Car Classic,Male,1,,0.2115,1,High
+ID_56KMB77,Customized Motor,,20,Lagos,0.0264,0,Low
+ID_58W38SL,Car Classic,Female,35,Obia-Akpor,0.2147,1,High
+ID_59N3T1Y,CarSafe,Male,40,,0.0098,0,Low
+ID_5AR9T9X,CarSafe,Male,36,,0.0053,0,Low
+ID_5B6V98F,Car Classic,Female,35,,0.2127,1,High
+ID_5BUL87R,CarFlex,Female,35,,0.225,1,High
+ID_5FWCPID,Car Classic,Male,33,Benue,0.2016,1,High
+ID_5HUPGBM,Car Classic,Female,29,,0.0107,0,Low
+ID_5IC2193,Car Classic,Male,61,Lagelu-North,0.0245,0,Low
+ID_5J8G32Q,CarSafe,NOT STATED,40,,0.003,0,Low
+ID_5JJQGZX,CVTP,Male,120,Lagos,0.3855,1,High
+ID_5JS3778,CarSafe,Male,50,,0.014,0,Low
+ID_5K809A9,CarSafe,Female,30,,0.0049,0,Low
+ID_5KD0JFS,Car Classic,Male,60,,0.108,0,Medium
+ID_5LNAVH7,Car Classic,Female,66,Lagos,0.0379,0,Low
+ID_5MAHPKR,CarSafe,Male,40,,0.022,0,Low
+ID_5MXINK3,CarSafe,Female,40,,0.019,0,Low
+ID_5RH3ML9,CarSafe,Male,50,,0.0143,0,Low
+ID_5SVOBDN,Customized Motor,Male,54,Lagos,0.8612,1,High
+ID_5TK6Q6V,Car Classic,Male,45,,0.2584,1,High
+ID_5TRKUIB,Car Classic,Male,31,,0.2498,1,High
+ID_5UNWWXZ,CarSafe,Female,39,,0.0163,0,Low
+ID_5W5B7G5,CarSafe,Male,20,,0.0071,0,Low
+ID_5X0TO3K,Car Classic,Male,43,Lagos,0.3097,1,High
+ID_5Z6I5U9,Customized Motor,,38,Lagos,0.0035,0,Low
+ID_5ZETLRN,Car Classic,Male,52,Lagos,0.4929,1,High
+ID_601083A,CarSafe,Male,41,,0.0141,0,Low
+ID_606NEYQ,Car Classic,Male,46,Lagos,0.0406,0,Low
+ID_60ZAZSF,Car Plus,Female,41,Lagos,0.2145,1,High
+ID_61V7TLI,CarSafe,Female,41,,0.0048,0,Low
+ID_61WJKEQ,CarSafe,Male,40,,0.0058,0,Low
+ID_61YHUPM,Car Classic,Male,43,Ibadan-West,0.1807,0,Medium
+ID_636FWY8,Car Classic,Male,45,,0.2647,1,High
+ID_65F160A,CarSafe,Male,30,,0.0055,0,Low
+ID_65MICD7,CarSafe,Female,50,,0.0073,0,Low
+ID_65W54GY,Car Classic,Male,35,,0.0542,0,Medium
+ID_65ZO1JA,Car Classic,Male,-12,Lagos,0.0655,0,Medium
+ID_6AC7IOY,CarSafe,Male,1,,0.0285,0,Low
+ID_6E7U3J2,Car Classic,Male,75,Lagos,0.126,0,Medium
+ID_6I37JUV,Car Classic,Female,39,Obia-Akpor,0.3331,1,High
+ID_6IOTXI6,Car Classic,Male,67,Warri-Central,0.1249,0,Medium
+ID_6J67ZMY,CarSafe,Female,51,,0.0101,0,Low
+ID_6JEYVLP,CarSafe,Male,35,,0.029,0,Low
+ID_6JKHKXU,Car Classic,Male,39,Abuja-Municipal,0.2643,1,High
+ID_6K3O0LW,CarSafe,Female,46,Abuja-Municipal,0.0034,0,Low
+ID_6KAEC3N,Car Classic,Female,24,,0.0502,0,Medium
+ID_6LQBFPC,Car Classic,Female,7,Lagos,0.123,0,Medium
+ID_6NH3AX4,CarSafe,Male,35,,0.0063,0,Low
+ID_6NW6V26,CarSafe,Male,55,Warri-Central,0.0062,0,Low
+ID_6RE9WU7,Car Classic,Female,42,,0.033,0,Low
+ID_6VQYSYR,CarSafe,Male,31,,0.0099,0,Low
+ID_6W55QIO,Car Classic,Male,50,Lagos,0.1538,0,Medium
+ID_6XLUCSR,Car Classic,Male,46,Benue,0.3124,1,High
+ID_6ZMGQZM,Car Classic,Female,36,Lagos,0.1112,0,Medium
+ID_6ZYACOB,Car Classic,Female,35,Benue,0.0641,0,Medium
+ID_74DW007,CarSafe,Male,36,,0.0084,0,Low
+ID_76ILCPX,Car Classic,Female,45,Eti-Osa,0.0556,0,Medium
+ID_76PJNB8,Car Classic,Female,41,Ibadan-North,0.2021,1,High
+ID_770ADXK,Car Classic,Male,32,,0.0516,0,Medium
+ID_78CCJ1W,Car Classic,Male,48,Lagos,0.0804,0,Medium
+ID_78N1D07,CarSafe,Male,44,,0.0112,0,Low
+ID_78Y5THE,CarFlex,Male,42,,0.3006,1,High
+ID_79L4P0R,Car Classic,Male,42,Lagos,0.242,1,High
+ID_7ATNABD,CarSafe,Male,31,,0.0091,0,Low
+ID_7AXWSZ8,Car Classic,Female,28,,0.1069,0,Medium
+ID_7B58W8F,Car Classic,Male,46,,0.0285,0,Low
+ID_7CPR6R1,Car Classic,Male,30,,0.5396,1,High
+ID_7DJ6GXA,CarSafe,Male,41,,0.0055,0,Low
+ID_7DP4IRV,CarSafe,Joint Gender,60,,0.0106,0,Low
+ID_7ESW1SZ,CarSafe,Male,4,,0.0137,0,Low
+ID_7HJQ7CZ,CarSafe,Male,40,,0.0254,0,Low
+ID_7HSCQJM,Car Classic,Male,35,,0.4051,1,High
+ID_7I1HYH0,Car Classic,Female,67,Lagos,0.0526,0,Medium
+ID_7JRLHSQ,Car Classic,SEX,33,,0.0078,0,Low
+ID_7K74VWH,Car Classic,Male,42,Lagos,0.1185,0,Medium
+ID_7L11AQF,Car Classic,Joint Gender,53,Lagos,0.0682,0,Medium
+ID_7L5CZWD,CarSafe,Female,30,,0.006,0,Low
+ID_7MB3CWX,CarSafe,Male,40,Lagos,0.0136,0,Low
+ID_7MI9SFB,Car Classic,Male,40,,0.2923,1,High
+ID_7MKNEUA,Car Classic,Female,35,Lagos,0.2379,1,High
+ID_7RVPYO5,Car Classic,Male,45,Eti-Osa,0.0541,0,Medium
+ID_7SMI4MK,CarSafe,Male,61,,0.0065,0,Low
+ID_7URN926,Car Classic,Female,44,Lagos,0.0675,0,Medium
+ID_7VMJ2O9,Car Classic,Female,48,Lagos,0.2182,1,High
+ID_7X1VG7O,Car Classic,,120,Lagos,0.0399,0,Low
+ID_7XDFNX5,Car Classic,Female,38,Port-Harcourt,0.0678,0,Medium
+ID_7XUSFIH,Car Classic,Male,48,,0.1471,0,Medium
+ID_801WUDB,Customized Motor,Joint Gender,20,Lagos,0.0305,0,Low
+ID_80IG240,Car Classic,Male,74,Benue,0.1212,0,Medium
+ID_80J2EKL,CarSafe,Female,35,,0.0085,0,Low
+ID_80UY1GB,Car Classic,,120,Lagos,0.0423,0,Low
+ID_817MAPV,Car Classic,Female,37,,0.1581,0,Medium
+ID_81FOB1Z,CarSafe,Male,51,Abuja-Municipal,0.0143,0,Low
+ID_82ZMS27,CarSafe,Male,31,,0.0101,0,Low
+ID_83M3D6U,CarSafe,Male,21,,0.0047,0,Low
+ID_83NJU2D,Muuve,,120,Lagos,0.6921,1,High
+ID_84XWM6C,CarSafe,Male,50,,0.0141,0,Low
+ID_85JUGZR,CarSafe,Male,51,,0.013,0,Low
+ID_86IDRUH,Car Classic,Male,29,AJAO-ESTATE,0.1308,0,Medium
+ID_86XSH2I,Car Plus,Male,40,Lagos,0.0903,0,Medium
+ID_8B73ONC,Car Classic,Female,72,Benue,0.1508,0,Medium
+ID_8BGO1Y3,CarSafe,Male,40,,0.0323,0,Low
+ID_8BKKZM2,Customized Motor,Male,59,Oyo,0.054,0,Medium
+ID_8C66E3Z,Car Classic,Male,48,Ogun,0.1106,0,Medium
+ID_8DAVEUZ,CarSafe,Male,35,,0.0057,0,Low
+ID_8DU6ZHR,Car Classic,Male,43,Lagos,0.0607,0,Medium
+ID_8HGGZJE,CarSafe,Male,65,,0.0157,0,Low
+ID_8HQMEO6,Car Classic,Female,34,Eti-Osa,0.2861,1,High
+ID_8JB9PB3,Car Classic,Male,38,Benue,0.1658,0,Medium
+ID_8LK5E68,Car Classic,,37,Abuja,0.0171,0,Low
+ID_8PLHP12,Car Plus,Male,28,,0.3072,1,High
+ID_8QB3YXM,Car Classic,Female,79,,0.2017,1,High
+ID_8SJRLC0,CarSafe,Male,38,,0.0282,0,Low
+ID_8SSN3XJ,CVTP,NOT STATED,18,Lagos,0.0762,0,Medium
+ID_8T4A0PY,CarSafe,Male,61,,0.0115,0,Low
+ID_8TU80AY,CarSafe,Female,45,,0.008,0,Low
+ID_8UIW64K,CarSafe,Male,37,,0.0237,0,Low
+ID_8V4I3J3,Car Classic,Male,31,Lagos,0.2568,1,High
+ID_8WII4K8,Car Classic,Male,33,Benue,0.2261,1,High
+ID_8YZ9EZW,Customized Motor,Female,65,Lagos,0.0293,0,Low
+ID_8Z5TOFH,Car Classic,Male,41,,0.1277,0,Medium
+ID_8ZSID4U,Car Classic,Male,37,,0.3007,1,High
+ID_8ZYS3LL,Car Classic,SEX,40,,0.0068,0,Low
+ID_9109CJ3,CarSafe,Female,45,,0.0072,0,Low
+ID_92LGNIM,Car Classic,Male,34,Onitsha-South,0.0834,0,Medium
+ID_92YSVHG,CarSafe,Male,51,,0.0264,0,Low
+ID_93J9V24,Car Classic,Male,48,,0.1956,1,High
+ID_94EWRCD,CVTP,Male,20,Lagos,0.068,0,Medium
+ID_96R43NJ,Car Classic,Female,27,Lagos,0.2173,1,High
+ID_99WA45E,CVTP,Male,41,Lagos,0.1588,0,Medium
+ID_9ALJE5E,Car Classic,Male,35,,0.2697,1,High
+ID_9BYFZ8W,CarSafe,Male,20,,0.0047,0,Low
+ID_9E1NCG0,Car Classic,Male,34,Lagos,0.2068,1,High
+ID_9EE2IJX,Customized Motor,Male,48,Oshodi-Isolo,0.025,0,Low
+ID_9EM97L6,CVTP,Entity,120,Lagos,0.1312,0,Medium
+ID_9GI6YKH,Car Classic,Female,37,Lagos,0.0672,0,Medium
+ID_9H79TBJ,Car Classic,Female,40,Benue,0.4453,1,High
+ID_9KFTCP6,Car Classic,Male,45,Lagos,0.1613,0,Medium
+ID_9LEMRZ6,Car Classic,Male,40,,0.0974,0,Medium
+ID_9LR9KY6,Car Classic,NO GENDER,33,Lagos,0.1376,0,Medium
+ID_9M3KVVR,Car Classic,Male,29,,0.1883,1,High
+ID_9O1JGZH,Car Classic,Female,67,Benue,0.0839,0,Medium
+ID_9OBM15I,Car Classic,Male,34,Warri-Central,0.0953,0,Medium
+ID_9QGR23A,CarSafe,Male,1,,0.013,0,Low
+ID_9RCGSQG,Car Classic,Female,73,Ogun,0.018,0,Low
+ID_9S4N8ZN,CarSafe,Female,36,,0.0064,0,Low
+ID_9S8OYKH,Car Classic,Male,58,,0.0405,0,Low
+ID_9SJFJXD,CarSafe,Male,37,,0.0052,0,Low
+ID_9SWSG86,Car Classic,Female,41,Lagos,0.1244,0,Medium
+ID_9TJAIEG,CarSafe,Female,40,,0.0134,0,Low
+ID_9VCH5K0,Car Classic,Female,67,Ifako-Ijaye,0.1154,0,Medium
+ID_9VHAM97,Car Classic,Male,36,,0.2966,1,High
+ID_9XI4SHG,Customized Motor,Female,73,Amuwo-Odofin,0.0293,0,Low
+ID_A1GC9KN,CarSafe,Male,50,,0.0093,0,Low
+ID_A1YSYCA,CarSafe,Male,45,,0.0107,0,Low
+ID_A31H9ND,Car Classic,Male,32,,0.0739,0,Medium
+ID_A6MR659,CarSafe,Male,46,Lagos,0.0046,0,Low
+ID_A8Y237Y,CarSafe,Male,41,,0.0062,0,Low
+ID_A92JKLT,CarSafe,Female,58,,0.0065,0,Low
+ID_A97IQ89,Car Classic,Female,26,Lagos,0.1086,0,Medium
+ID_A986X8E,Car Classic,Male,35,,0.2354,1,High
+ID_A9IUECA,Car Classic,Male,39,,0.0348,0,Low
+ID_AE89QN2,Car Classic,Male,38,Lagos,0.2129,1,High
+ID_AEETQ8W,Customized Motor,Male,45,Eti-Osa,0.0222,0,Low
+ID_AFIMQ6E,Car Classic,Male,37,,0.1511,0,Medium
+ID_AGKC77D,Car Classic,Male,42,,0.3974,1,High
+ID_AGMJY5T,CarSafe,Male,48,,0.0091,0,Low
+ID_AHTUV55,Car Classic,Male,41,,0.4128,1,High
+ID_AJG3CAC,Car Classic,Female,66,,0.1095,0,Medium
+ID_AJHPJI6,CarSafe,Female,38,,0.0052,0,Low
+ID_AJPPU9E,Car Classic,Male,68,,0.1958,1,High
+ID_AJWX7XT,Car Classic,Female,42,Benue,0.1568,0,Medium
+ID_AKVAKMC,Car Classic,Female,28,,0.1776,0,Medium
+ID_AL3KEWU,Car Classic,Male,62,Abuja-Municipal,0.056,0,Medium
+ID_AMDNLXG,Car Classic,Male,44,Eti-Osa,0.1099,0,Medium
+ID_ANG2MMD,CarSafe,Male,51,,0.0109,0,Low
+ID_AP6N4ZS,CarSafe,Male,42,,0.0044,0,Low
+ID_AQENFN0,Car Plus,Entity,26,Lagos,0.25,1,High
+ID_AR1SMSP,Car Classic,Male,38,Lagos,0.1634,0,Medium
+ID_AR6W7UV,Car Classic,Male,49,Lagos,0.0448,0,Low
+ID_ARWU38Q,CarSafe,Male,42,,0.0203,0,Low
+ID_AS3SFJP,Car Classic,Female,34,Amuwo-Odofin,0.2518,1,High
+ID_ASDEP72,CarSafe,Male,31,,0.0083,0,Low
+ID_ATF0Q95,Customized Motor,,72,Lagos,0.0369,0,Low
+ID_ATUGFV8,Car Classic,Male,42,Ilorin-West,0.054,0,Medium
+ID_AUCNYLV,CarSafe,Male,46,,0.0111,0,Low
+ID_AVEQQ82,Car Plus,Male,41,Lagos,0.2071,1,High
+ID_AVM2820,Car Classic,Female,40,,0.0158,0,Low
+ID_AWGSUL4,Car Classic,Female,45,,0.07,0,Medium
+ID_AYYY0A3,Car Classic,Male,42,,0.2966,1,High
+ID_AZ0ISYU,Car Classic,Male,41,Lagos,0.1998,1,High
+ID_AZK93V5,Customized Motor,Male,53,Lagos,0.1378,0,Medium
+ID_AZY7EC6,CarSafe,Male,36,,0.0053,0,Low
+ID_B05GH9K,Car Classic,Male,44,,0.3225,1,High
+ID_B1GAVTG,Car Classic,Male,61,,0.1348,0,Medium
+ID_B1GV8LW,CarSafe,Male,49,,0.0096,0,Low
+ID_B2XCG0K,Car Classic,Female,38,Lagos,0.1059,0,Medium
+ID_B332EPW,Car Classic,Male,64,Kaduna-North,0.0293,0,Low
+ID_B4HDDLX,CarSafe,Female,56,,0.0049,0,Low
+ID_B4VMPP9,CarSafe,Male,46,,0.0166,0,Low
+ID_B8NX7IF,Customized Motor,,76,Lagos,0.0247,0,Low
+ID_B8PRXZO,CarSafe,Male,41,,0.0126,0,Low
+ID_B9UGW0D,CarSafe,Male,41,,0.0058,0,Low
+ID_BA5HNHU,CarSafe,Male,40,,0.0121,0,Low
+ID_BAH84LK,Car Classic,Male,39,Lagos,0.1606,0,Medium
+ID_BD6739G,Car Classic,Male,40,Lagos,0.1463,0,Medium
+ID_BEM8FSQ,Car Classic,Male,35,,0.3404,1,High
+ID_BFG7I9X,Customized Motor,Male,48,Imo,0.0129,0,Low
+ID_BHG9VIT,Customized Motor,Male,42,Lagos,0.0499,0,Low
+ID_BHMALH2,CarSafe,Female,40,,0.0055,0,Low
+ID_BI611IJ,CarSafe,Male,50,,0.014,0,Low
+ID_BI83II5,CVTP,Male,81,Lagos,0.0404,0,Low
+ID_BKQDDWK,Car Classic,Female,27,Obia-Akpor,0.3788,1,High
+ID_BL483I6,Car Classic,Female,44,,0.2656,1,High
+ID_BOM463R,CarSafe,Female,37,,0.0578,0,Medium
+ID_BOPL2VU,Customized Motor,,120,Lagos,0.0104,0,Low
+ID_BP4HAN5,Car Classic,Male,45,Enugu-North,0.1591,0,Medium
+ID_BQ0INL0,Car Classic,Male,53,Ibeju-Lekki,0.1018,0,Medium
+ID_BQ4NUZJ,Car Classic,Male,39,Benue,0.3558,1,High
+ID_BQLKXVF,Car Classic,Female,54,Eti-Osa,0.0507,0,Medium
+ID_BQTKP2X,Car Classic,Male,40,,0.0355,0,Low
+ID_BQTXFO2,Car Classic,Male,40,Eti-Osa,0.1631,0,Medium
+ID_BSHOKGG,Car Classic,Male,36,Lagos,0.3019,1,High
+ID_BU3JH1P,Car Classic,Male,34,,0.2937,1,High
+ID_BVLHKA6,CarSafe,Male,50,,0.0176,0,Low
+ID_BW545IP,Car Classic,Female,53,,0.0394,0,Low
+ID_BX1PNZ6,CarSafe,Entity,93,Lagos,0.0059,0,Low
+ID_BXEW3DI,CarFlex,Male,35,,0.2028,1,High
+ID_BXHF7I6,Car Classic,,30,Abuja,0.2691,1,High
+ID_BXOR2L2,Car Classic,Male,31,Benue,0.1471,0,Medium
+ID_BYJ6T5I,CarSafe,Male,50,,0.0064,0,Low
+ID_BZHFQCF,CarSafe,Male,1,,0.0048,0,Low
+ID_BZXPYDI,Car Classic,Male,44,Amuwo-Odofin,0.1774,0,Medium
+ID_C06VJ0D,Car Classic,Female,30,Benue,0.1348,0,Medium
+ID_C1OSR8U,Customized Motor,Female,73,Amuwo-Odofin,0.0248,0,Low
+ID_C24C4ZI,Car Plus,Male,32,Abuja,0.3409,1,High
+ID_C2GERS9,Car Classic,SEX,30,,0.0131,0,Low
+ID_C3QZT5Q,CarSafe,Joint Gender,50,,0.0089,0,Low
+ID_C4KKETQ,CarSafe,Male,37,,0.012,0,Low
+ID_C56MFN3,Car Classic,Female,43,Benue,0.0752,0,Medium
+ID_C5IHY1C,Car Classic,Male,37,Benue,0.0865,0,Medium
+ID_C6TX181,Customized Motor,Male,12,Lagos,0.0268,0,Low
+ID_C71D3A7,CarSafe,Male,1,,0.0137,0,Low
+ID_C8CCIA2,Car Classic,Male,41,Lagos,0.0399,0,Low
+ID_CA5JTDM,CarSafe,Male,-26,,0.0146,0,Low
+ID_CA7ZGED,Car Plus,Female,33,,0.0616,0,Medium
+ID_CAYB8EF,Customized Motor,NO GENDER,71,Lagos,0.015,0,Low
+ID_CB61XZO,Car Classic,Male,38,Amuwo-Odofin,0.1616,0,Medium
+ID_CC1G80E,Car Classic,Male,34,Benue,0.146,0,Medium
+ID_CCQ9BMN,Car Classic,Male,45,,0.2991,1,High
+ID_CDCOJF0,Car Classic,Male,39,,0.1814,0,Medium
+ID_CE2O47Y,CarSafe,Male,44,Lagos,0.0051,0,Low
+ID_CEFAGHF,Car Classic,Female,83,Lagos,0.0593,0,Medium
+ID_CF3LVGW,Car Classic,Male,37,Lagos,0.3513,1,High
+ID_CHL6YQ1,Car Classic,Female,73,Lagos,0.1031,0,Medium
+ID_CHQ2Q0I,CarSafe,Female,46,,0.0069,0,Low
+ID_CIXNIAP,CarSafe,Male,61,Benue,0.0207,0,Low
+ID_CKE1AM1,CarSafe,Male,46,,0.0043,0,Low
+ID_CLS9I02,Motor Cycle,Female,52,Lagos,0.1054,0,Medium
+ID_CMI6RQG,Car Classic,Entity,12,Lagos,0.1069,0,Medium
+ID_CMRTJBR,Car Classic,Male,39,Abuja,0.1254,0,Medium
+ID_CMYI7J5,CarSafe,Female,37,,0.0041,0,Low
+ID_CNS5HE6,Car Classic,Male,32,Lagos,0.213,1,High
+ID_CQ2AYPT,Car Classic,Male,81,,0.0402,0,Low
+ID_CR8Q1P3,Car Classic,Male,34,,0.044,0,Low
+ID_CRKGW6W,CarSafe,Female,40,,0.005,0,Low
+ID_CS8N34X,Car Classic,Male,68,Benue,0.0204,0,Low
+ID_CSFMSWE,CarSafe,Male,1,,0.0191,0,Low
+ID_CV2ZI8A,Car Classic,Female,36,Abuja-Municipal,0.3462,1,High
+ID_CVGHV4Z,Car Classic,Female,34,,0.0434,0,Low
+ID_CW7EMY5,CarFlex,Female,26,,0.2128,1,High
+ID_CWKRR27,CVTP,Male,120,Lagos,0.2232,1,High
+ID_CX2VNG5,Car Classic,Male,43,Lagos,0.2047,1,High
+ID_CX6AUI4,Car Classic,Female,64,,0.0782,0,Medium
+ID_CX9F4HQ,Car Classic,Male,57,Lagos,0.0805,0,Medium
+ID_D0J8CM2,Car Classic,Female,33,,0.2962,1,High
+ID_D129846,Car Classic,Female,41,Lagos,0.1487,0,Medium
+ID_D1A2Y4C,Car Classic,NOT STATED,31,,0.0222,0,Low
+ID_D1DDZOH,Car Classic,Female,33,,0.249,1,High
+ID_D1HE2OH,CVTP,Male,44,Ogun,0.3293,1,High
+ID_D1I9WUT,CarSafe,Male,44,,0.0044,0,Low
+ID_D1SFWTH,Car Classic,Male,51,Lagos,0.2257,1,High
+ID_D1X94IB,Car Classic,Female,49,,0.0681,0,Medium
+ID_D2PWK2I,CarSafe,Male,37,,0.017,0,Low
+ID_D33HFLQ,Customized Motor,,120,Lagos,0.005,0,Low
+ID_D4B39A9,CVTP,Entity,120,Lagos,0.2424,1,High
+ID_D6QF4ZS,CarFlex,Male,41,,0.2538,1,High
+ID_D6ZJ8ZX,CarSafe,Female,41,,0.0053,0,Low
+ID_D7GRYHH,Car Classic,Male,50,Eti-Osa,0.0749,0,Medium
+ID_D8B80VB,Car Classic,Male,42,Lagos,0.2737,1,High
+ID_D8GN1Y7,CarSafe,Male,44,,0.0071,0,Low
+ID_DALAH00,Car Classic,Male,45,,0.0836,0,Medium
+ID_DBRNSHR,Car Classic,Male,51,,0.2354,1,High
+ID_DBX22WN,CarSafe,Male,40,,0.0056,0,Low
+ID_DE3HDS6,CarSafe,Female,37,,0.0138,0,Low
+ID_DEJW3IQ,CarSafe,Male,1,,0.0053,0,Low
+ID_DF2ULTO,Car Classic,Female,45,,0.148,0,Medium
+ID_DLL6003,CarSafe,Male,36,Benue,0.0088,0,Low
+ID_DLWKQR0,Car Classic,Male,39,,0.065,0,Medium
+ID_DLZS4AT,CarSafe,Male,1,,0.0211,0,Low
+ID_DM13VTV,Car Classic,Male,40,,0.1567,0,Medium
+ID_DMLC7T1,Car Classic,Female,37,Port-Harcourt,0.2156,1,High
+ID_DP5QDU3,Car Classic,Male,34,Lagos,0.3444,1,High
+ID_DQVT7EJ,CarFlex,Female,36,,0.0381,0,Low
+ID_DQVY09B,CarSafe,Male,42,,0.0952,0,Medium
+ID_DTOCSH6,Car Classic,Male,53,Lagos,0.1383,0,Medium
+ID_DTW1LHO,CarSafe,Male,50,,0.0155,0,Low
+ID_DU1GJ98,CarSafe,Male,50,,0.0038,0,Low
+ID_DU9OUVE,CarSafe,Female,31,,0.0031,0,Low
+ID_DVJFDXP,CarSafe,Male,48,,0.0086,0,Low
+ID_DWHAI23,Car Plus,Male,45,,0.2106,1,High
+ID_DWSRG0C,CarSafe,Male,35,,0.0154,0,Low
+ID_DX2QVTX,Car Classic,Male,44,Edo,0.3351,1,High
 ID_DX98XID,CarSafe,Male,40,,0.0138,0,Low
-ID_DY53LEN,Car Classic,Female,71,Lagos,0.0545,0,Medium
-ID_E0G1G7P,CarSafe,Male,1,,0.0094,0,Low
-ID_E3K4I95,Car Classic,Male,37,Lagos,0.2386,1,High
-ID_E3UG13T,Car Classic,Female,27,,0.3097,1,High
-ID_E3VGMB5,Car Classic,Female,37,Port-Harcourt,0.2516,1,High
-ID_E5K0Z0O,Customized Motor,,120,Ibadan-West,0.0048,0,Low
-ID_E7TE2P1,Car Classic,Female,67,Lagos,0.0704,0,Medium
-ID_E8RBSQA,Customized Motor,Male,45,Eti-Osa,0.0247,0,Low
-ID_E93NEY6,Car Classic,Male,31,,0.3184,1,High
-ID_EA0143K,Car Classic,Male,37,,0.2625,1,High
-ID_EAE0SH8,CarSafe,Male,60,,0.0077,0,Low
-ID_EBHND2W,CarSafe,Male,50,,0.0224,0,Low
-ID_EEDCWRK,CarSafe,Male,50,,0.0094,0,Low
-ID_EFTGV9S,Car Classic,Female,40,Benue,0.07,0,Medium
-ID_EGRWX2B,CarSafe,Male,31,,0.0028,0,Low
-ID_EHBR3WQ,CarSafe,Male,63,,0.0011,0,Low
-ID_EI26OYE,CVTP,Male,20,Lagos,0.1648,0,Medium
-ID_EIBSURI,CarSafe,Male,35,,0.0048,0,Low
-ID_EK6CXV3,Customized Motor,Male,48,Imo,0.0048,0,Low
-ID_EL5EFE2,Car Classic,Male,42,,0.1926,0,Medium
-ID_ENIKDJA,Car Classic,Female,41,Benue,0.138,0,Medium
-ID_EO94TQW,Car Classic,Male,51,Eti-Osa,0.1301,0,Medium
-ID_EPYTBWL,CarSafe,Male,65,,0.0038,0,Low
-ID_EQHFGWJ,CarSafe,Male,35,,0.0028,0,Low
-ID_EQSU74E,Car Classic,Female,54,,0.0247,0,Low
-ID_ER9JUTI,Car Classic,,120,,0.1341,0,Medium
-ID_ESTOX90,Car Classic,Female,38,,0.1461,0,Medium
-ID_ETO0XED,Car Classic,Female,44,Lagos,0.0441,0,Low
-ID_EU3CYTV,Car Classic,Joint Gender,58,Abuja-Municipal,0.1306,0,Medium
-ID_EUO56DS,Car Classic,Female,37,Lagos,0.0543,0,Medium
-ID_EV2OKWR,CarSafe,Male,48,Abuja-Municipal,0.0037,0,Low
-ID_EX9F71H,Car Classic,Male,63,Eti-Osa,0.0892,0,Medium
-ID_EYTXTDO,Car Classic,Male,59,Lagos,0.0995,0,Medium
-ID_EZ76118,CarSafe,Male,50,,0.0,0,Low
-ID_EZ8SYPE,Car Classic,Male,35,Lagos,0.1738,0,Medium
-ID_F0J5UNE,CVTP,Entity,20,Lagos,0.4004,1,High
-ID_F2N2HTH,Car Plus,Male,51,,0.1064,0,Medium
-ID_F2OFEGS,Car Classic,Female,69,,0.1431,0,Medium
-ID_F3OG44O,CarSafe,Male,54,,0.0011,0,Low
-ID_F4DYSC0,Car Classic,Male,32,,0.0392,0,Low
-ID_F59VZIW,Car Classic,Male,48,Abuja-Municipal,0.1427,0,Medium
-ID_F7ADF15,CarSafe,Male,44,,0.0,0,Low
-ID_F8L2OUL,Car Classic,Female,39,,0.2278,1,High
-ID_FAAPJXY,CarSafe,Male,25,,0.0048,0,Low
-ID_FB3C6BI,Car Classic,Male,36,Benue,0.0941,0,Medium
-ID_FB7AUOD,Car Classic,Male,37,Lagos,0.2789,1,High
-ID_FBH9JU8,Muuve,,120,Lagos,0.7737,1,High
-ID_FBYX00K,CarSafe,Male,44,,0.0,0,Low
-ID_FBZX5BP,Car Classic,Male,40,Lagos,0.1281,0,Medium
-ID_FC8ACCW,Car Classic,Female,36,Amuwo-Odofin,0.1738,0,Medium
-ID_FEL1PBO,Car Classic,Male,48,Lagos,0.2143,1,High
-ID_FEYAMWZ,Car Classic,Female,2,,0.1539,0,Medium
-ID_FKRMF0N,Car Classic,Male,40,,0.3481,1,High
-ID_FKZ9DPO,Car Classic,Male,48,Lagos,0.1247,0,Medium
-ID_FMH6NOV,Car Classic,Joint Gender,20,Lagos,0.1752,0,Medium
-ID_FP4R7JE,Car Classic,Male,31,Lagos,0.2896,1,High
-ID_FPC0TOG,Car Classic,Female,48,,0.1471,0,Medium
-ID_FQ5FD54,CarSafe,Male,34,,0.0048,0,Low
-ID_FQIEBB4,Car Classic,Female,55,ENUGU-EAST,0.1321,0,Medium
-ID_FTORSAF,Car Classic,Male,47,Delta,0.0581,0,Medium
-ID_FTY91VP,CarSafe,Male,37,,0.0048,0,Low
-ID_FXWZ958,CarSafe,Male,2,,0.0039,0,Low
-ID_FY78IFO,Car Plus,Male,34,Benue,0.3029,1,High
-ID_FYKKG2Y,Car Plus,Male,39,,0.1914,0,Medium
-ID_FZK2UEI,Car Classic,Male,64,Lagos,0.0818,0,Medium
-ID_G1LSV2E,CarSafe,Female,40,,0.0048,0,Low
-ID_G2MAV0A,Car Classic,Male,34,Lagos,0.1354,0,Medium
-ID_G2P23BV,CarSafe,Female,49,,0.0,0,Low
-ID_G3YM4FA,CarSafe,Female,44,,0.0039,0,Low
-ID_G3YR6WI,Car Classic,Female,40,Abuja-Municipal,0.0721,0,Medium
-ID_G41YLTM,Car Plus,Female,40,,0.1652,0,Medium
-ID_G7NFBU0,CarFlex,Male,37,,0.0742,0,Medium
-ID_G7OMHH1,Customized Motor,Male,20,Lagos,0.027,0,Low
-ID_G8UAETL,CarSafe,Female,1,,0.0039,0,Low
-ID_G9PGRUX,Car Classic,Male,34,Lagos,0.2692,1,High
-ID_GBLGHOH,CarSafe,Male,1,,0.0039,0,Low
-ID_GDOWODV,Car Classic,Male,45,Imo,0.1477,0,Medium
-ID_GG8U4NK,Car Classic,Male,44,Lagos,0.1234,0,Medium
-ID_GGEBAB7,Car Classic,Male,41,Benue,0.2564,1,High
-ID_GGIYJGX,CarSafe,Male,44,,0.0048,0,Low
-ID_GHLUGT1,Car Classic,Male,70,Port-Harcourt,0.1217,0,Medium
-ID_GHOSEJL,Car Classic,Male,46,,0.2713,1,High
-ID_GKA3S7D,Car Classic,Female,41,Benue,0.2052,1,High
-ID_GLQEYVC,Car Classic,Female,12,Lagos,0.0513,0,Medium
-ID_GMR61I5,Car Classic,Female,32,,0.2378,1,High
-ID_GNOUN4J,CarSafe,Male,56,,0.0,0,Low
-ID_GNZVHGS,Customized Motor,,76,Lagos,0.0182,0,Low
-ID_GO3Q71U,CarSafe,Male,33,,0.0048,0,Low
-ID_GOUOJ33,Customized Motor,Male,20,Lagos,0.0077,0,Low
-ID_GPSAO5L,Car Classic,Female,46,Lagos,0.102,0,Medium
-ID_GPZXIZ3,Car Classic,Female,36,,0.2902,1,High
-ID_GQIRAQG,CarSafe,Male,37,,0.0048,0,Low
-ID_GRIRN9X,Car Classic,Male,36,,0.2181,1,High
-ID_GRJXV4T,CarSafe,Male,30,,0.0037,0,Low
-ID_GU2CN5N,CarSafe,Male,35,,0.0048,0,Low
-ID_GV6TUEG,Car Classic,Male,42,Benue,0.1423,0,Medium
-ID_GVGIJ5A,Car Classic,Male,37,Ibeju-Lekki,0.1705,0,Medium
-ID_GW4JPM5,Car Classic,Entity,7,Abuja-Municipal,0.1321,0,Medium
-ID_GW7ZCEF,Car Classic,Female,50,,0.1851,0,Medium
-ID_GW9RUMC,CarSafe,Male,50,,0.0048,0,Low
-ID_GWRMJ45,CarSafe,Female,50,,0.0,0,Low
-ID_GZC7IR1,Car Classic,Male,40,Lagos,0.1803,0,Medium
-ID_H0NWU4C,Car Classic,Male,32,,0.2608,1,High
-ID_H0WE89E,Car Classic,Male,40,Lagos,0.0543,0,Medium
-ID_H1KEAFT,Car Classic,Female,42,,0.0163,0,Low
-ID_H1T3IA5,CarSafe,Female,1,,0.0011,0,Low
-ID_H39JQW2,CarSafe,Female,38,,0.0099,0,Low
-ID_H3O8ESH,Car Classic,Male,24,,0.112,0,Medium
-ID_H3U27Q1,Car Classic,Male,41,Lagos,0.1626,0,Medium
-ID_H5C9PRM,CarSafe,Female,52,,0.0048,0,Low
-ID_H7XC7EZ,Car Classic,Female,41,,0.1082,0,Medium
-ID_H8E9Y8G,CarSafe,Female,35,,0.0099,0,Low
-ID_H8WMN3Q,CarFlex,Male,39,,0.1899,0,Medium
-ID_H99T5SM,Customized Motor,Male,42,Lagos,0.0436,0,Low
-ID_HC6CJ3B,Car Classic,Female,45,,0.1708,0,Medium
-ID_HE458V3,CarSafe,Male,40,,0.0048,0,Low
-ID_HELE42P,CVTP,,120,Lagos,0.1081,0,Medium
-ID_HEPADCZ,Car Classic,Male,29,Lagos,0.112,0,Medium
-ID_HG3EZ7X,Customized Motor,Male,53,Lagos,0.2806,1,High
-ID_HGNYIGU,CarSafe,Male,42,,0.0048,0,Low
-ID_HIDBZC3,CarSafe,Male,1,,0.0039,0,Low
-ID_HK3D1VA,CarSafe,Male,43,,0.0077,0,Low
-ID_HKOD69F,Car Classic,Male,38,,0.2779,1,High
-ID_HLN8QSQ,CarSafe,Female,69,,0.0051,0,Low
-ID_HN3AIDL,CarSafe,Male,2,,0.0048,0,Low
-ID_HN6F4PX,Car Classic,Male,52,,0.1794,0,Medium
-ID_HRYIN2Q,CVTP,Male,20,Lagos,0.1346,0,Medium
-ID_HTJAVBF,Customized Motor,Male,12,Lagos,0.0048,0,Low
-ID_HTQCFRV,Car Classic,Female,50,,0.0048,0,Low
-ID_HU1P4RZ,CarSafe,Male,63,,0.0011,0,Low
-ID_HUCF6OH,Car Classic,,44,Lagos,0.1239,0,Medium
-ID_HZIP25H,CarSafe,Male,62,,0.0048,0,Low
-ID_I18NLPP,CarSafe,Male,50,Benue,0.0224,0,Low
-ID_I1G6PMA,Customized Motor,Male,38,Lagos,0.0262,0,Low
-ID_I1OAA3I,CarSafe,Male,40,,0.0048,0,Low
-ID_I2OI6S2,Car Plus,Male,49,Ondo,0.0599,0,Medium
-ID_I3SAPAY,Car Classic,Male,43,Benue,0.3742,1,High
-ID_I4TSLWL,CarSafe,Male,35,,0.0143,0,Low
-ID_I669K22,Car Classic,Male,41,Lagos,0.1245,0,Medium
-ID_I6X9J8G,Car Classic,Entity,120,Lagos,0.2128,1,High
-ID_I7UE6NS,CarSafe,Male,1,,0.0039,0,Low
-ID_I8ZISEN,Car Classic,Male,31,Lagos,0.2944,1,High
-ID_IACQ01W,CarSafe,Male,32,,0.0039,0,Low
-ID_IAMV8NG,CVTP,Female,60,Lagos,0.2039,1,High
-ID_IBKU901,CarSafe,Male,39,,0.0028,0,Low
-ID_IE8TU4I,CarSafe,Female,30,,0.0037,0,Low
-ID_IFD2W8N,Car Classic,Female,55,,0.0295,0,Low
-ID_IGS6CKU,Car Classic,Male,54,Eti-Osa,0.1634,0,Medium
-ID_IIIQOQB,CarSafe,Male,37,,0.0039,0,Low
-ID_IJED73A,CarSafe,Male,48,Lagos,0.01,0,Low
-ID_IJYA9ZV,Car Classic,Male,25,,0.3288,1,High
-ID_IKQ07C8,Car Classic,Male,35,,0.0255,0,Low
-ID_IKUDN8N,Car Classic,Male,42,Gombe,0.0918,0,Medium
-ID_ILGIT5H,Car Classic,SEX,34,,0.0048,0,Low
-ID_ILORXCY,Car Classic,Female,72,Oshodi-Isolo,0.209,1,High
-ID_ILSF430,CarSafe,NOT STATED,51,,0.0,0,Low
-ID_ILUC79K,Car Classic,Female,50,Lagos,0.1024,0,Medium
-ID_IMCLAEE,Car Classic,Male,34,Lagos,0.1494,0,Medium
-ID_IMJ3TUU,Customized Motor,Male,60,,0.0486,0,Low
-ID_IN5E3ND,CarSafe,Male,35,,0.0048,0,Low
-ID_INS3ATI,CarSafe,Male,40,,0.0103,0,Low
-ID_IO7F0U0,CarSafe,Male,50,Lagos,0.12,0,Medium
-ID_IOE1WNR,Car Classic,Male,41,Lagos,0.1615,0,Medium
-ID_IPHTQ4E,Car Classic,Male,37,Anambra,0.1475,0,Medium
-ID_IQUPO8W,Car Classic,Female,36,Lagos,0.2865,1,High
-ID_IQXFG3D,Car Classic,Male,67,Lagos,0.1312,0,Medium
-ID_IS4CA9K,Car Classic,Female,32,,0.1786,0,Medium
-ID_IT1CBIF,Car Classic,Male,61,Lagelu-North,0.1431,0,Medium
-ID_IXVHSRX,Car Classic,Female,33,Lagos,0.2158,1,High
-ID_IYGF7AW,Car Classic,Female,42,,0.1032,0,Medium
-ID_IZIQY23,CarSafe,Male,50,,0.0,0,Low
-ID_J0OU8HB,Car Classic,Male,44,Lagos,0.239,1,High
-ID_J13GNKQ,CarSafe,Male,35,,0.0048,0,Low
-ID_J22FHT5,CarSafe,Male,41,,0.0094,0,Low
-ID_J2JI9L7,Car Classic,Female,75,Kaduna,0.1469,0,Medium
-ID_J451651,Car Classic,Female,27,,0.3101,1,High
-ID_J4CJW2D,Car Classic,Male,53,Lagos,0.0966,0,Medium
-ID_J5RYLC2,Car Classic,Female,38,,0.0316,0,Low
-ID_J6ILLJJ,Car Classic,Male,33,,0.1332,0,Medium
-ID_J82LB22,Car Classic,Male,40,Lagos,0.1297,0,Medium
-ID_J84IK7D,CarSafe,Female,39,,0.0048,0,Low
-ID_J9805PG,Car Classic,Male,68,Benue,0.0484,0,Low
-ID_JAJ446Q,Car Classic,Female,49,Rivers,0.1197,0,Medium
-ID_JB4GQOF,CarSafe,Male,1,,0.0048,0,Low
-ID_JCI9QD1,CarSafe,Female,45,,0.0028,0,Low
-ID_JCZA2GA,CarSafe,Male,46,,0.0048,0,Low
-ID_JE2ZNYJ,Car Classic,Male,37,,0.0209,0,Low
-ID_JEFLXIA,CVTP,Female,55,Lagos,0.1428,0,Medium
-ID_JFHSD07,Car Classic,Male,71,Abuja-Municipal,0.1215,0,Medium
-ID_JG2T0GQ,CVTP,Male,30,Lagos,0.3404,1,High
-ID_JGGHG71,Car Classic,Male,48,Lagos,0.1523,0,Medium
-ID_JGUAT9Z,Car Classic,Entity,20,Lagos,0.0486,0,Low
-ID_JHLMU91,CarSafe,Male,66,,0.0011,0,Low
-ID_JHSAFG8,Car Plus,Male,35,,0.2089,1,High
-ID_JK1AIBJ,Customized Motor,,76,Lagos,0.0123,0,Low
-ID_JNZUZVT,Car Classic,Male,38,,0.0174,0,Low
-ID_JO0YJ9A,CarSafe,Female,45,,0.0037,0,Low
-ID_JOJOFW3,Car Classic,Male,34,Lagos,0.3436,1,High
-ID_JRWFPW6,Customized Motor,Female,20,Lagos,0.0048,0,Low
-ID_JSQQTB6,Car Classic,Male,40,Nnewi-North,0.0401,0,Low
-ID_JSWJS27,Customized Motor,Female,20,Lagos,0.0048,0,Low
-ID_JT9716Z,Car Classic,Female,47,,0.1851,0,Medium
-ID_JTNL188,Car Classic,Female,47,,0.1598,0,Medium
-ID_JTQJL2A,CarSafe,Male,64,Lagos,0.0011,0,Low
-ID_JUO7R24,CVTP,Female,30,Abuja,0.186,0,Medium
-ID_JV2YS1S,Car Classic,Female,30,,0.0787,0,Medium
-ID_JWKPRQP,Car Classic,Female,38,,0.2864,1,High
-ID_JXJIC4H,CarSafe,Male,57,,0.0037,0,Low
-ID_JXR2E4M,Car Plus,Male,33,,0.2923,1,High
-ID_JY4JQ1O,Car Classic,Male,44,,0.1803,0,Medium
-ID_JZAVG0E,Car Classic,Male,32,,0.2768,1,High
-ID_JZQG864,Car Classic,Male,66,Abuja-Municipal,0.1312,0,Medium
-ID_JZZ4019,Car Plus,Female,38,,0.2619,1,High
-ID_K24T2HT,Car Classic,Male,44,,0.0315,0,Low
-ID_K2FX3N2,Car Classic,Female,35,,0.2816,1,High
-ID_K36A7C1,CVTP,Male,120,Lagos,0.2087,1,High
-ID_K3T7YBJ,Car Classic,Male,41,Benue,0.3219,1,High
-ID_K4LBHF1,Car Classic,Male,30,Lagos,0.3655,1,High
-ID_K5WA2MK,Car Classic,Male,56,,0.1142,0,Medium
-ID_K7C4H54,Customized Motor,Male,54,Lagos,0.7737,1,High
-ID_K8HSVDW,Car Classic,Female,39,Lagos,0.2206,1,High
-ID_K8TDISV,Motor Cycle,Female,120,Lagos,0.104,0,Medium
-ID_K9ILDHY,Car Classic,Male,31,,0.0559,0,Medium
-ID_K9M4ZKV,CVTP,,1,Lagos,0.2408,1,High
-ID_KAVDJZT,CarSafe,NOT STATED,38,,0.0048,0,Low
-ID_KBV14SJ,Customized Motor,Male,60,,0.0574,0,Medium
-ID_KE1SSUE,Car Classic,Male,35,,0.2902,1,High
-ID_KF7IA2O,Car Classic,Male,45,Lagos,0.2115,1,High
-ID_KFXRBQE,Car Classic,Female,55,,0.1088,0,Medium
-ID_KIZKQIX,CarSafe,Male,45,,0.0048,0,Low
-ID_KJWBEE2,Car Classic,Male,31,,0.0559,0,Medium
-ID_KLAH4XR,Car Classic,Male,42,Amuwo-Odofin,0.0247,0,Low
-ID_KMTG1D4,Car Plus,Male,32,,0.0588,0,Medium
-ID_KOGLI8O,Muuve,Male,65,Lagos,0.2434,1,High
-ID_KPPEBQZ,Car Classic,Male,30,Lagos,0.3913,1,High
-ID_KR91VQB,Car Classic,Male,30,Kano,0.2578,1,High
-ID_KU5KSF7,CarSafe,,30,Lagos,0.0048,0,Low
-ID_KWO4DBU,Car Classic,Male,40,Benue,0.095,0,Medium
-ID_KWW3ZFV,Car Classic,Male,28,Lagos,0.1741,0,Medium
-ID_KWX2FUL,Car Classic,Male,40,Lagos,0.1461,0,Medium
-ID_KXSN8CR,Car Classic,Male,32,,0.0392,0,Low
-ID_KXXLEJT,Car Classic,Male,42,Lagos,0.1453,0,Medium
-ID_KXYTC3L,CVTP,Male,36,Lagos,0.2753,1,High
-ID_KY09ZQP,Car Classic,Female,57,Akwa-Ibom,0.0878,0,Medium
-ID_KYQGOLS,CarSafe,Male,32,,0.0048,0,Low
-ID_L3X62M8,CarSafe,Male,30,,0.0037,0,Low
-ID_L4D3GR9,Car Classic,,120,Lagos,0.0866,0,Medium
-ID_L4LYHMU,Car Classic,Male,53,Eti-Osa,0.055,0,Medium
-ID_L4MWIQN,CarSafe,Male,40,,0.021,0,Low
-ID_L54B2T4,CarSafe,Male,30,,0.0028,0,Low
-ID_L5GVMIE,CarSafe,Male,29,Abuja-Municipal,0.0048,0,Low
-ID_L7E2D2U,CarSafe,Female,40,,0.0039,0,Low
-ID_L7L6W1K,Car Classic,Male,37,,0.2012,0,Medium
-ID_L9XG438,CarSafe,Male,36,,0.0048,0,Low
-ID_LAG2M73,CarSafe,Male,40,,0.0215,0,Low
-ID_LBOH008,Car Classic,Female,49,,0.1042,0,Medium
-ID_LC75TUR,Car Classic,Male,46,Lagos,0.0985,0,Medium
-ID_LCBEAJX,Car Classic,Male,33,,0.0341,0,Low
-ID_LDGAPU4,CarSafe,Female,48,,0.0,0,Low
-ID_LDKFZY9,Car Classic,Female,41,,0.0246,0,Low
-ID_LDZ4BUQ,Car Classic,Male,3,,0.208,1,High
-ID_LE5QNZZ,Car Classic,Female,26,,0.1851,0,Medium
-ID_LEHO0WF,CarFlex,Female,36,,0.2008,0,Medium
-ID_LETUT97,Car Classic,Female,34,Eti-Osa,0.2163,1,High
-ID_LH72BPZ,Car Classic,Male,37,Ibeju-Lekki,0.1927,0,Medium
-ID_LHVZ9HS,CarSafe,Female,52,,0.0048,0,Low
-ID_LI4B144,Car Classic,,120,Lagos,0.2167,1,High
-ID_LKLWWJ0,CVTP,Entity,120,Lagos,0.3245,1,High
-ID_LL3UJH6,CVTP,Male,33,Ogun,0.2162,1,High
-ID_LLKM6LS,Car Classic,Male,29,,0.173,0,Medium
-ID_LLOZ8W8,CarSafe,Male,61,,0.0,0,Low
-ID_LO78G6B,Car Classic,NO GENDER,20,Benue,0.0297,0,Low
-ID_LQYJ86O,CarSafe,Male,35,,0.0048,0,Low
-ID_LR078GT,CVTP,Entity,20,Kwara,0.3141,1,High
-ID_LS017ZC,CarFlex,Male,40,,0.0315,0,Low
-ID_LT2Y516,CVTP,Male,70,Port-Harcourt,0.1224,0,Medium
-ID_LU1KMHA,CarSafe,Male,64,,0.0077,0,Low
-ID_LUM77ZN,CarFlex,Female,36,,0.1521,0,Medium
-ID_LUPF94M,Car Classic,,36,Lagos,0.1299,0,Medium
-ID_LUQJ0XJ,Customized Motor,Female,20,Lagos,0.0048,0,Low
-ID_LUYL58S,Car Classic,Female,37,Benue,0.1849,0,Medium
-ID_LVWC4GD,Car Classic,Male,43,,0.2173,1,High
-ID_LW0B5PO,CarSafe,Female,51,,0.0037,0,Low
-ID_LW56V9M,CarSafe,Male,50,,0.002,0,Low
-ID_M1D245G,Car Classic,Female,42,,0.0201,0,Low
-ID_M51I7X6,Customized Motor,Male,44,Eti-Osa,0.0449,0,Low
-ID_M5K04H2,Car Classic,Male,38,Lagos,0.1785,0,Medium
-ID_MAEI6AL,CarSafe,Male,50,,0.0,0,Low
-ID_MB3DOX2,Car Classic,Female,31,,0.2432,1,High
-ID_MBMBGLM,Car Classic,Male,45,,0.2391,1,High
-ID_MC2Q5FR,CarSafe,Male,50,,0.0028,0,Low
-ID_MCXRSY4,Customized Motor,,72,Lagos,0.0123,0,Low
-ID_MDOOE23,CarSafe,Male,50,,0.0077,0,Low
-ID_MEPI9CC,Car Classic,SEX,41,,0.0077,0,Low
-ID_MER1ASP,Car Classic,Joint Gender,37,Benue,0.2176,1,High
-ID_MGYVN0Y,Car Classic,Female,39,Lagos,0.1175,0,Medium
-ID_MHZVHEM,CarSafe,Male,38,,0.0,0,Low
-ID_MJ8PVB3,Car Classic,Female,44,,0.0588,0,Medium
-ID_ML16MSN,CVTP,Male,50,Lagos,0.2044,1,High
-ID_MMMJKTK,CarSafe,Male,43,,0.0048,0,Low
-ID_MP9NHIC,Car Classic,Male,37,Lagos,0.2158,1,High
-ID_MRNF20H,CarSafe,NOT STATED,36,,0.0037,0,Low
-ID_MRXPZ3I,Car Classic,NO GENDER,20,Benue,0.0429,0,Low
-ID_MSNO04Y,Car Classic,Male,32,Lagos,0.0391,0,Low
-ID_MT9ZDZL,Car Classic,Female,36,Delta,0.2844,1,High
-ID_MU2XNPA,Car Plus,Female,41,Ibeju-Lekki,0.1714,0,Medium
-ID_MU3N61S,CarSafe,Joint Gender,50,Abuja-Municipal,0.0048,0,Low
-ID_MU85MAR,Customized Motor,Male,76,Lagos,0.0451,0,Low
-ID_MUM2I5Y,Car Classic,Female,38,Eti-Osa,0.3338,1,High
-ID_MUZ7XML,Car Classic,Male,53,,0.2015,0,Medium
-ID_MVET52J,Car Classic,Male,36,Lagos,0.0944,0,Medium
-ID_MWCDXKL,Car Classic,Male,41,,0.3404,1,High
-ID_MXBJQ9V,Car Classic,Female,31,,0.2668,1,High
-ID_MYENAUK,Car Classic,Male,50,Lagos,0.0981,0,Medium
-ID_MZPS3W5,Car Classic,Male,34,Anambra,0.1152,0,Medium
-ID_N055X01,Car Classic,Male,77,Lagos,0.106,0,Medium
-ID_N0IQ3OF,Car Classic,Male,48,,0.0941,0,Medium
-ID_N33CAVY,Car Classic,Male,20,Lagos,0.0834,0,Medium
-ID_N41T7DN,Car Classic,Female,120,Lagos,0.1045,0,Medium
-ID_N4B404K,Car Classic,Female,42,Lagos,0.0894,0,Medium
-ID_N5SDIE0,CVTP,Entity,120,Lagos,0.2747,1,High
-ID_N67PMQ5,CarSafe,Male,35,,0.0128,0,Low
-ID_N7NMJQL,Car Classic,Male,40,,0.1682,0,Medium
-ID_N8CGZC0,Car Classic,Female,30,,0.1311,0,Medium
-ID_NCDEHSI,Car Classic,Male,43,Benue,0.1812,0,Medium
-ID_NCV2NG0,Customized Motor,Joint Gender,47,Lagos,0.0109,0,Low
-ID_NDBDVBQ,CarSafe,Male,40,,0.0128,0,Low
-ID_NF6LCGI,CarSafe,Female,63,,0.0048,0,Low
-ID_NFK85EJ,CarSafe,Male,54,,0.0048,0,Low
-ID_NFP021S,Customized Motor,Male,12,Lagos,0.008,0,Low
-ID_NGHH407,Car Classic,SEX,40,Eti-Osa,0.0451,0,Low
-ID_NH5YLIJ,Car Classic,Male,38,,0.2115,1,High
-ID_NHDN6RU,Car Classic,Male,61,Ogbmosho-South,0.1592,0,Medium
-ID_NJLHHGH,Car Classic,,54,Benue,0.0973,0,Medium
-ID_NKJDMXH,Car Classic,Female,41,Lagos,0.1081,0,Medium
-ID_NL0VPRD,CarSafe,Female,30,,0.0,0,Low
-ID_NL5PIF4,CarSafe,Male,50,,0.0028,0,Low
-ID_NO2EVRS,Car Classic,Female,6,Lagos,0.1292,0,Medium
-ID_NR7FRDY,Car Classic,Male,48,,0.0077,0,Low
-ID_NT5ZOTP,CarSafe,Male,45,,0.0048,0,Low
-ID_NUR9NB4,Car Classic,Female,20,Lagos,0.1083,0,Medium
-ID_NW51CW5,Car Classic,Male,40,Nnewi-North,0.0338,0,Low
-ID_NW5IUSX,CarSafe,Male,1,,0.0048,0,Low
-ID_NXI00T8,Muuve,,120,Lagos,0.816,1,High
-ID_NY02IF5,Car Classic,Female,40,Lagos,0.1476,0,Medium
-ID_NYOAN76,Customized Motor,Female,50,Lagos,0.0217,0,Low
-ID_NYRPCM6,Car Plus,Male,47,Delta,0.161,0,Medium
-ID_NYWSHLR,Car Classic,Male,43,Lagos,0.2545,1,High
-ID_O0C3105,CarSafe,NOT STATED,40,,0.0037,0,Low
-ID_O1G929H,Car Classic,Female,31,,0.1565,0,Medium
-ID_O1LK7VI,CVTP,,20,Lagos,0.0341,0,Low
-ID_O1M4QSJ,CarSafe,Male,30,,0.0037,0,Low
-ID_O1NWTPH,Car Classic,Female,56,,0.0905,0,Medium
-ID_O1ZYWM1,CVTP,Male,30,Lagos,0.3575,1,High
-ID_O629VY4,CarSafe,Male,32,,0.0048,0,Low
-ID_O6568AT,Car Classic,Female,41,,0.2202,1,High
-ID_O9C0GVB,Car Classic,Male,38,Lagos,0.0971,0,Medium
-ID_O9HA41B,Car Classic,Male,34,Lagos,0.1321,0,Medium
-ID_OA0R6A4,Car Plus,Male,41,Lagos,0.3229,1,High
-ID_OAPLZYU,Car Classic,Male,38,Onitsha-North,0.1216,0,Medium
-ID_OBO9KL0,CarSafe,Male,43,Lagos,0.0048,0,Low
-ID_ODCPIFZ,Car Classic,Male,33,,0.0323,0,Low
-ID_OFA9XWW,CarSafe,Male,2,,0.0048,0,Low
-ID_OFBNQ8D,Car Classic,Female,56,Lagos,0.0513,0,Medium
-ID_OFD1S1W,CarSafe,Male,50,,0.0028,0,Low
-ID_OG1I9YI,Car Classic,Male,78,Idemili-south,0.0189,0,Low
-ID_OHXPL0T,Car Classic,Female,41,,0.1634,0,Medium
-ID_OIIKWKR,Car Classic,Male,47,,0.1799,0,Medium
-ID_OKYVXW8,Customized Motor,Female,20,Lagos,0.0189,0,Low
-ID_OMV3OQD,Car Classic,Female,38,,0.0109,0,Low
-ID_OMVS4UL,CarSafe,Male,34,,0.0149,0,Low
-ID_OOHIM7T,Motor Cycle,Female,29,Lagos,0.2015,0,Medium
-ID_OOW9BSJ,Car Classic,Male,49,Eti-Osa,0.1546,0,Medium
-ID_OR9UL8Z,CarSafe,Female,45,,0.002,0,Low
-ID_OT1CQFC,Car Classic,Male,27,,0.2768,1,High
-ID_OULA35G,CarSafe,Male,50,Lagos,0.0048,0,Low
-ID_OV7UMDR,Car Classic,Female,75,,0.1111,0,Medium
-ID_OWGNP5G,CarSafe,Joint Gender,41,,0.0048,0,Low
-ID_P098CG8,Car Classic,Female,64,Benue,0.1095,0,Medium
-ID_P0KV346,Car Classic,Female,47,Lagos,0.05,0,Low
-ID_P0TO0AH,Car Classic,Male,48,Jos-North,0.0647,0,Medium
-ID_P1J2OHF,Car Plus,Male,40,,0.0327,0,Low
-ID_P4BUTPC,CarSafe,Male,30,,0.0048,0,Low
-ID_P5ONZSX,Car Classic,Female,71,Eti-Osa,0.1667,0,Medium
-ID_P5PKUUO,Car Classic,Female,52,Abuja-Municipal,0.0791,0,Medium
-ID_P7SI4J1,Car Classic,Male,32,,0.0392,0,Low
-ID_P8MRRD3,Car Classic,Male,36,Abuja,0.2553,1,High
-ID_P9J945Y,CarSafe,Female,50,Ibadan-North,0.0011,0,Low
-ID_PAPAJC4,Car Classic,Female,38,,0.2592,1,High
-ID_PCAK839,Car Classic,Female,38,Lagos,0.284,1,High
-ID_PE1J486,Car Classic,Male,32,Edo,0.3098,1,High
-ID_PFFF6K5,Car Classic,Male,39,,0.0077,0,Low
-ID_PFV1AO2,Car Classic,Female,32,Lagos,0.0778,0,Medium
-ID_PG1R20C,CarSafe,Female,35,,0.0039,0,Low
-ID_PJSUGHS,CarSafe,Male,30,,0.0048,0,Low
-ID_PJZSCZM,Car Classic,Male,36,Lagos,0.0974,0,Medium
-ID_PKP4N20,Car Classic,NO GENDER,20,Benue,0.0342,0,Low
-ID_PM8CAIW,CarSafe,NOT STATED,53,,0.0048,0,Low
-ID_PNCLV7M,Car Plus,Male,36,Edo,0.1464,0,Medium
-ID_PNE6T1S,Car Classic,Male,33,,0.1729,0,Medium
-ID_PO2L1TY,CarSafe,Male,36,,0.0048,0,Low
-ID_PPHOQN3,CarSafe,Female,41,,0.0039,0,Low
-ID_PS9GOHL,Car Classic,Male,33,,0.2598,1,High
-ID_PTNWE3B,CarSafe,Male,37,,0.0048,0,Low
-ID_PUZJ0FB,Car Classic,Male,35,,0.293,1,High
-ID_PYKBUGL,CVTP,Entity,93,Lagos,0.0764,0,Medium
-ID_PZ5ADBY,Muuve,NO GENDER,120,Lagos,0.3741,1,High
-ID_PZ9QE6Z,Car Classic,Male,68,Port-Harcourt,0.0816,0,Medium
-ID_PZU8YD8,Car Classic,Male,37,,0.0243,0,Low
-ID_Q01Z9UC,Car Classic,Entity,120,Lagos,0.0809,0,Medium
-ID_Q0CKYQD,CarSafe,Male,42,,0.0,0,Low
-ID_Q1BFZ74,CarSafe,Male,33,,0.0028,0,Low
-ID_Q217V7F,Car Classic,Male,40,,0.0327,0,Low
-ID_Q38I9L1,Car Classic,Male,2,,0.2386,1,High
-ID_Q3NK4IS,Car Classic,Male,45,Ogun,0.1251,0,Medium
-ID_Q6GKOAQ,Car Classic,Female,45,,0.2454,1,High
-ID_Q7WRISX,CarSafe,Female,56,,0.0048,0,Low
-ID_QA8BAYC,Car Classic,Joint Gender,64,Lagos,0.0971,0,Medium
-ID_QASAINF,Car Classic,Male,40,Lagos,0.0952,0,Medium
-ID_QCGL7BP,CarSafe,Male,54,,0.0048,0,Low
-ID_QDUIKFT,Car Plus,Male,40,Lagos,0.1443,0,Medium
-ID_QDWFMIA,CarSafe,Male,40,,0.0048,0,Low
-ID_QFLN7W5,Car Classic,Male,50,Lagos,0.1595,0,Medium
-ID_QGBF3PV,Car Classic,Male,36,Ifako-Ijaye,0.3593,1,High
-ID_QGKRZXE,CarSafe,Female,50,,0.0,0,Low
-ID_QGX55XN,Muuve,NO GENDER,120,Lagos,0.4447,1,High
-ID_QHPXN4P,CarSafe,Male,33,,0.0048,0,Low
-ID_QIBN585,CarSafe,Male,50,,0.0218,0,Low
-ID_QJAIOZP,Car Classic,Female,34,,0.2343,1,High
-ID_QKQIPKE,CarSafe,Male,35,,0.0143,0,Low
-ID_QLZOSYD,CarSafe,Male,44,,0.0,0,Low
-ID_QMA7540,Car Classic,Male,120,Lagos,0.1136,0,Medium
-ID_QR1L02F,Car Classic,Male,36,Lagos,0.3082,1,High
-ID_QRU9JI4,CarSafe,Female,30,,0.0028,0,Low
-ID_QUAUKQC,Car Classic,Male,41,,0.1433,0,Medium
-ID_QUWR3Q0,CarSafe,Male,32,,0.0077,0,Low
-ID_QVOV8CL,CarSafe,Male,49,,0.0048,0,Low
-ID_QVT9UYK,Car Plus,Male,54,,0.1777,0,Medium
-ID_QX4B87T,CarSafe,Female,40,,0.0039,0,Low
-ID_QYDTR8W,Car Plus,Male,42,Abuja,0.1473,0,Medium
-ID_R0I6FI5,CarSafe,Male,50,Lagos,0.0048,0,Low
-ID_R2EWPKY,CarSafe,Female,40,,0.0039,0,Low
-ID_R32D7EA,Car Classic,Male,48,Lagos,0.1354,0,Medium
-ID_R41NC1B,Car Classic,Male,1,,0.1588,0,Medium
-ID_R4FDQDG,CarSafe,Male,47,,0.0048,0,Low
-ID_R4WBA7B,Car Classic,Male,32,,0.0987,0,Medium
-ID_R5RVZO3,CarSafe,Male,43,,0.0,0,Low
-ID_R71G8W1,Car Classic,Male,35,,0.3147,1,High
-ID_R7BDCAQ,CarSafe,Female,46,,0.0039,0,Low
-ID_RA1JUV0,Car Classic,Male,41,,0.2243,1,High
-ID_RCRAENR,Car Classic,NOT STATED,32,Lagos,0.1587,0,Medium
-ID_RCTEAN2,Car Classic,Male,39,,0.3091,1,High
-ID_RER2BJD,Car Classic,Female,40,Lagos,0.1963,0,Medium
-ID_RER9WS0,Car Classic,Male,42,,0.1812,0,Medium
-ID_RF7KKX1,Car Classic,Male,50,Eti-Osa,0.0901,0,Medium
-ID_RFVPRZZ,Car Classic,Male,33,,0.0785,0,Medium
-ID_RGANEVX,CarSafe,Male,20,,0.0,0,Low
-ID_RHLXE77,Car Classic,Female,45,Benue,0.2886,1,High
-ID_RJXMGCH,Car Classic,Female,38,,0.1591,0,Medium
-ID_RK9P1B6,Car Classic,Male,31,,0.3827,1,High
-ID_RKO88J6,Car Classic,Female,34,Benue,0.0502,0,Medium
-ID_RLC0GHX,Car Classic,Male,30,,0.3064,1,High
-ID_RLGR3E8,Car Classic,Male,38,Benue,0.3205,1,High
-ID_RP0IJ5X,CarSafe,Male,50,Obia-Akpor,0.0028,0,Low
-ID_RPS6TVY,CarSafe,Male,41,Benue,0.0028,0,Low
-ID_RQ2MGUT,Customized Motor,Female,66,Benue,0.0048,0,Low
-ID_RRC95K0,Car Classic,Female,31,,0.2619,1,High
-ID_RRL1IRM,Car Classic,Male,41,Rivers,0.1242,0,Medium
-ID_RTIO0G2,CarSafe,Female,34,,0.0039,0,Low
-ID_RUIQ6JT,CarSafe,Male,31,,0.0039,0,Low
-ID_RVO21S1,CarSafe,Male,54,Obia-Akpor,0.0048,0,Low
-ID_RWZFGQM,Car Classic,Male,30,Lagos,0.2918,1,High
-ID_RY4OMUC,Car Classic,Male,35,Lagos,0.209,1,High
-ID_S05E402,CarSafe,Male,35,,0.0048,0,Low
-ID_S0FIZ86,CVTP,,120,Lagos,0.2646,1,High
-ID_S2LMW58,Car Classic,Male,29,,0.1868,0,Medium
-ID_S2ZOG4K,Car Classic,Male,37,,0.2291,1,High
-ID_S400352,CarSafe,Female,42,,0.0028,0,Low
-ID_S4X1AXZ,CarSafe,Male,41,Port-Harcourt,0.0048,0,Low
-ID_S4X28LN,CarSafe,Male,40,,0.0215,0,Low
-ID_S64LS13,CVTP,Entity,5,Lagos,0.1046,0,Medium
-ID_S6XIG6Q,Car Classic,Female,45,Benue,0.0429,0,Low
-ID_S8OT3IA,Car Classic,Female,30,Lagos,0.2243,1,High
-ID_S8UKRL3,Car Classic,Female,46,Lagos,0.161,0,Medium
-ID_S97X05L,Car Plus,Female,64,Lagos,0.0472,0,Low
-ID_S9QLDJ6,Car Classic,Female,35,,0.1617,0,Medium
-ID_SAIAC0C,CarSafe,Male,55,,0.0037,0,Low
-ID_SARZS8E,Car Classic,Male,36,,0.1959,0,Medium
-ID_SB1YZTO,CarSafe,Female,30,,0.0,0,Low
-ID_SEUO0ZX,CVTP,,120,Lagos,0.1393,0,Medium
-ID_SEVUS4D,Car Classic,Male,45,Benue,0.1306,0,Medium
-ID_SGF57PD,Car Classic,Male,43,Lagos,0.2913,1,High
-ID_SHVHR79,Car Classic,Male,47,Lagos,0.1384,0,Medium
-ID_SI2E5AL,CarSafe,Male,42,,0.0215,0,Low
-ID_SIYSETD,CarSafe,Male,1,,0.0048,0,Low
-ID_SJYAAZE,Car Classic,Female,59,,0.0218,0,Low
-ID_SK5BNVR,CarSafe,Male,50,,0.0028,0,Low
-ID_SK9XTI5,CarSafe,Female,60,,0.002,0,Low
-ID_SLCTEAC,Car Classic,,27,Abuja,0.2292,1,High
-ID_SLQTR1P,Car Classic,Male,68,Rivers,0.0835,0,Medium
-ID_SLZOQNE,Car Classic,Male,60,,0.0889,0,Medium
-ID_SNK9XQ9,CVTP,Male,120,Lagos,0.152,0,Medium
-ID_SNNDO7K,CarSafe,Male,30,,0.0028,0,Low
-ID_SOHHABR,Car Classic,Female,49,Abuja-Municipal,0.0545,0,Medium
-ID_SQA65PJ,Car Classic,Female,56,,0.1757,0,Medium
-ID_SR1TGP0,Car Classic,Male,32,,0.1901,0,Medium
-ID_SR8941B,Car Classic,Female,40,,0.1568,0,Medium
-ID_SSMVI86,Car Classic,Male,51,Lagos,0.0729,0,Medium
-ID_ST3APTZ,Car Plus,Male,46,,0.1155,0,Medium
-ID_STO7HQX,CarSafe,NOT STATED,30,,0.0039,0,Low
-ID_SUOJN3S,Customized Motor,Female,50,Lagos,0.0319,0,Low
-ID_SVHM370,CarSafe,Male,46,,0.0201,0,Low
-ID_SVWH1CR,Car Classic,Male,27,,0.2494,1,High
-ID_SWVD0LT,Car Classic,Male,40,Anambra,0.0989,0,Medium
-ID_SXG4MXS,CarSafe,Male,1,,0.0039,0,Low
-ID_SZESA4P,Customized Motor,,120,Lagos,0.0048,0,Low
-ID_SZJ490Y,Car Classic,Joint Gender,30,,0.0373,0,Low
-ID_T29SXXB,CarSafe,Male,49,,0.0,0,Low
-ID_T3GTDFP,Car Classic,Male,37,Benue,0.3819,1,High
-ID_T3R8A3J,Customized Motor,Male,53,Lagos,0.2727,1,High
-ID_T5UAAOF,Customized Motor,,120,Lagos,0.0236,0,Low
-ID_TACO70R,CarSafe,Male,41,,0.0048,0,Low
-ID_TCTXSDG,Car Classic,Entity,41,Lagos,0.2869,1,High
-ID_TDAOXRT,Car Classic,Male,32,Lagos,0.2027,0,Medium
-ID_TGALQY1,Car Classic,Male,52,Lagos,0.3404,1,High
-ID_TGL3Z9Q,Car Classic,Male,36,,0.02,0,Low
-ID_TH6IGD2,Car Classic,Male,51,Lagos,0.1538,0,Medium
-ID_THSBVJD,Car Classic,Female,44,Akwa-Ibom,0.0319,0,Low
-ID_TIE3KL6,Car Classic,Female,44,,0.154,0,Medium
-ID_TIPN93T,Car Plus,Male,52,Lagos,0.1875,0,Medium
-ID_TJJ9OBZ,Customized Motor,Female,66,Benue,0.0155,0,Low
-ID_TLUQ0JG,Car Classic,Male,27,,0.3481,1,High
-ID_TMJPMMX,CarSafe,NOT STATED,1,,0.0099,0,Low
-ID_TNX0ETB,Car Classic,Female,38,,0.3006,1,High
-ID_TO1MJ60,Car Classic,Male,37,Lagos,0.173,0,Medium
-ID_TP5UXL5,Car Classic,Male,39,Lagos,0.226,1,High
-ID_TQ78I95,Car Classic,Male,42,Abuja-Municipal,0.326,1,High
-ID_TRP2IKV,CarSafe,Male,1,,0.0039,0,Low
-ID_TRPXU5T,Car Classic,Female,32,,0.1786,0,Medium
-ID_TS9Q183,CarSafe,Male,42,,0.0048,0,Low
-ID_TSML5A4,Car Classic,Male,49,,0.129,0,Medium
-ID_TU49J9J,Customized Motor,Male,20,Lagos,0.0048,0,Low
-ID_TURZWNO,CarSafe,Female,44,,0.0039,0,Low
-ID_TXRI06W,Car Classic,Male,47,Lagos,0.1088,0,Medium
-ID_TXTUKJT,Car Classic,Male,46,,0.1904,0,Medium
-ID_TY6WNGZ,Car Classic,Male,39,Delta,0.353,1,High
-ID_TYS4HNY,Car Classic,Female,49,Lagos,0.241,1,High
-ID_TYU83J1,CarSafe,Female,57,,0.02,0,Low
-ID_U04U4YA,CarSafe,Male,56,Lagelu-North,0.0048,0,Low
-ID_U15FZYX,Car Classic,Male,50,Delta,0.1826,0,Medium
-ID_U23KU5W,CarSafe,Female,11,,0.0048,0,Low
-ID_U3FIRAP,Car Classic,Male,45,,0.1681,0,Medium
-ID_U5HFBJM,Car Classic,Female,62,,0.0965,0,Medium
-ID_U815DLY,Car Classic,Female,33,,0.0737,0,Medium
-ID_U8I2BQJ,Car Classic,Male,46,Lagos,0.154,0,Medium
-ID_U8R3INO,CarSafe,Female,45,,0.0039,0,Low
-ID_U9J923L,Car Classic,Male,49,,0.0048,0,Low
-ID_U9YCUV5,CarSafe,Male,46,,0.0048,0,Low
-ID_UCUJOQA,Car Classic,Male,53,Benue,0.1582,0,Medium
-ID_UF9IREF,Car Classic,Male,53,,0.1633,0,Medium
-ID_UFI95JN,CarSafe,Male,36,,0.0028,0,Low
-ID_UFMX4S0,Car Classic,Male,71,Port-Harcourt,0.1383,0,Medium
-ID_UG5EFU7,CarSafe,Male,46,,0.002,0,Low
-ID_UGNZF7K,CarFlex,Male,42,,0.1803,0,Medium
-ID_UH6PX4L,Car Classic,Male,50,,0.0567,0,Medium
-ID_UHAN1P0,CarSafe,Male,39,,0.0048,0,Low
-ID_UM41ZMN,Car Classic,Female,30,Rivers,0.1682,0,Medium
-ID_UML0YPG,Car Classic,Male,47,Lagos,0.0969,0,Medium
-ID_UNP81GL,Car Classic,Male,41,Rivers,0.127,0,Medium
-ID_UOBWYR7,Car Classic,Male,35,Lagos,0.0436,0,Low
-ID_UOHPRIM,Car Classic,Male,42,Ogun,0.326,1,High
-ID_UPRTSMO,CarSafe,Female,31,,0.0011,0,Low
-ID_UPTJALS,CarFlex,Male,34,,0.2,0,Medium
-ID_UQ1NBC0,CarSafe,Female,40,,0.0,0,Low
-ID_UQL5L95,Car Classic,Male,49,Lagos,0.0463,0,Low
-ID_USRRMU8,Car Classic,Male,40,,0.2502,1,High
-ID_UUBAR0F,Car Classic,Male,4,Lagos,0.0925,0,Medium
-ID_UYRZV51,CarSafe,Male,41,,0.0028,0,Low
-ID_V1930ES,Car Classic,Female,45,Lagos,0.215,1,High
-ID_V1BA5Z5,Car Classic,Male,71,,0.131,0,Medium
-ID_V1RSMQM,Car Classic,,51,Lagos,0.0306,0,Low
-ID_V40HUEO,Car Classic,Male,35,Benue,0.2457,1,High
-ID_V4AKZ38,Car Classic,Female,49,Lagos,0.079,0,Medium
-ID_V4L18WQ,CarSafe,Male,41,,0.0048,0,Low
-ID_V5WTV0U,Car Classic,Male,31,,0.2235,1,High
-ID_V64IE8K,Car Classic,Male,36,,0.0538,0,Medium
-ID_V854JV2,Car Classic,Male,40,Lagos,0.1137,0,Medium
-ID_V8BC3PV,Customized Motor,NOT STATED,60,,0.0253,0,Low
-ID_V8OZLYA,Car Classic,Male,81,Lagos,0.0612,0,Medium
-ID_VB29M9A,CarSafe,Male,33,,0.0048,0,Low
-ID_VCES3UB,CarSafe,Male,34,,0.0,0,Low
-ID_VI3GXFJ,Car Classic,Male,45,Imo,0.1217,0,Medium
-ID_VJ1TURE,Car Classic,Male,68,Lagos,0.1721,0,Medium
-ID_VJJTPBE,Car Classic,Male,51,,0.1208,0,Medium
-ID_VL9DKGT,Car Classic,Male,120,Lagos,0.0936,0,Medium
-ID_VNJJ9NI,CarSafe,Male,45,,0.0048,0,Low
-ID_VNWX6G5,CarSafe,Male,46,,0.0048,0,Low
-ID_VOA0C3P,CarSafe,Male,45,,0.0048,0,Low
-ID_VPH7QKO,Car Classic,Female,36,,0.151,0,Medium
-ID_VPM6N5L,Car Classic,Male,36,,0.3091,1,High
-ID_VPQ0KU4,CarSafe,Female,40,,0.0011,0,Low
-ID_VQRJ2PX,CarSafe,Male,24,,0.0011,0,Low
-ID_VQZE9EU,CarSafe,Female,50,,0.0,0,Low
-ID_VR2LKA3,Car Classic,Male,50,Lagos,0.1457,0,Medium
-ID_VSJ7NFO,CarSafe,Female,48,Abuja-Municipal,0.0,0,Low
-ID_VSUCFHM,Car Classic,Female,40,Benue,0.1792,0,Medium
-ID_VT1N9WG,Car Classic,Male,71,Benue,0.0454,0,Low
-ID_VTWLQ73,CarSafe,Male,30,,0.0048,0,Low
-ID_VU6Y3EU,Car Classic,Female,33,,0.2044,1,High
-ID_VVKHQ2N,CarSafe,Male,41,,0.0,0,Low
-ID_VX1BL92,Car Classic,Male,40,Benue,0.186,0,Medium
-ID_VXD8RFI,CarSafe,Male,41,,0.0048,0,Low
-ID_VXIEF30,Car Classic,Male,43,,0.0422,0,Low
-ID_VXUDN1V,CarSafe,Male,39,,0.0039,0,Low
-ID_VZGGRFT,Car Classic,Female,43,Lagos,0.2356,1,High
-ID_W0AIE6L,CarSafe,Female,2,,0.0039,0,Low
-ID_W27185F,Car Classic,Female,35,,0.173,0,Medium
-ID_W36LTAN,Car Classic,Male,36,,0.2574,1,High
-ID_W3SMUQP,Car Classic,Female,70,,0.1254,0,Medium
-ID_W4HGZKT,Car Classic,Female,50,Abuja-Municipal,0.0703,0,Medium
-ID_W5JXPUP,Car Classic,Male,80,,0.1343,0,Medium
-ID_W5XSOZS,Car Classic,Female,49,Lagos,0.05,0,Low
-ID_W6X0L7U,CarSafe,Male,31,,0.0037,0,Low
-ID_W8LS42C,CarSafe,Male,60,,0.0,0,Low
-ID_W9SH4CD,Car Classic,Male,33,,0.3819,1,High
-ID_WB3E64W,CarSafe,Male,66,,0.0048,0,Low
-ID_WD5RAIN,CarSafe,Male,45,,0.0048,0,Low
-ID_WDQOHX3,Car Classic,Male,30,,0.2746,1,High
-ID_WHC9YPM,Car Classic,Male,58,Benue,0.0529,0,Medium
-ID_WIB6A1C,CarSafe,Male,53,,0.0,0,Low
-ID_WK0PZT8,Car Classic,Female,72,Lagos,0.048,0,Low
-ID_WLV2TSM,CarSafe,Male,40,,0.0672,0,Medium
-ID_WNPA2IY,Customized Motor,,120,Lagos,0.0173,0,Low
-ID_WOBIOKR,Car Classic,Male,36,Lagos,0.3006,1,High
-ID_WOCQFJI,CarSafe,Male,56,,0.0048,0,Low
-ID_WOOOEHM,Car Classic,Male,35,,0.1933,0,Medium
-ID_WT2G575,Customized Motor,Entity,20,Ibadan-West,0.0776,0,Medium
-ID_WTFOI7I,CarSafe,Male,50,,0.0703,0,Medium
-ID_WYWUOWW,CarSafe,Male,28,,0.0028,0,Low
-ID_X04QSW9,CarSafe,Male,1,,0.0039,0,Low
-ID_X1TKCR0,Car Classic,Female,36,Port-Harcourt,0.1352,0,Medium
-ID_X241M0D,CarSafe,Male,35,,0.0048,0,Low
-ID_X2BM7V1,CarSafe,Male,35,,0.0028,0,Low
-ID_X2PIRXM,CarSafe,Male,44,Lagos,0.0048,0,Low
-ID_X3APTQY,Car Classic,Male,34,Benue,0.2189,1,High
-ID_X4GFKMN,Car Classic,Female,55,Benue,0.049,0,Low
-ID_X4ICIN4,CarSafe,Joint Gender,48,,0.0039,0,Low
-ID_X53VXKS,CarSafe,Male,42,,0.0215,0,Low
-ID_X7F8710,Car Classic,Male,38,Obia-Akpor,0.1907,0,Medium
-ID_XBFEXDV,Car Classic,Male,66,,0.03,0,Low
-ID_XBNWCHQ,CarSafe,Male,40,,0.0138,0,Low
-ID_XCTMY14,CarFlex,Female,30,,0.266,1,High
-ID_XDB05V4,CarSafe,NOT STATED,36,,0.0,0,Low
-ID_XDPOVY7,CarSafe,Female,33,,0.0039,0,Low
-ID_XIO6ODZ,Car Classic,Male,75,Ilesha-West,0.0658,0,Medium
-ID_XJSMG9Q,CVTP,Entity,42,Lagos,0.4848,1,High
-ID_XL2Z0VV,Car Classic,Male,37,,0.0173,0,Low
-ID_XN1G4SW,CarSafe,Female,48,,0.0,0,Low
-ID_XN8LPEF,Car Classic,Female,60,Lagos,0.2397,1,High
-ID_XNCKV04,Car Classic,Female,30,Lagos,0.1851,0,Medium
-ID_XNQ4LIO,CarSafe,Male,38,,0.0,0,Low
-ID_XNW3NY5,Car Classic,Female,46,Benue,0.1049,0,Medium
-ID_XQLPB5E,Customized Motor,Female,20,Ibadan-West,0.0188,0,Low
-ID_XRGI5Z4,Car Classic,Male,30,,0.0449,0,Low
-ID_XRV0JPG,Customized Motor,Female,30,,0.0269,0,Low
-ID_XSKA87A,CarSafe,Male,37,,0.0039,0,Low
-ID_XTLMQWW,Car Classic,Female,33,Benue,0.0397,0,Low
-ID_XUVJTCR,Car Plus,Entity,39,,0.2105,1,High
-ID_XV4UA6F,CarFlex,Male,39,,0.3054,1,High
-ID_XYCVQUL,Car Classic,Male,44,Abuja-Municipal,0.3236,1,High
-ID_XZ628U2,CarSafe,Female,27,,0.0037,0,Low
-ID_XZQXRUB,CarSafe,Male,1,,0.1184,0,Medium
-ID_XZX19K8,CarSafe,Male,40,,0.0048,0,Low
-ID_Y2J431Y,Car Plus,Male,32,,0.0588,0,Medium
-ID_Y381943,Car Classic,Male,34,Oshodi-Isolo,0.2035,0,Medium
-ID_Y3QGD4H,CarSafe,Male,51,,0.0048,0,Low
-ID_Y4U4YU9,Car Classic,Female,44,Lagos,0.066,0,Medium
-ID_Y50K87J,Car Classic,Male,39,Lagos,0.2468,1,High
-ID_Y50UEJ8,Car Classic,Male,34,,0.3064,1,High
-ID_Y5CNBLK,Car Classic,Female,62,Lagos,0.1811,0,Medium
-ID_Y9NQHVX,CarSafe,Female,41,,0.0,0,Low
-ID_YACRH79,Car Classic,Male,49,Lagos,0.0197,0,Low
-ID_YAOQCIC,Car Classic,Female,58,Eti-Osa,0.2256,1,High
-ID_YBBBY9D,Car Plus,Male,29,,0.3404,1,High
-ID_YC97M3S,CarFlex,Male,34,,0.0315,0,Low
-ID_YCZXSNW,Car Plus,Male,30,,0.2798,1,High
-ID_YEC4BX0,Car Plus,Female,43,,0.1533,0,Medium
-ID_YEIJ8A5,Car Classic,Male,46,Abuja-Municipal,0.1912,0,Medium
-ID_YFJHU92,Car Classic,Female,39,Lagos,0.2078,1,High
-ID_YH989JL,CarSafe,Male,38,,0.0048,0,Low
-ID_YHJA9NU,Car Classic,Female,30,Benue,0.162,0,Medium
-ID_YJQF7IE,Car Classic,Male,35,Ngor-Okpala,0.2163,1,High
-ID_YK6EXHA,CarSafe,Female,50,,0.0048,0,Low
-ID_YKCBUKT,CarSafe,Female,40,,0.0011,0,Low
-ID_YKX04RR,Car Classic,Female,61,Lagos,0.173,0,Medium
-ID_YNCQV7O,Car Classic,Female,37,,0.189,0,Medium
-ID_YOMRP75,Car Classic,Male,29,,0.0991,0,Medium
-ID_YPFD0HV,CarSafe,Male,36,Lagos,0.0375,0,Low
-ID_YPLHCLL,Car Classic,Male,50,Ogun,0.0813,0,Medium
-ID_YPTZW75,CarSafe,Male,31,,0.0048,0,Low
-ID_YQO5M9G,Car Classic,Female,31,Lagos,0.2061,1,High
-ID_YRA2RK6,CarSafe,Male,46,,0.0,0,Low
-ID_YRB4CG1,CarSafe,Male,35,,0.0048,0,Low
-ID_YT06SPD,Car Classic,Female,53,Lagos,0.1585,0,Medium
-ID_YTKU8B9,Car Classic,Female,34,Benue,0.2214,1,High
-ID_YUQJ03T,Car Classic,Male,38,Port-Harcourt,0.285,1,High
-ID_YVBCOPX,Car Classic,Female,64,,0.0098,0,Low
-ID_YZ53GK4,CarSafe,Male,50,,0.0028,0,Low
-ID_YZVLOWQ,Customized Motor,Male,12,Lagos,0.0269,0,Low
-ID_Z1I0RKO,Car Plus,Male,35,,0.3084,1,High
-ID_Z3M4DFB,CarSafe,Female,39,,0.0,0,Low
-ID_Z4BPQ82,Customized Motor,Male,53,Lagos,0.1535,0,Medium
-ID_Z9CQKLL,CarSafe,Female,41,,0.0039,0,Low
-ID_Z9MDD99,Car Classic,Male,15,,0.1034,0,Medium
-ID_Z9XKXXL,Car Classic,Male,38,Anambra,0.0813,0,Medium
-ID_ZBVFUCA,Car Classic,Male,41,Ibeju-Lekki,0.1128,0,Medium
-ID_ZDEBBHN,Car Classic,Female,42,,0.076,0,Medium
-ID_ZFWE5MQ,CarSafe,Male,45,,0.0048,0,Low
-ID_ZHDP16H,Car Classic,Male,52,Lagos,0.1914,0,Medium
-ID_ZIETYEH,Car Classic,Male,51,,0.0155,0,Low
-ID_ZKITPM3,Car Classic,Female,36,,0.2949,1,High
-ID_ZKZPBGY,Car Classic,Female,41,Abuja-Municipal,0.1494,0,Medium
-ID_ZM8Y96F,Car Classic,Male,31,,0.2647,1,High
-ID_ZMQ59N6,Car Classic,Male,64,Benue,0.041,0,Low
-ID_ZNB8BV9,Car Classic,Female,37,,0.2555,1,High
-ID_ZP4DSAM,Car Classic,Male,33,,0.1285,0,Medium
-ID_ZPP94KU,CarSafe,Female,39,,0.0,0,Low
-ID_ZQZ5AFX,CarSafe,Male,33,,0.0362,0,Low
-ID_ZRCEQL0,Car Classic,Female,47,Lagos,0.0849,0,Medium
-ID_ZS4AMG0,CarSafe,Male,40,,0.021,0,Low
-ID_ZTTHC5X,Car Classic,Male,67,Lagos,0.1592,0,Medium
-ID_ZUJAFUP,Car Classic,Male,43,Lagos,0.186,0,Medium
-ID_ZWHCTUM,CVTP,Male,30,Lagos,0.2775,1,High
-ID_ZWQRL8L,Car Classic,Male,44,Aba-North,0.1198,0,Medium
-ID_ZWZ92GU,Car Classic,Male,28,,0.3213,1,High
+ID_DY53LEN,Car Classic,Female,71,Lagos,0.0267,0,Low
+ID_E0G1G7P,CarSafe,Male,1,,0.0134,0,Low
+ID_E3K4I95,Car Classic,Male,37,Lagos,0.4243,1,High
+ID_E3UG13T,Car Classic,Female,27,,0.3644,1,High
+ID_E3VGMB5,Car Classic,Female,37,Port-Harcourt,0.3096,1,High
+ID_E5K0Z0O,Customized Motor,,120,Ibadan-West,0.0091,0,Low
+ID_E7TE2P1,Car Classic,Female,67,Lagos,0.0754,0,Medium
+ID_E8RBSQA,Customized Motor,Male,45,Eti-Osa,0.0383,0,Low
+ID_E93NEY6,Car Classic,Male,31,,0.5865,1,High
+ID_EA0143K,Car Classic,Male,37,,0.2252,1,High
+ID_EAE0SH8,CarSafe,Male,60,,0.0127,0,Low
+ID_EBHND2W,CarSafe,Male,50,,0.0288,0,Low
+ID_EEDCWRK,CarSafe,Male,50,,0.0137,0,Low
+ID_EFTGV9S,Car Classic,Female,40,Benue,0.1412,0,Medium
+ID_EGRWX2B,CarSafe,Male,31,,0.008,0,Low
+ID_EHBR3WQ,CarSafe,Male,63,,0.005,0,Low
+ID_EI26OYE,CVTP,Male,20,Lagos,0.0798,0,Medium
+ID_EIBSURI,CarSafe,Male,35,,0.0467,0,Low
+ID_EK6CXV3,Customized Motor,Male,48,Imo,0.0107,0,Low
+ID_EL5EFE2,Car Classic,Male,42,,0.1485,0,Medium
+ID_ENIKDJA,Car Classic,Female,41,Benue,0.2288,1,High
+ID_EO94TQW,Car Classic,Male,51,Eti-Osa,0.0639,0,Medium
+ID_EPYTBWL,CarSafe,Male,65,,0.0058,0,Low
+ID_EQHFGWJ,CarSafe,Male,35,,0.0084,0,Low
+ID_EQSU74E,Car Classic,Female,54,,0.0576,0,Medium
+ID_ER9JUTI,Car Classic,,120,,0.0329,0,Low
+ID_ESTOX90,Car Classic,Female,38,,0.0803,0,Medium
+ID_ETO0XED,Car Classic,Female,44,Lagos,0.072,0,Medium
+ID_EU3CYTV,Car Classic,Joint Gender,58,Abuja-Municipal,0.2051,1,High
+ID_EUO56DS,Car Classic,Female,37,Lagos,0.0659,0,Medium
+ID_EV2OKWR,CarSafe,Male,48,Abuja-Municipal,0.0093,0,Low
+ID_EX9F71H,Car Classic,Male,63,Eti-Osa,0.0423,0,Low
+ID_EYTXTDO,Car Classic,Male,59,Lagos,0.1242,0,Medium
+ID_EZ76118,CarSafe,Male,50,,0.0046,0,Low
+ID_EZ8SYPE,Car Classic,Male,35,Lagos,0.1098,0,Medium
+ID_F0J5UNE,CVTP,Entity,20,Lagos,0.4745,1,High
+ID_F2N2HTH,Car Plus,Male,51,,0.1535,0,Medium
+ID_F2OFEGS,Car Classic,Female,69,,0.1279,0,Medium
+ID_F3OG44O,CarSafe,Male,54,,0.0076,0,Low
+ID_F4DYSC0,Car Classic,Male,32,,0.0739,0,Medium
+ID_F59VZIW,Car Classic,Male,48,Abuja-Municipal,0.1492,0,Medium
+ID_F7ADF15,CarSafe,Male,44,,0.0054,0,Low
+ID_F8L2OUL,Car Classic,Female,39,,0.2353,1,High
+ID_FAAPJXY,CarSafe,Male,25,,0.0155,0,Low
+ID_FB3C6BI,Car Classic,Male,36,Benue,0.0823,0,Medium
+ID_FB7AUOD,Car Classic,Male,37,Lagos,0.4612,1,High
+ID_FBH9JU8,Muuve,,120,Lagos,0.6139,1,High
+ID_FBYX00K,CarSafe,Male,44,,0.007,0,Low
+ID_FBZX5BP,Car Classic,Male,40,Lagos,0.1209,0,Medium
+ID_FC8ACCW,Car Classic,Female,36,Amuwo-Odofin,0.2251,1,High
+ID_FEL1PBO,Car Classic,Male,48,Lagos,0.1613,0,Medium
+ID_FEYAMWZ,Car Classic,Female,2,,0.1967,1,High
+ID_FKRMF0N,Car Classic,Male,40,,0.3874,1,High
+ID_FKZ9DPO,Car Classic,Male,48,Lagos,0.1145,0,Medium
+ID_FMH6NOV,Car Classic,Joint Gender,20,Lagos,0.1721,0,Medium
+ID_FP4R7JE,Car Classic,Male,31,Lagos,0.5178,1,High
+ID_FPC0TOG,Car Classic,Female,48,,0.1004,0,Medium
+ID_FQ5FD54,CarSafe,Male,34,,0.0234,0,Low
+ID_FQIEBB4,Car Classic,Female,55,ENUGU-EAST,0.1827,0,Medium
+ID_FTORSAF,Car Classic,Male,47,Delta,0.1336,0,Medium
+ID_FTY91VP,CarSafe,Male,37,,0.0245,0,Low
+ID_FXWZ958,CarSafe,Male,2,,0.0084,0,Low
+ID_FY78IFO,Car Plus,Male,34,Benue,0.2427,1,High
+ID_FYKKG2Y,Car Plus,Male,39,,0.255,1,High
+ID_FZK2UEI,Car Classic,Male,64,Lagos,0.0751,0,Medium
+ID_G1LSV2E,CarSafe,Female,40,,0.0193,0,Low
+ID_G2MAV0A,Car Classic,Male,34,Lagos,0.0608,0,Medium
+ID_G2P23BV,CarSafe,Female,49,,0.0034,0,Low
+ID_G3YM4FA,CarSafe,Female,44,,0.0081,0,Low
+ID_G3YR6WI,Car Classic,Female,40,Abuja-Municipal,0.1505,0,Medium
+ID_G41YLTM,Car Plus,Female,40,,0.1191,0,Medium
+ID_G7NFBU0,CarFlex,Male,37,,0.0804,0,Medium
+ID_G7OMHH1,Customized Motor,Male,20,Lagos,0.0752,0,Medium
+ID_G8UAETL,CarSafe,Female,1,,0.0142,0,Low
+ID_G9PGRUX,Car Classic,Male,34,Lagos,0.27,1,High
+ID_GBLGHOH,CarSafe,Male,1,,0.0057,0,Low
+ID_GDOWODV,Car Classic,Male,45,Imo,0.0494,0,Low
+ID_GG8U4NK,Car Classic,Male,44,Lagos,0.0937,0,Medium
+ID_GGEBAB7,Car Classic,Male,41,Benue,0.2812,1,High
+ID_GGIYJGX,CarSafe,Male,44,,0.0115,0,Low
+ID_GHLUGT1,Car Classic,Male,70,Port-Harcourt,0.0453,0,Low
+ID_GHOSEJL,Car Classic,Male,46,,0.2241,1,High
+ID_GKA3S7D,Car Classic,Female,41,Benue,0.263,1,High
+ID_GLQEYVC,Car Classic,Female,12,Lagos,0.0582,0,Medium
+ID_GMR61I5,Car Classic,Female,32,,0.2263,1,High
+ID_GNOUN4J,CarSafe,Male,56,,0.0043,0,Low
+ID_GNZVHGS,Customized Motor,,76,Lagos,0.02,0,Low
+ID_GO3Q71U,CarSafe,Male,33,,0.0109,0,Low
+ID_GOUOJ33,Customized Motor,Male,20,Lagos,0.042,0,Low
+ID_GPSAO5L,Car Classic,Female,46,Lagos,0.0593,0,Medium
+ID_GPZXIZ3,Car Classic,Female,36,,0.2804,1,High
+ID_GQIRAQG,CarSafe,Male,37,,0.0235,0,Low
+ID_GRIRN9X,Car Classic,Male,36,,0.2544,1,High
+ID_GRJXV4T,CarSafe,Male,30,,0.0096,0,Low
+ID_GU2CN5N,CarSafe,Male,35,,0.0467,0,Low
+ID_GV6TUEG,Car Classic,Male,42,Benue,0.1651,0,Medium
+ID_GVGIJ5A,Car Classic,Male,37,Ibeju-Lekki,0.1413,0,Medium
+ID_GW4JPM5,Car Classic,Entity,7,Abuja-Municipal,0.0352,0,Low
+ID_GW7ZCEF,Car Classic,Female,50,,0.1502,0,Medium
+ID_GW9RUMC,CarSafe,Male,50,,0.0116,0,Low
+ID_GWRMJ45,CarSafe,Female,50,,0.0037,0,Low
+ID_GZC7IR1,Car Classic,Male,40,Lagos,0.2073,1,High
+ID_H0NWU4C,Car Classic,Male,32,,0.2191,1,High
+ID_H0WE89E,Car Classic,Male,40,Lagos,0.0638,0,Medium
+ID_H1KEAFT,Car Classic,Female,42,,0.0282,0,Low
+ID_H1T3IA5,CarSafe,Female,1,,0.0055,0,Low
+ID_H39JQW2,CarSafe,Female,38,,0.0296,0,Low
+ID_H3O8ESH,Car Classic,Male,24,,0.0654,0,Medium
+ID_H3U27Q1,Car Classic,Male,41,Lagos,0.1646,0,Medium
+ID_H5C9PRM,CarSafe,Female,52,,0.0057,0,Low
+ID_H7XC7EZ,Car Classic,Female,41,,0.0874,0,Medium
+ID_H8E9Y8G,CarSafe,Female,35,,0.0063,0,Low
+ID_H8WMN3Q,CarFlex,Male,39,,0.1683,0,Medium
+ID_H99T5SM,Customized Motor,Male,42,Lagos,0.0802,0,Medium
+ID_HC6CJ3B,Car Classic,Female,45,,0.1244,0,Medium
+ID_HE458V3,CarSafe,Male,40,,0.0271,0,Low
+ID_HELE42P,CVTP,,120,Lagos,0.0254,0,Low
+ID_HEPADCZ,Car Classic,Male,29,Lagos,0.1165,0,Medium
+ID_HG3EZ7X,Customized Motor,Male,53,Lagos,0.1234,0,Medium
+ID_HGNYIGU,CarSafe,Male,42,,0.014,0,Low
+ID_HIDBZC3,CarSafe,Male,1,,0.0054,0,Low
+ID_HK3D1VA,CarSafe,Male,43,,0.0216,0,Low
+ID_HKOD69F,Car Classic,Male,38,,0.2685,1,High
+ID_HLN8QSQ,CarSafe,Female,69,,0.0073,0,Low
+ID_HN3AIDL,CarSafe,Male,2,,0.0133,0,Low
+ID_HN6F4PX,Car Classic,Male,52,,0.2323,1,High
+ID_HRYIN2Q,CVTP,Male,20,Lagos,0.1006,0,Medium
+ID_HTJAVBF,Customized Motor,Male,12,Lagos,0.0155,0,Low
+ID_HTQCFRV,Car Classic,Female,50,,0.0168,0,Low
+ID_HU1P4RZ,CarSafe,Male,63,,0.0041,0,Low
+ID_HUCF6OH,Car Classic,,44,Lagos,0.038,0,Low
+ID_HZIP25H,CarSafe,Male,62,,0.0091,0,Low
+ID_I18NLPP,CarSafe,Male,50,Benue,0.0283,0,Low
+ID_I1G6PMA,Customized Motor,Male,38,Lagos,0.034,0,Low
+ID_I1OAA3I,CarSafe,Male,40,,0.0619,0,Medium
+ID_I2OI6S2,Car Plus,Male,49,Ondo,0.0311,0,Low
+ID_I3SAPAY,Car Classic,Male,43,Benue,0.4431,1,High
+ID_I4TSLWL,CarSafe,Male,35,,0.0216,0,Low
+ID_I669K22,Car Classic,Male,41,Lagos,0.0835,0,Medium
+ID_I6X9J8G,Car Classic,Entity,120,Lagos,0.1584,0,Medium
+ID_I7UE6NS,CarSafe,Male,1,,0.0146,0,Low
+ID_I8ZISEN,Car Classic,Male,31,Lagos,0.133,0,Medium
+ID_IACQ01W,CarSafe,Male,32,,0.0084,0,Low
+ID_IAMV8NG,CVTP,Female,60,Lagos,0.0954,0,Medium
+ID_IBKU901,CarSafe,Male,39,,0.0061,0,Low
+ID_IE8TU4I,CarSafe,Female,30,,0.0079,0,Low
+ID_IFD2W8N,Car Classic,Female,55,,0.0609,0,Medium
+ID_IGS6CKU,Car Classic,Male,54,Eti-Osa,0.2142,1,High
+ID_IIIQOQB,CarSafe,Male,37,,0.0086,0,Low
+ID_IJED73A,CarSafe,Male,48,Lagos,0.0112,0,Low
+ID_IJYA9ZV,Car Classic,Male,25,,0.3574,1,High
+ID_IKQ07C8,Car Classic,Male,35,,0.0223,0,Low
+ID_IKUDN8N,Car Classic,Male,42,Gombe,0.0382,0,Low
+ID_ILGIT5H,Car Classic,SEX,34,,0.0057,0,Low
+ID_ILORXCY,Car Classic,Female,72,Oshodi-Isolo,0.29,1,High
+ID_ILSF430,CarSafe,NOT STATED,51,,0.0016,0,Low
+ID_ILUC79K,Car Classic,Female,50,Lagos,0.08,0,Medium
+ID_IMCLAEE,Car Classic,Male,34,Lagos,0.1404,0,Medium
+ID_IMJ3TUU,Customized Motor,Male,60,,0.029,0,Low
+ID_IN5E3ND,CarSafe,Male,35,,0.0109,0,Low
+ID_INS3ATI,CarSafe,Male,40,,0.0301,0,Low
+ID_IO7F0U0,CarSafe,Male,50,Lagos,0.0329,0,Low
+ID_IOE1WNR,Car Classic,Male,41,Lagos,0.3255,1,High
+ID_IPHTQ4E,Car Classic,Male,37,Anambra,0.0781,0,Medium
+ID_IQUPO8W,Car Classic,Female,36,Lagos,0.2375,1,High
+ID_IQXFG3D,Car Classic,Male,67,Lagos,0.2347,1,High
+ID_IS4CA9K,Car Classic,Female,32,,0.1985,1,High
+ID_IT1CBIF,Car Classic,Male,61,Lagelu-North,0.0762,0,Medium
+ID_IXVHSRX,Car Classic,Female,33,Lagos,0.3106,1,High
+ID_IYGF7AW,Car Classic,Female,42,,0.1225,0,Medium
+ID_IZIQY23,CarSafe,Male,50,,0.0038,0,Low
+ID_J0OU8HB,Car Classic,Male,44,Lagos,0.2909,1,High
+ID_J13GNKQ,CarSafe,Male,35,,0.0103,0,Low
+ID_J22FHT5,CarSafe,Male,41,,0.0161,0,Low
+ID_J2JI9L7,Car Classic,Female,75,Kaduna,0.2261,1,High
+ID_J451651,Car Classic,Female,27,,0.313,1,High
+ID_J4CJW2D,Car Classic,Male,53,Lagos,0.0596,0,Medium
+ID_J5RYLC2,Car Classic,Female,38,,0.0373,0,Low
+ID_J6ILLJJ,Car Classic,Male,33,,0.1421,0,Medium
+ID_J82LB22,Car Classic,Male,40,Lagos,0.133,0,Medium
+ID_J84IK7D,CarSafe,Female,39,,0.0147,0,Low
+ID_J9805PG,Car Classic,Male,68,Benue,0.0284,0,Low
+ID_JAJ446Q,Car Classic,Female,49,Rivers,0.1276,0,Medium
+ID_JB4GQOF,CarSafe,Male,1,,0.0126,0,Low
+ID_JCI9QD1,CarSafe,Female,45,,0.0059,0,Low
+ID_JCZA2GA,CarSafe,Male,46,,0.0105,0,Low
+ID_JE2ZNYJ,Car Classic,Male,37,,0.0369,0,Low
+ID_JEFLXIA,CVTP,Female,55,Lagos,0.0872,0,Medium
+ID_JFHSD07,Car Classic,Male,71,Abuja-Municipal,0.0597,0,Medium
+ID_JG2T0GQ,CVTP,Male,30,Lagos,0.5218,1,High
+ID_JGGHG71,Car Classic,Male,48,Lagos,0.2906,1,High
+ID_JGUAT9Z,Car Classic,Entity,20,Lagos,0.0236,0,Low
+ID_JHLMU91,CarSafe,Male,66,,0.0069,0,Low
+ID_JHSAFG8,Car Plus,Male,35,,0.2654,1,High
+ID_JK1AIBJ,Customized Motor,,76,Lagos,0.0125,0,Low
+ID_JNZUZVT,Car Classic,Male,38,,0.0433,0,Low
+ID_JO0YJ9A,CarSafe,Female,45,,0.0079,0,Low
+ID_JOJOFW3,Car Classic,Male,34,Lagos,0.2555,1,High
+ID_JRWFPW6,Customized Motor,Female,20,Lagos,0.0148,0,Low
+ID_JSQQTB6,Car Classic,Male,40,Nnewi-North,0.0542,0,Medium
+ID_JSWJS27,Customized Motor,Female,20,Lagos,0.0113,0,Low
+ID_JT9716Z,Car Classic,Female,47,,0.291,1,High
+ID_JTNL188,Car Classic,Female,47,,0.1457,0,Medium
+ID_JTQJL2A,CarSafe,Male,64,Lagos,0.0053,0,Low
+ID_JUO7R24,CVTP,Female,30,Abuja,0.0762,0,Medium
+ID_JV2YS1S,Car Classic,Female,30,,0.1079,0,Medium
+ID_JWKPRQP,Car Classic,Female,38,,0.2581,1,High
+ID_JXJIC4H,CarSafe,Male,57,,0.008,0,Low
+ID_JXR2E4M,Car Plus,Male,33,,0.3575,1,High
+ID_JY4JQ1O,Car Classic,Male,44,,0.2593,1,High
+ID_JZAVG0E,Car Classic,Male,32,,0.3145,1,High
+ID_JZQG864,Car Classic,Male,66,Abuja-Municipal,0.1021,0,Medium
+ID_JZZ4019,Car Plus,Female,38,,0.236,1,High
+ID_K24T2HT,Car Classic,Male,44,,0.0492,0,Low
+ID_K2FX3N2,Car Classic,Female,35,,0.3842,1,High
+ID_K36A7C1,CVTP,Male,120,Lagos,0.2448,1,High
+ID_K3T7YBJ,Car Classic,Male,41,Benue,0.421,1,High
+ID_K4LBHF1,Car Classic,Male,30,Lagos,0.3307,1,High
+ID_K5WA2MK,Car Classic,Male,56,,0.1471,0,Medium
+ID_K7C4H54,Customized Motor,Male,54,Lagos,0.8535,1,High
+ID_K8HSVDW,Car Classic,Female,39,Lagos,0.2235,1,High
+ID_K8TDISV,Motor Cycle,Female,120,Lagos,0.1638,0,Medium
+ID_K9ILDHY,Car Classic,Male,31,,0.163,0,Medium
+ID_K9M4ZKV,CVTP,,1,Lagos,0.1892,1,High
+ID_KAVDJZT,CarSafe,NOT STATED,38,,0.0088,0,Low
+ID_KBV14SJ,Customized Motor,Male,60,,0.0342,0,Low
+ID_KE1SSUE,Car Classic,Male,35,,0.3422,1,High
+ID_KF7IA2O,Car Classic,Male,45,Lagos,0.2508,1,High
+ID_KFXRBQE,Car Classic,Female,55,,0.1231,0,Medium
+ID_KIZKQIX,CarSafe,Male,45,,0.0306,0,Low
+ID_KJWBEE2,Car Classic,Male,31,,0.163,0,Medium
+ID_KLAH4XR,Car Classic,Male,42,Amuwo-Odofin,0.0413,0,Low
+ID_KMTG1D4,Car Plus,Male,32,,0.0806,0,Medium
+ID_KOGLI8O,Muuve,Male,65,Lagos,0.1735,0,Medium
+ID_KPPEBQZ,Car Classic,Male,30,Lagos,0.436,1,High
+ID_KR91VQB,Car Classic,Male,30,Kano,0.4703,1,High
+ID_KU5KSF7,CarSafe,,30,Lagos,0.0041,0,Low
+ID_KWO4DBU,Car Classic,Male,40,Benue,0.1707,0,Medium
+ID_KWW3ZFV,Car Classic,Male,28,Lagos,0.1034,0,Medium
+ID_KWX2FUL,Car Classic,Male,40,Lagos,0.2208,1,High
+ID_KXSN8CR,Car Classic,Male,32,,0.0739,0,Medium
+ID_KXXLEJT,Car Classic,Male,42,Lagos,0.1766,0,Medium
+ID_KXYTC3L,CVTP,Male,36,Lagos,0.2365,1,High
+ID_KY09ZQP,Car Classic,Female,57,Akwa-Ibom,0.1154,0,Medium
+ID_KYQGOLS,CarSafe,Male,32,,0.0237,0,Low
+ID_L3X62M8,CarSafe,Male,30,,0.0096,0,Low
+ID_L4D3GR9,Car Classic,,120,Lagos,0.0541,0,Medium
+ID_L4LYHMU,Car Classic,Male,53,Eti-Osa,0.0438,0,Low
+ID_L4MWIQN,CarSafe,Male,40,,0.0336,0,Low
+ID_L54B2T4,CarSafe,Male,30,,0.0067,0,Low
+ID_L5GVMIE,CarSafe,Male,29,Abuja-Municipal,0.0107,0,Low
+ID_L7E2D2U,CarSafe,Female,40,,0.0125,0,Low
+ID_L7L6W1K,Car Classic,Male,37,,0.2161,1,High
+ID_L9XG438,CarSafe,Male,36,,0.0089,0,Low
+ID_LAG2M73,CarSafe,Male,40,,0.0121,0,Low
+ID_LBOH008,Car Classic,Female,49,,0.1002,0,Medium
+ID_LC75TUR,Car Classic,Male,46,Lagos,0.2002,1,High
+ID_LCBEAJX,Car Classic,Male,33,,0.0605,0,Medium
+ID_LDGAPU4,CarSafe,Female,48,,0.0036,0,Low
+ID_LDKFZY9,Car Classic,Female,41,,0.0336,0,Low
+ID_LDZ4BUQ,Car Classic,Male,3,,0.1491,0,Medium
+ID_LE5QNZZ,Car Classic,Female,26,,0.098,0,Medium
+ID_LEHO0WF,CarFlex,Female,36,,0.2244,1,High
+ID_LETUT97,Car Classic,Female,34,Eti-Osa,0.2058,1,High
+ID_LH72BPZ,Car Classic,Male,37,Ibeju-Lekki,0.25,1,High
+ID_LHVZ9HS,CarSafe,Female,52,,0.0125,0,Low
+ID_LI4B144,Car Classic,,120,Lagos,0.2014,1,High
+ID_LKLWWJ0,CVTP,Entity,120,Lagos,0.3519,1,High
+ID_LL3UJH6,CVTP,Male,33,Ogun,0.1633,0,Medium
+ID_LLKM6LS,Car Classic,Male,29,,0.2139,1,High
+ID_LLOZ8W8,CarSafe,Male,61,,0.0081,0,Low
+ID_LO78G6B,Car Classic,NO GENDER,20,Benue,0.0215,0,Low
+ID_LQYJ86O,CarSafe,Male,35,,0.0108,0,Low
+ID_LR078GT,CVTP,Entity,20,Kwara,0.1122,0,Medium
+ID_LS017ZC,CarFlex,Male,40,,0.0411,0,Low
+ID_LT2Y516,CVTP,Male,70,Port-Harcourt,0.0694,0,Medium
+ID_LU1KMHA,CarSafe,Male,64,,0.0086,0,Low
+ID_LUM77ZN,CarFlex,Female,36,,0.0946,0,Medium
+ID_LUPF94M,Car Classic,,36,Lagos,0.1549,0,Medium
+ID_LUQJ0XJ,Customized Motor,Female,20,Lagos,0.0119,0,Low
+ID_LUYL58S,Car Classic,Female,37,Benue,0.3037,1,High
+ID_LVWC4GD,Car Classic,Male,43,,0.4649,1,High
+ID_LW0B5PO,CarSafe,Female,51,,0.0101,0,Low
+ID_LW56V9M,CarSafe,Male,50,,0.0243,0,Low
+ID_M1D245G,Car Classic,Female,42,,0.028,0,Low
+ID_M51I7X6,Customized Motor,Male,44,Eti-Osa,0.0401,0,Low
+ID_M5K04H2,Car Classic,Male,38,Lagos,0.152,0,Medium
+ID_MAEI6AL,CarSafe,Male,50,,0.0052,0,Low
+ID_MB3DOX2,Car Classic,Female,31,,0.2159,1,High
+ID_MBMBGLM,Car Classic,Male,45,,0.2308,1,High
+ID_MC2Q5FR,CarSafe,Male,50,,0.0062,0,Low
+ID_MCXRSY4,Customized Motor,,72,Lagos,0.0143,0,Low
+ID_MDOOE23,CarSafe,Male,50,,0.017,0,Low
+ID_MEPI9CC,Car Classic,SEX,41,,0.0106,0,Low
+ID_MER1ASP,Car Classic,Joint Gender,37,Benue,0.3335,1,High
+ID_MGYVN0Y,Car Classic,Female,39,Lagos,0.0684,0,Medium
+ID_MHZVHEM,CarSafe,Male,38,,0.0054,0,Low
+ID_MJ8PVB3,Car Classic,Female,44,,0.0718,0,Medium
+ID_ML16MSN,CVTP,Male,50,Lagos,0.0814,0,Medium
+ID_MMMJKTK,CarSafe,Male,43,,0.0121,0,Low
+ID_MP9NHIC,Car Classic,Male,37,Lagos,0.1989,1,High
+ID_MRNF20H,CarSafe,NOT STATED,36,,0.0084,0,Low
+ID_MRXPZ3I,Car Classic,NO GENDER,20,Benue,0.0155,0,Low
+ID_MSNO04Y,Car Classic,Male,32,Lagos,0.1128,0,Medium
+ID_MT9ZDZL,Car Classic,Female,36,Delta,0.5801,1,High
+ID_MU2XNPA,Car Plus,Female,41,Ibeju-Lekki,0.1643,0,Medium
+ID_MU3N61S,CarSafe,Joint Gender,50,Abuja-Municipal,0.015,0,Low
+ID_MU85MAR,Customized Motor,Male,76,Lagos,0.0284,0,Low
+ID_MUM2I5Y,Car Classic,Female,38,Eti-Osa,0.5515,1,High
+ID_MUZ7XML,Car Classic,Male,53,,0.0784,0,Medium
+ID_MVET52J,Car Classic,Male,36,Lagos,0.0831,0,Medium
+ID_MWCDXKL,Car Classic,Male,41,,0.393,1,High
+ID_MXBJQ9V,Car Classic,Female,31,,0.2156,1,High
+ID_MYENAUK,Car Classic,Male,50,Lagos,0.0616,0,Medium
+ID_MZPS3W5,Car Classic,Male,34,Anambra,0.0853,0,Medium
+ID_N055X01,Car Classic,Male,77,Lagos,0.1259,0,Medium
+ID_N0IQ3OF,Car Classic,Male,48,,0.0584,0,Medium
+ID_N33CAVY,Car Classic,Male,20,Lagos,0.0354,0,Low
+ID_N41T7DN,Car Classic,Female,120,Lagos,0.0991,0,Medium
+ID_N4B404K,Car Classic,Female,42,Lagos,0.0949,0,Medium
+ID_N5SDIE0,CVTP,Entity,120,Lagos,0.3679,1,High
+ID_N67PMQ5,CarSafe,Male,35,,0.0232,0,Low
+ID_N7NMJQL,Car Classic,Male,40,,0.1292,0,Medium
+ID_N8CGZC0,Car Classic,Female,30,,0.1153,0,Medium
+ID_NCDEHSI,Car Classic,Male,43,Benue,0.1957,1,High
+ID_NCV2NG0,Customized Motor,Joint Gender,47,Lagos,0.0256,0,Low
+ID_NDBDVBQ,CarSafe,Male,40,,0.0497,0,Low
+ID_NF6LCGI,CarSafe,Female,63,,0.0054,0,Low
+ID_NFK85EJ,CarSafe,Male,54,,0.0092,0,Low
+ID_NFP021S,Customized Motor,Male,12,Lagos,0.0238,0,Low
+ID_NGHH407,Car Classic,SEX,40,Eti-Osa,0.0276,0,Low
+ID_NH5YLIJ,Car Classic,Male,38,,0.2142,1,High
+ID_NHDN6RU,Car Classic,Male,61,Ogbmosho-South,0.1463,0,Medium
+ID_NJLHHGH,Car Classic,,54,Benue,0.1272,0,Medium
+ID_NKJDMXH,Car Classic,Female,41,Lagos,0.1374,0,Medium
+ID_NL0VPRD,CarSafe,Female,30,,0.0049,0,Low
+ID_NL5PIF4,CarSafe,Male,50,,0.0062,0,Low
+ID_NO2EVRS,Car Classic,Female,6,Lagos,0.1174,0,Medium
+ID_NR7FRDY,Car Classic,Male,48,,0.0274,0,Low
+ID_NT5ZOTP,CarSafe,Male,45,,0.0246,0,Low
+ID_NUR9NB4,Car Classic,Female,20,Lagos,0.0609,0,Medium
+ID_NW51CW5,Car Classic,Male,40,Nnewi-North,0.0684,0,Medium
+ID_NW5IUSX,CarSafe,Male,1,,0.0185,0,Low
+ID_NXI00T8,Muuve,,120,Lagos,0.613,1,High
+ID_NY02IF5,Car Classic,Female,40,Lagos,0.1159,0,Medium
+ID_NYOAN76,Customized Motor,Female,50,Lagos,0.0212,0,Low
+ID_NYRPCM6,Car Plus,Male,47,Delta,0.1978,1,High
+ID_NYWSHLR,Car Classic,Male,43,Lagos,0.3603,1,High
+ID_O0C3105,CarSafe,NOT STATED,40,,0.0055,0,Low
+ID_O1G929H,Car Classic,Female,31,,0.1679,0,Medium
+ID_O1LK7VI,CVTP,,20,Lagos,0.0108,0,Low
+ID_O1M4QSJ,CarSafe,Male,30,,0.0096,0,Low
+ID_O1NWTPH,Car Classic,Female,56,,0.116,0,Medium
+ID_O1ZYWM1,CVTP,Male,30,Lagos,0.5833,1,High
+ID_O629VY4,CarSafe,Male,32,,0.0043,0,Low
+ID_O6568AT,Car Classic,Female,41,,0.2848,1,High
+ID_O9C0GVB,Car Classic,Male,38,Lagos,0.1209,0,Medium
+ID_O9HA41B,Car Classic,Male,34,Lagos,0.1432,0,Medium
+ID_OA0R6A4,Car Plus,Male,41,Lagos,0.305,1,High
+ID_OAPLZYU,Car Classic,Male,38,Onitsha-North,0.0839,0,Medium
+ID_OBO9KL0,CarSafe,Male,43,Lagos,0.015,0,Low
+ID_ODCPIFZ,Car Classic,Male,33,,0.0508,0,Medium
+ID_OFA9XWW,CarSafe,Male,2,,0.0141,0,Low
+ID_OFBNQ8D,Car Classic,Female,56,Lagos,0.0928,0,Medium
+ID_OFD1S1W,CarSafe,Male,50,,0.0093,0,Low
+ID_OG1I9YI,Car Classic,Male,78,Idemili-south,0.0387,0,Low
+ID_OHXPL0T,Car Classic,Female,41,,0.2228,1,High
+ID_OIIKWKR,Car Classic,Male,47,,0.1429,0,Medium
+ID_OKYVXW8,Customized Motor,Female,20,Lagos,0.0279,0,Low
+ID_OMV3OQD,Car Classic,Female,38,,0.0199,0,Low
+ID_OMVS4UL,CarSafe,Male,34,,0.0229,0,Low
+ID_OOHIM7T,Motor Cycle,Female,29,Lagos,0.3805,1,High
+ID_OOW9BSJ,Car Classic,Male,49,Eti-Osa,0.1356,0,Medium
+ID_OR9UL8Z,CarSafe,Female,45,,0.0176,0,Low
+ID_OT1CQFC,Car Classic,Male,27,,0.3046,1,High
+ID_OULA35G,CarSafe,Male,50,Lagos,0.0113,0,Low
+ID_OV7UMDR,Car Classic,Female,75,,0.2616,1,High
+ID_OWGNP5G,CarSafe,Joint Gender,41,,0.011,0,Low
+ID_P098CG8,Car Classic,Female,64,Benue,0.1091,0,Medium
+ID_P0KV346,Car Classic,Female,47,Lagos,0.0561,0,Medium
+ID_P0TO0AH,Car Classic,Male,48,Jos-North,0.045,0,Low
+ID_P1J2OHF,Car Plus,Male,40,,0.0311,0,Low
+ID_P4BUTPC,CarSafe,Male,30,,0.0077,0,Low
+ID_P5ONZSX,Car Classic,Female,71,Eti-Osa,0.2395,1,High
+ID_P5PKUUO,Car Classic,Female,52,Abuja-Municipal,0.0989,0,Medium
+ID_P7SI4J1,Car Classic,Male,32,,0.0839,0,Medium
+ID_P8MRRD3,Car Classic,Male,36,Abuja,0.2863,1,High
+ID_P9J945Y,CarSafe,Female,50,Ibadan-North,0.0122,0,Low
+ID_PAPAJC4,Car Classic,Female,38,,0.3282,1,High
+ID_PCAK839,Car Classic,Female,38,Lagos,0.3265,1,High
+ID_PE1J486,Car Classic,Male,32,Edo,0.3647,1,High
+ID_PFFF6K5,Car Classic,Male,39,,0.0254,0,Low
+ID_PFV1AO2,Car Classic,Female,32,Lagos,0.1266,0,Medium
+ID_PG1R20C,CarSafe,Female,35,,0.0058,0,Low
+ID_PJSUGHS,CarSafe,Male,30,,0.01,0,Low
+ID_PJZSCZM,Car Classic,Male,36,Lagos,0.0692,0,Medium
+ID_PKP4N20,Car Classic,NO GENDER,20,Benue,0.0195,0,Low
+ID_PM8CAIW,CarSafe,NOT STATED,53,,0.0037,0,Low
+ID_PNCLV7M,Car Plus,Male,36,Edo,0.1705,0,Medium
+ID_PNE6T1S,Car Classic,Male,33,,0.1705,0,Medium
+ID_PO2L1TY,CarSafe,Male,36,,0.0093,0,Low
+ID_PPHOQN3,CarSafe,Female,41,,0.0081,0,Low
+ID_PS9GOHL,Car Classic,Male,33,,0.2513,1,High
+ID_PTNWE3B,CarSafe,Male,37,,0.023,0,Low
+ID_PUZJ0FB,Car Classic,Male,35,,0.252,1,High
+ID_PYKBUGL,CVTP,Entity,93,Lagos,0.0144,0,Low
+ID_PZ5ADBY,Muuve,NO GENDER,120,Lagos,0.355,1,High
+ID_PZ9QE6Z,Car Classic,Male,68,Port-Harcourt,0.0389,0,Low
+ID_PZU8YD8,Car Classic,Male,37,,0.0355,0,Low
+ID_Q01Z9UC,Car Classic,Entity,120,Lagos,0.0234,0,Low
+ID_Q0CKYQD,CarSafe,Male,42,,0.0061,0,Low
+ID_Q1BFZ74,CarSafe,Male,33,,0.0061,0,Low
+ID_Q217V7F,Car Classic,Male,40,,0.0419,0,Low
+ID_Q38I9L1,Car Classic,Male,2,,0.2336,1,High
+ID_Q3NK4IS,Car Classic,Male,45,Ogun,0.0809,0,Medium
+ID_Q6GKOAQ,Car Classic,Female,45,,0.2812,1,High
+ID_Q7WRISX,CarSafe,Female,56,,0.0062,0,Low
+ID_QA8BAYC,Car Classic,Joint Gender,64,Lagos,0.1072,0,Medium
+ID_QASAINF,Car Classic,Male,40,Lagos,0.1267,0,Medium
+ID_QCGL7BP,CarSafe,Male,54,,0.0169,0,Low
+ID_QDUIKFT,Car Plus,Male,40,Lagos,0.1317,0,Medium
+ID_QDWFMIA,CarSafe,Male,40,,0.0313,0,Low
+ID_QFLN7W5,Car Classic,Male,50,Lagos,0.0703,0,Medium
+ID_QGBF3PV,Car Classic,Male,36,Ifako-Ijaye,0.3931,1,High
+ID_QGKRZXE,CarSafe,Female,50,,0.0048,0,Low
+ID_QGX55XN,Muuve,NO GENDER,120,Lagos,0.3209,1,High
+ID_QHPXN4P,CarSafe,Male,33,,0.0058,0,Low
+ID_QIBN585,CarSafe,Male,50,,0.0292,0,Low
+ID_QJAIOZP,Car Classic,Female,34,,0.2909,1,High
+ID_QKQIPKE,CarSafe,Male,35,,0.0216,0,Low
+ID_QLZOSYD,CarSafe,Male,44,,0.0079,0,Low
+ID_QMA7540,Car Classic,Male,120,Lagos,0.0737,0,Medium
+ID_QR1L02F,Car Classic,Male,36,Lagos,0.347,1,High
+ID_QRU9JI4,CarSafe,Female,30,,0.006,0,Low
+ID_QUAUKQC,Car Classic,Male,41,,0.175,0,Medium
+ID_QUWR3Q0,CarSafe,Male,32,,0.0043,0,Low
+ID_QVOV8CL,CarSafe,Male,49,,0.0074,0,Low
+ID_QVT9UYK,Car Plus,Male,54,,0.1312,0,Medium
+ID_QX4B87T,CarSafe,Female,40,,0.0145,0,Low
+ID_QYDTR8W,Car Plus,Male,42,Abuja,0.2375,1,High
+ID_R0I6FI5,CarSafe,Male,50,Lagos,0.0139,0,Low
+ID_R2EWPKY,CarSafe,Female,40,,0.027,0,Low
+ID_R32D7EA,Car Classic,Male,48,Lagos,0.159,0,Medium
+ID_R41NC1B,Car Classic,Male,1,,0.1476,0,Medium
+ID_R4FDQDG,CarSafe,Male,47,,0.0102,0,Low
+ID_R4WBA7B,Car Classic,Male,32,,0.0744,0,Medium
+ID_R5RVZO3,CarSafe,Male,43,,0.0059,0,Low
+ID_R71G8W1,Car Classic,Male,35,,0.2994,1,High
+ID_R7BDCAQ,CarSafe,Female,46,,0.0132,0,Low
+ID_RA1JUV0,Car Classic,Male,41,,0.2349,1,High
+ID_RCRAENR,Car Classic,NOT STATED,32,Lagos,0.0889,0,Medium
+ID_RCTEAN2,Car Classic,Male,39,,0.2851,1,High
+ID_RER2BJD,Car Classic,Female,40,Lagos,0.3813,1,High
+ID_RER9WS0,Car Classic,Male,42,,0.1656,0,Medium
+ID_RF7KKX1,Car Classic,Male,50,Eti-Osa,0.0699,0,Medium
+ID_RFVPRZZ,Car Classic,Male,33,,0.0809,0,Medium
+ID_RGANEVX,CarSafe,Male,20,,0.0047,0,Low
+ID_RHLXE77,Car Classic,Female,45,Benue,0.3258,1,High
+ID_RJXMGCH,Car Classic,Female,38,,0.0941,0,Medium
+ID_RK9P1B6,Car Classic,Male,31,,0.4589,1,High
+ID_RKO88J6,Car Classic,Female,34,Benue,0.0298,0,Low
+ID_RLC0GHX,Car Classic,Male,30,,0.2553,1,High
+ID_RLGR3E8,Car Classic,Male,38,Benue,0.4815,1,High
+ID_RP0IJ5X,CarSafe,Male,50,Obia-Akpor,0.0045,0,Low
+ID_RPS6TVY,CarSafe,Male,41,Benue,0.0071,0,Low
+ID_RQ2MGUT,Customized Motor,Female,66,Benue,0.0152,0,Low
+ID_RRC95K0,Car Classic,Female,31,,0.3437,1,High
+ID_RRL1IRM,Car Classic,Male,41,Rivers,0.249,1,High
+ID_RTIO0G2,CarSafe,Female,34,,0.0061,0,Low
+ID_RUIQ6JT,CarSafe,Male,31,,0.0088,0,Low
+ID_RVO21S1,CarSafe,Male,54,Obia-Akpor,0.0115,0,Low
+ID_RWZFGQM,Car Classic,Male,30,Lagos,0.2181,1,High
+ID_RY4OMUC,Car Classic,Male,35,Lagos,0.3885,1,High
+ID_S05E402,CarSafe,Male,35,,0.01,0,Low
+ID_S0FIZ86,CVTP,,120,Lagos,0.1314,0,Medium
+ID_S2LMW58,Car Classic,Male,29,,0.1851,1,High
+ID_S2ZOG4K,Car Classic,Male,37,,0.2962,1,High
+ID_S400352,CarSafe,Female,42,,0.0093,0,Low
+ID_S4X1AXZ,CarSafe,Male,41,Port-Harcourt,0.0092,0,Low
+ID_S4X28LN,CarSafe,Male,40,,0.0336,0,Low
+ID_S64LS13,CVTP,Entity,5,Lagos,0.0396,0,Low
+ID_S6XIG6Q,Car Classic,Female,45,Benue,0.0379,0,Low
+ID_S8OT3IA,Car Classic,Female,30,Lagos,0.3461,1,High
+ID_S8UKRL3,Car Classic,Female,46,Lagos,0.1501,0,Medium
+ID_S97X05L,Car Plus,Female,64,Lagos,0.0178,0,Low
+ID_S9QLDJ6,Car Classic,Female,35,,0.1244,0,Medium
+ID_SAIAC0C,CarSafe,Male,55,,0.0127,0,Low
+ID_SARZS8E,Car Classic,Male,36,,0.1072,0,Medium
+ID_SB1YZTO,CarSafe,Female,30,,0.0042,0,Low
+ID_SEUO0ZX,CVTP,,120,Lagos,0.0401,0,Low
+ID_SEVUS4D,Car Classic,Male,45,Benue,0.1487,0,Medium
+ID_SGF57PD,Car Classic,Male,43,Lagos,0.3606,1,High
+ID_SHVHR79,Car Classic,Male,47,Lagos,0.2407,1,High
+ID_SI2E5AL,CarSafe,Male,42,,0.0094,0,Low
+ID_SIYSETD,CarSafe,Male,1,,0.0131,0,Low
+ID_SJYAAZE,Car Classic,Female,59,,0.0292,0,Low
+ID_SK5BNVR,CarSafe,Male,50,,0.0062,0,Low
+ID_SK9XTI5,CarSafe,Female,60,,0.0102,0,Low
+ID_SLCTEAC,Car Classic,,27,Abuja,0.1668,0,Medium
+ID_SLQTR1P,Car Classic,Male,68,Rivers,0.0451,0,Low
+ID_SLZOQNE,Car Classic,Male,60,,0.0461,0,Low
+ID_SNK9XQ9,CVTP,Male,120,Lagos,0.1533,0,Medium
+ID_SNNDO7K,CarSafe,Male,30,,0.0069,0,Low
+ID_SOHHABR,Car Classic,Female,49,Abuja-Municipal,0.0342,0,Low
+ID_SQA65PJ,Car Classic,Female,56,,0.1921,1,High
+ID_SR1TGP0,Car Classic,Male,32,,0.2424,1,High
+ID_SR8941B,Car Classic,Female,40,,0.1766,0,Medium
+ID_SSMVI86,Car Classic,Male,51,Lagos,0.0726,0,Medium
+ID_ST3APTZ,Car Plus,Male,46,,0.0927,0,Medium
+ID_STO7HQX,CarSafe,NOT STATED,30,,0.0045,0,Low
+ID_SUOJN3S,Customized Motor,Female,50,Lagos,0.0318,0,Low
+ID_SVHM370,CarSafe,Male,46,,0.0249,0,Low
+ID_SVWH1CR,Car Classic,Male,27,,0.2864,1,High
+ID_SWVD0LT,Car Classic,Male,40,Anambra,0.0656,0,Medium
+ID_SXG4MXS,CarSafe,Male,1,,0.0054,0,Low
+ID_SZESA4P,Customized Motor,,120,Lagos,0.015,0,Low
+ID_SZJ490Y,Car Classic,Joint Gender,30,,0.022,0,Low
+ID_T29SXXB,CarSafe,Male,49,,0.0024,0,Low
+ID_T3GTDFP,Car Classic,Male,37,Benue,0.3222,1,High
+ID_T3R8A3J,Customized Motor,Male,53,Lagos,0.1455,0,Medium
+ID_T5UAAOF,Customized Motor,,120,Lagos,0.0127,0,Low
+ID_TACO70R,CarSafe,Male,41,,0.0134,0,Low
+ID_TCTXSDG,Car Classic,Entity,41,Lagos,0.2679,1,High
+ID_TDAOXRT,Car Classic,Male,32,Lagos,0.1614,0,Medium
+ID_TGALQY1,Car Classic,Male,52,Lagos,0.5045,1,High
+ID_TGL3Z9Q,Car Classic,Male,36,,0.0543,0,Medium
+ID_TH6IGD2,Car Classic,Male,51,Lagos,0.1018,0,Medium
+ID_THSBVJD,Car Classic,Female,44,Akwa-Ibom,0.0631,0,Medium
+ID_TIE3KL6,Car Classic,Female,44,,0.1472,0,Medium
+ID_TIPN93T,Car Plus,Male,52,Lagos,0.1411,0,Medium
+ID_TJJ9OBZ,Customized Motor,Female,66,Benue,0.0165,0,Low
+ID_TLUQ0JG,Car Classic,Male,27,,0.3741,1,High
+ID_TMJPMMX,CarSafe,NOT STATED,1,,0.0067,0,Low
+ID_TNX0ETB,Car Classic,Female,38,,0.369,1,High
+ID_TO1MJ60,Car Classic,Male,37,Lagos,0.1724,0,Medium
+ID_TP5UXL5,Car Classic,Male,39,Lagos,0.2187,1,High
+ID_TQ78I95,Car Classic,Male,42,Abuja-Municipal,0.3587,1,High
+ID_TRP2IKV,CarSafe,Male,1,,0.0054,0,Low
+ID_TRPXU5T,Car Classic,Female,32,,0.1821,0,Medium
+ID_TS9Q183,CarSafe,Male,42,,0.014,0,Low
+ID_TSML5A4,Car Classic,Male,49,,0.1252,0,Medium
+ID_TU49J9J,Customized Motor,Male,20,Lagos,0.0162,0,Low
+ID_TURZWNO,CarSafe,Female,44,,0.0058,0,Low
+ID_TXRI06W,Car Classic,Male,47,Lagos,0.08,0,Medium
+ID_TXTUKJT,Car Classic,Male,46,,0.1963,1,High
+ID_TY6WNGZ,Car Classic,Male,39,Delta,0.3902,1,High
+ID_TYS4HNY,Car Classic,Female,49,Lagos,0.4721,1,High
+ID_TYU83J1,CarSafe,Female,57,,0.0172,0,Low
+ID_U04U4YA,CarSafe,Male,56,Lagelu-North,0.006,0,Low
+ID_U15FZYX,Car Classic,Male,50,Delta,0.3078,1,High
+ID_U23KU5W,CarSafe,Female,11,,0.0084,0,Low
+ID_U3FIRAP,Car Classic,Male,45,,0.2281,1,High
+ID_U5HFBJM,Car Classic,Female,62,,0.0701,0,Medium
+ID_U815DLY,Car Classic,Female,33,,0.1033,0,Medium
+ID_U8I2BQJ,Car Classic,Male,46,Lagos,0.1275,0,Medium
+ID_U8R3INO,CarSafe,Female,45,,0.0059,0,Low
+ID_U9J923L,Car Classic,Male,49,,0.0152,0,Low
+ID_U9YCUV5,CarSafe,Male,46,,0.0105,0,Low
+ID_UCUJOQA,Car Classic,Male,53,Benue,0.0843,0,Medium
+ID_UF9IREF,Car Classic,Male,53,,0.239,1,High
+ID_UFI95JN,CarSafe,Male,36,,0.0072,0,Low
+ID_UFMX4S0,Car Classic,Male,71,Port-Harcourt,0.3584,1,High
+ID_UG5EFU7,CarSafe,Male,46,,0.0109,0,Low
+ID_UGNZF7K,CarFlex,Male,42,,0.2564,1,High
+ID_UH6PX4L,Car Classic,Male,50,,0.0887,0,Medium
+ID_UHAN1P0,CarSafe,Male,39,,0.0212,0,Low
+ID_UM41ZMN,Car Classic,Female,30,Rivers,0.1422,0,Medium
+ID_UML0YPG,Car Classic,Male,47,Lagos,0.1038,0,Medium
+ID_UNP81GL,Car Classic,Male,41,Rivers,0.1406,0,Medium
+ID_UOBWYR7,Car Classic,Male,35,Lagos,0.026,0,Low
+ID_UOHPRIM,Car Classic,Male,42,Ogun,0.4208,1,High
+ID_UPRTSMO,CarSafe,Female,31,,0.0065,0,Low
+ID_UPTJALS,CarFlex,Male,34,,0.2526,1,High
+ID_UQ1NBC0,CarSafe,Female,40,,0.0057,0,Low
+ID_UQL5L95,Car Classic,Male,49,Lagos,0.0392,0,Low
+ID_USRRMU8,Car Classic,Male,40,,0.2184,1,High
+ID_UUBAR0F,Car Classic,Male,4,Lagos,0.0733,0,Medium
+ID_UYRZV51,CarSafe,Male,41,,0.0057,0,Low
+ID_V1930ES,Car Classic,Female,45,Lagos,0.4199,1,High
+ID_V1BA5Z5,Car Classic,Male,71,,0.1439,0,Medium
+ID_V1RSMQM,Car Classic,,51,Lagos,0.0068,0,Low
+ID_V40HUEO,Car Classic,Male,35,Benue,0.2859,1,High
+ID_V4AKZ38,Car Classic,Female,49,Lagos,0.0944,0,Medium
+ID_V4L18WQ,CarSafe,Male,41,,0.0149,0,Low
+ID_V5WTV0U,Car Classic,Male,31,,0.243,1,High
+ID_V64IE8K,Car Classic,Male,36,,0.0622,0,Medium
+ID_V854JV2,Car Classic,Male,40,Lagos,0.2057,1,High
+ID_V8BC3PV,Customized Motor,NOT STATED,60,,0.0209,0,Low
+ID_V8OZLYA,Car Classic,Male,81,Lagos,0.0621,0,Medium
+ID_VB29M9A,CarSafe,Male,33,,0.0037,0,Low
+ID_VCES3UB,CarSafe,Male,34,,0.0063,0,Low
+ID_VI3GXFJ,Car Classic,Male,45,Imo,0.0541,0,Medium
+ID_VJ1TURE,Car Classic,Male,68,Lagos,0.0898,0,Medium
+ID_VJJTPBE,Car Classic,Male,51,,0.0849,0,Medium
+ID_VL9DKGT,Car Classic,Male,120,Lagos,0.0873,0,Medium
+ID_VNJJ9NI,CarSafe,Male,45,,0.0175,0,Low
+ID_VNWX6G5,CarSafe,Male,46,,0.0097,0,Low
+ID_VOA0C3P,CarSafe,Male,45,,0.0175,0,Low
+ID_VPH7QKO,Car Classic,Female,36,,0.1018,0,Medium
+ID_VPM6N5L,Car Classic,Male,36,,0.3239,1,High
+ID_VPQ0KU4,CarSafe,Female,40,,0.006,0,Low
+ID_VQRJ2PX,CarSafe,Male,24,,0.0047,0,Low
+ID_VQZE9EU,CarSafe,Female,50,,0.0041,0,Low
+ID_VR2LKA3,Car Classic,Male,50,Lagos,0.1759,0,Medium
+ID_VSJ7NFO,CarSafe,Female,48,Abuja-Municipal,0.0045,0,Low
+ID_VSUCFHM,Car Classic,Female,40,Benue,0.1332,0,Medium
+ID_VT1N9WG,Car Classic,Male,71,Benue,0.0258,0,Low
+ID_VTWLQ73,CarSafe,Male,30,,0.0148,0,Low
+ID_VU6Y3EU,Car Classic,Female,33,,0.2352,1,High
+ID_VVKHQ2N,CarSafe,Male,41,,0.0051,0,Low
+ID_VX1BL92,Car Classic,Male,40,Benue,0.2532,1,High
+ID_VXD8RFI,CarSafe,Male,41,,0.0156,0,Low
+ID_VXIEF30,Car Classic,Male,43,,0.0442,0,Low
+ID_VXUDN1V,CarSafe,Male,39,,0.0083,0,Low
+ID_VZGGRFT,Car Classic,Female,43,Lagos,0.2702,1,High
+ID_W0AIE6L,CarSafe,Female,2,,0.0097,0,Low
+ID_W27185F,Car Classic,Female,35,,0.1762,0,Medium
+ID_W36LTAN,Car Classic,Male,36,,0.2677,1,High
+ID_W3SMUQP,Car Classic,Female,70,,0.0999,0,Medium
+ID_W4HGZKT,Car Classic,Female,50,Abuja-Municipal,0.106,0,Medium
+ID_W5JXPUP,Car Classic,Male,80,,0.2645,1,High
+ID_W5XSOZS,Car Classic,Female,49,Lagos,0.0386,0,Low
+ID_W6X0L7U,CarSafe,Male,31,,0.0095,0,Low
+ID_W8LS42C,CarSafe,Male,60,,0.0046,0,Low
+ID_W9SH4CD,Car Classic,Male,33,,0.3562,1,High
+ID_WB3E64W,CarSafe,Male,66,,0.0153,0,Low
+ID_WD5RAIN,CarSafe,Male,45,,0.0096,0,Low
+ID_WDQOHX3,Car Classic,Male,30,,0.3668,1,High
+ID_WHC9YPM,Car Classic,Male,58,Benue,0.0289,0,Low
+ID_WIB6A1C,CarSafe,Male,53,,0.0045,0,Low
+ID_WK0PZT8,Car Classic,Female,72,Lagos,0.057,0,Medium
+ID_WLV2TSM,CarSafe,Male,40,,0.0558,0,Medium
+ID_WNPA2IY,Customized Motor,,120,Lagos,0.0164,0,Low
+ID_WOBIOKR,Car Classic,Male,36,Lagos,0.284,1,High
+ID_WOCQFJI,CarSafe,Male,56,,0.0074,0,Low
+ID_WOOOEHM,Car Classic,Male,35,,0.2677,1,High
+ID_WT2G575,Customized Motor,Entity,20,Ibadan-West,0.0326,0,Low
+ID_WTFOI7I,CarSafe,Male,50,,0.0416,0,Low
+ID_WYWUOWW,CarSafe,Male,28,,0.0099,0,Low
+ID_X04QSW9,CarSafe,Male,1,,0.0054,0,Low
+ID_X1TKCR0,Car Classic,Female,36,Port-Harcourt,0.1386,0,Medium
+ID_X241M0D,CarSafe,Male,35,,0.0108,0,Low
+ID_X2BM7V1,CarSafe,Male,35,,0.0087,0,Low
+ID_X2PIRXM,CarSafe,Male,44,Lagos,0.0108,0,Low
+ID_X3APTQY,Car Classic,Male,34,Benue,0.246,1,High
+ID_X4GFKMN,Car Classic,Female,55,Benue,0.079,0,Medium
+ID_X4ICIN4,CarSafe,Joint Gender,48,,0.0072,0,Low
+ID_X53VXKS,CarSafe,Male,42,,0.026,0,Low
+ID_X7F8710,Car Classic,Male,38,Obia-Akpor,0.1784,0,Medium
+ID_XBFEXDV,Car Classic,Male,66,,0.0489,0,Low
+ID_XBNWCHQ,CarSafe,Male,40,,0.0115,0,Low
+ID_XCTMY14,CarFlex,Female,30,,0.1925,1,High
+ID_XDB05V4,CarSafe,NOT STATED,36,,0.0023,0,Low
+ID_XDPOVY7,CarSafe,Female,33,,0.0102,0,Low
+ID_XIO6ODZ,Car Classic,Male,75,Ilesha-West,0.0377,0,Low
+ID_XJSMG9Q,CVTP,Entity,42,Lagos,0.4245,1,High
+ID_XL2Z0VV,Car Classic,Male,37,,0.0393,0,Low
+ID_XN1G4SW,CarSafe,Female,48,,0.007,0,Low
+ID_XN8LPEF,Car Classic,Female,60,Lagos,0.3277,1,High
+ID_XNCKV04,Car Classic,Female,30,Lagos,0.0919,0,Medium
+ID_XNQ4LIO,CarSafe,Male,38,,0.0044,0,Low
+ID_XNW3NY5,Car Classic,Female,46,Benue,0.1084,0,Medium
+ID_XQLPB5E,Customized Motor,Female,20,Ibadan-West,0.012,0,Low
+ID_XRGI5Z4,Car Classic,Male,30,,0.1085,0,Medium
+ID_XRV0JPG,Customized Motor,Female,30,,0.0446,0,Low
+ID_XSKA87A,CarSafe,Male,37,,0.005,0,Low
+ID_XTLMQWW,Car Classic,Female,33,Benue,0.0692,0,Medium
+ID_XUVJTCR,Car Plus,Entity,39,,0.1329,0,Medium
+ID_XV4UA6F,CarFlex,Male,39,,0.3249,1,High
+ID_XYCVQUL,Car Classic,Male,44,Abuja-Municipal,0.3843,1,High
+ID_XZ628U2,CarSafe,Female,27,,0.0064,0,Low
+ID_XZQXRUB,CarSafe,Male,1,,0.1294,0,Medium
+ID_XZX19K8,CarSafe,Male,40,,0.0262,0,Low
+ID_Y2J431Y,Car Plus,Male,32,,0.0806,0,Medium
+ID_Y381943,Car Classic,Male,34,Oshodi-Isolo,0.201,1,High
+ID_Y3QGD4H,CarSafe,Male,51,,0.0264,0,Low
+ID_Y4U4YU9,Car Classic,Female,44,Lagos,0.0675,0,Medium
+ID_Y50K87J,Car Classic,Male,39,Lagos,0.1652,0,Medium
+ID_Y50UEJ8,Car Classic,Male,34,,0.2679,1,High
+ID_Y5CNBLK,Car Classic,Female,62,Lagos,0.1156,0,Medium
+ID_Y9NQHVX,CarSafe,Female,41,,0.0055,0,Low
+ID_YACRH79,Car Classic,Male,49,Lagos,0.0189,0,Low
+ID_YAOQCIC,Car Classic,Female,58,Eti-Osa,0.2597,1,High
+ID_YBBBY9D,Car Plus,Male,29,,0.3995,1,High
+ID_YC97M3S,CarFlex,Male,34,,0.0428,0,Low
+ID_YCZXSNW,Car Plus,Male,30,,0.2804,1,High
+ID_YEC4BX0,Car Plus,Female,43,,0.0927,0,Medium
+ID_YEIJ8A5,Car Classic,Male,46,Abuja-Municipal,0.2511,1,High
+ID_YFJHU92,Car Classic,Female,39,Lagos,0.2062,1,High
+ID_YH989JL,CarSafe,Male,38,,0.1332,0,Medium
+ID_YHJA9NU,Car Classic,Female,30,Benue,0.2434,1,High
+ID_YJQF7IE,Car Classic,Male,35,Ngor-Okpala,0.2078,1,High
+ID_YK6EXHA,CarSafe,Female,50,,0.0098,0,Low
+ID_YKCBUKT,CarSafe,Female,40,,0.0055,0,Low
+ID_YKX04RR,Car Classic,Female,61,Lagos,0.078,0,Medium
+ID_YNCQV7O,Car Classic,Female,37,,0.2085,1,High
+ID_YOMRP75,Car Classic,Male,29,,0.0805,0,Medium
+ID_YPFD0HV,CarSafe,Male,36,Lagos,0.0277,0,Low
+ID_YPLHCLL,Car Classic,Male,50,Ogun,0.0859,0,Medium
+ID_YPTZW75,CarSafe,Male,31,,0.0101,0,Low
+ID_YQO5M9G,Car Classic,Female,31,Lagos,0.2115,1,High
+ID_YRA2RK6,CarSafe,Male,46,,0.004,0,Low
+ID_YRB4CG1,CarSafe,Male,35,,0.0103,0,Low
+ID_YT06SPD,Car Classic,Female,53,Lagos,0.1705,0,Medium
+ID_YTKU8B9,Car Classic,Female,34,Benue,0.2021,1,High
+ID_YUQJ03T,Car Classic,Male,38,Port-Harcourt,0.3072,1,High
+ID_YVBCOPX,Car Classic,Female,64,,0.021,0,Low
+ID_YZ53GK4,CarSafe,Male,50,,0.0081,0,Low
+ID_YZVLOWQ,Customized Motor,Male,12,Lagos,0.0326,0,Low
+ID_Z1I0RKO,Car Plus,Male,35,,0.2653,1,High
+ID_Z3M4DFB,CarSafe,Female,39,,0.0047,0,Low
+ID_Z4BPQ82,Customized Motor,Male,53,Lagos,0.1023,0,Medium
+ID_Z9CQKLL,CarSafe,Female,41,,0.0084,0,Low
+ID_Z9MDD99,Car Classic,Male,15,,0.0933,0,Medium
+ID_Z9XKXXL,Car Classic,Male,38,Anambra,0.0386,0,Low
+ID_ZBVFUCA,Car Classic,Male,41,Ibeju-Lekki,0.0881,0,Medium
+ID_ZDEBBHN,Car Classic,Female,42,,0.047,0,Low
+ID_ZFWE5MQ,CarSafe,Male,45,,0.0128,0,Low
+ID_ZHDP16H,Car Classic,Male,52,Lagos,0.4358,1,High
+ID_ZIETYEH,Car Classic,Male,51,,0.0312,0,Low
+ID_ZKITPM3,Car Classic,Female,36,,0.3132,1,High
+ID_ZKZPBGY,Car Classic,Female,41,Abuja-Municipal,0.3136,1,High
+ID_ZM8Y96F,Car Classic,Male,31,,0.3225,1,High
+ID_ZMQ59N6,Car Classic,Male,64,Benue,0.0113,0,Low
+ID_ZNB8BV9,Car Classic,Female,37,,0.2788,1,High
+ID_ZP4DSAM,Car Classic,Male,33,,0.1686,0,Medium
+ID_ZPP94KU,CarSafe,Female,39,,0.0053,0,Low
+ID_ZQZ5AFX,CarSafe,Male,33,,0.0189,0,Low
+ID_ZRCEQL0,Car Classic,Female,47,Lagos,0.073,0,Medium
+ID_ZS4AMG0,CarSafe,Male,40,,0.0336,0,Low
+ID_ZTTHC5X,Car Classic,Male,67,Lagos,0.1389,0,Medium
+ID_ZUJAFUP,Car Classic,Male,43,Lagos,0.1403,0,Medium
+ID_ZWHCTUM,CVTP,Male,30,Lagos,0.2929,1,High
+ID_ZWQRL8L,Car Classic,Male,44,Aba-North,0.0861,0,Medium
+ID_ZWZ92GU,Car Classic,Male,28,,0.2995,1,High

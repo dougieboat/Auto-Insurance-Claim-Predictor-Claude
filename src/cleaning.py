@@ -23,6 +23,7 @@ VALID_GENDERS = {"Male", "Female", "Entity", "Joint Gender"}
 # ---------------------------------------------------------------------------
 PERSON_AGE_BOUNDS = (18, 90)   # Nigerian adult (voting) age up to 90
 ENTITY_AGE_BOUNDS = (1, 100)   # company age in years; excludes sentinels 120 and 320
+DEFAULT_AGE = 120              # 2010 minus a default birth year of 1890
 
 # ---------------------------------------------------------------------------
 # Car make
@@ -45,14 +46,19 @@ MAKE_FIXES = {
     "Innson": "Innoson",               # Nigerian manufacturer
     "Mercedes": "Mercedes-Benz",
 }
-MAKE_GARBAGE = {".", "As Attached", "Black", "Motorcycle"}  # not a manufacturer
+# Placeholder text typed into the make field. These are not manufacturers, but they
+# are not random noise either: "." and "As Attached" policies claim at about 32-46%
+# (see notebook Section 4), so they are kept together as one labelled level instead
+# of being blanked.
+PLACEHOLDER = "Placeholder Entry"
+MAKE_PLACEHOLDERS = {".", "As Attached", "Black", "Motorcycle"}
 
 # ---------------------------------------------------------------------------
 # Car category
 # ---------------------------------------------------------------------------
 CATEGORY_FIXES = {
     "Sedan": "Saloon",                 # same body type; Saloon is the local term
-    "Shape Of Vehicle Chasis": np.nan, # a form-field label, not a category
+    "Shape Of Vehicle Chasis": PLACEHOLDER,  # a form-field label, not a category
 }
 
 # ---------------------------------------------------------------------------
@@ -70,7 +76,10 @@ COLOUR_FIXES = {
     "B.Silver": "Silver",
     "Red Maroon": "Maroon",
     "Blue&White&Red": "Blue & White & Red",
-    "As Attached": np.nan,
+    # "As Attached" means the vehicle details sit on an attached schedule (typically a
+    # fleet or broker list). It claims at 23.5% against 6.3% for a blank colour, so it
+    # is kept as its own level.
+    "As Attached": "Schedule Attached",
 }
 
 # ---------------------------------------------------------------------------
@@ -238,11 +247,12 @@ def clean_location(lga, state, lookup):
 
 
 def clean_make(value):
+    """Standardise one vehicle make (casing, acronyms, typos, model names entered as makes)."""
     if pd.isna(value):
         return np.nan
     text = re.sub(r"\s+", " ", str(value)).strip()
-    if text in MAKE_GARBAGE:
-        return np.nan
+    if text in MAKE_PLACEHOLDERS:
+        return PLACEHOLDER
     if text.upper() in MAKE_ACRONYMS:
         return text.upper()
     text = text.title()
@@ -260,13 +270,21 @@ def clean_policies(df, lookup):
     # Gender: fold placeholder labels into one explicit 'Unknown' group.
     out["Gender"] = out["Gender"].where(out["Gender"].isin(VALID_GENDERS), "Unknown")
 
-    # Age: blank out sentinel / impossible values with segment-aware bounds.
+    # Age: record WHY an age is unusable before blanking it, then blank out sentinel /
+    # impossible values with segment-aware bounds. The two kinds of bad age behave
+    # very differently (the 1890 default birth year, Age = 120, claims at about 21%;
+    # other impossible ages at about 5%), so the status is kept as a feature.
     age = pd.to_numeric(out["Age"], errors="coerce")
     is_entity = out["Gender"].eq("Entity")
     valid = np.where(
         is_entity,
         age.between(*ENTITY_AGE_BOUNDS),
         age.between(*PERSON_AGE_BOUNDS),
+    )
+    out["Age_Status"] = np.select(
+        [age.isna(), valid, age.eq(DEFAULT_AGE)],
+        ["Not Recorded", "Valid", "Default 120"],
+        default="Other Invalid",
     )
     out["Age"] = age.where(valid)
 
@@ -285,7 +303,9 @@ def clean_policies(df, lookup):
     # Dates: engineer duration and seasonality, then drop the raw dates.
     start = pd.to_datetime(out["Policy Start Date"], errors="coerce")
     end = pd.to_datetime(out["Policy End Date"], errors="coerce")
-    out["Policy_Duration_Days"] = (end - start).dt.days
+    duration = (end - start).dt.days
+    # A policy cannot end on or before the day it starts: treat as unknown (filled inside the model).
+    out["Policy_Duration_Days"] = duration.where(duration > 0)
     out["Policy_Start_Month"] = start.dt.month
     out["Policy_Start_Quarter"] = start.dt.quarter
 
@@ -313,3 +333,14 @@ class PolicyCleaner(TransformerMixin, BaseEstimator):
 
     def transform(self, X):
         return clean_policies(pd.DataFrame(X), self.lookup)
+
+
+def profile_key(df):
+    """Hash of every raw input column except the ID (and target), one value per row.
+
+    Rows with the same key describe identical policies. They are used as groups so
+    that identical twins never sit on both sides of a train/holdout split or a
+    cross-validation fold, which would flatter the scores.
+    """
+    cols = [c for c in df.columns if c not in ("ID", "target")]
+    return pd.util.hash_pandas_object(df[cols], index=False).to_numpy()
