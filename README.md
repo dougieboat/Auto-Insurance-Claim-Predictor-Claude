@@ -17,7 +17,7 @@ The project covers the full workflow:
 
 ## Live Streamlit App
 
-**Live app:** _link to be added once deployed on Streamlit Community Cloud_
+**Live app:** [https://autoinland-claim-predictor-claude.streamlit.app](https://autoinland-claim-predictor-claude.streamlit.app)
 
 The app has four tabs:
 

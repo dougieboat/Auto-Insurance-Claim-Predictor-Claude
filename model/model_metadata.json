@@ -397,5 +397,6 @@
       "Sokoto State",
       "Taraba State"
     ]
-  }
+  },
+  "app_url": "https://autoinland-claim-predictor-claude.streamlit.app"
 }
