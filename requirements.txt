@@ -1,0 +1,21 @@
+# Runtime (Streamlit app and saved pipeline). Versions match those used to train the model.
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+joblib==1.6.0
+
+# Analysis, notebook, tests and presentation
+matplotlib==3.11.2
+seaborn==0.13.2
+statsmodels==0.15.0
+jupyter==1.1.1
+nbformat==5.11.1
+nbconvert==7.17.2
+pytest==9.2.0
+python-pptx==1.0.2

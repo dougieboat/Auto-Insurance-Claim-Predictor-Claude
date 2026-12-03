@@ -1,0 +1,29 @@
+{
+  "product_points": [
+    "Muuve: 69.9% claim early (93 policies).",
+    "CVTP 25.6% and Car Plus 21.2%: twice the 12% average.",
+    "CarSafe: only 0.4% of 3,774 claim early.",
+    "Mini buses, pick-ups and trucks claim at 25-28%."
+  ],
+  "other_points": [
+    "Company (Entity) policies: 33.9% claim rate.",
+    "Under-25s 19.8% vs 6.1% for over-65s.",
+    "Four or more policies: 26.1% vs 10.9% for one.",
+    "January starts 15.7%; December 6.7%.",
+    "Missing location: 7.8% vs 17.0% when recorded."
+  ],
+  "model_points": [
+    "Five models, four imbalance strategies, 5-fold CV.",
+    "Class weighting beat SMOTE and SMOTEENN.",
+    "LightGBM won; tuning lifted PR-AUC 0.357 to 0.368.",
+    "Isotonic calibration: risk scores now match real claim rates."
+  ],
+  "holdout_text": "On 2,416 policies the model never saw, it ranks a claimer above a non-claimer 82% of the time (ROC-AUC 0.82). A flagged policy is 2.6 times more likely to claim than a random one, while about 1 in 5 non-claimers is flagged for review.",
+  "driver_points": [
+    "Product type is by far the strongest signal.",
+    "Age and vehicle make come next.",
+    "Policy dates and number of policies add smaller lifts.",
+    "Gender and colour add little once product is known."
+  ],
+  "flagged_share": "20.5%"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "autoinland-deck",
+  "private": true,
+  "description": "Builds the AutoInland slide deck",
+  "dependencies": {
+    "pptxgenjs": "3.12.0"
+  }
+}

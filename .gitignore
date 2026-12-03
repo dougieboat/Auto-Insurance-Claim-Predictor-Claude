@@ -6,3 +6,5 @@ venv/
 .pytest_cache/
 .DS_Store
 *.log
+node_modules/
+catboost_info/
