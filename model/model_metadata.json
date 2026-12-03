@@ -176,7 +176,7 @@
   "claim_rate_train": 0.1204,
   "split": "group-aware stratified 80/20 (identical profiles kept together)",
   "scikit_learn_version": "1.9.1",
-  "app_url": "https://auto-insurance-claim-predictor.streamlit.app",
+  "app_url": "https://moto-insurance-claim-predictor.streamlit.app",
   "input_options": {
     "Gender": [
       "Entity",

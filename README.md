@@ -2,7 +2,7 @@
 
 Anticipating claims demand at AutoInland: which vehicle insurance customers will submit a claim in the next three months, and how many claims to plan for.
 
-**Live app: [auto-insurance-claim-predictor.streamlit.app](https://auto-insurance-claim-predictor.streamlit.app)**
+**Live app: [moto-insurance-claim-predictor.streamlit.app](https://moto-insurance-claim-predictor.streamlit.app)**
 
 ## About the Project
 
@@ -24,7 +24,7 @@ The workflow covers data auditing and cleaning (with before and after histograms
 
 ## Live Streamlit App
 
-**Live app:** [https://auto-insurance-claim-predictor.streamlit.app](https://auto-insurance-claim-predictor.streamlit.app)
+**Live app:** [https://moto-insurance-claim-predictor.streamlit.app](https://moto-insurance-claim-predictor.streamlit.app)
 
 - **Check a Customer:** enter one customer's details to see the claim likelihood, how it compares with the average customer, the tier, a suggested action and the main reasons for the estimate. The LGA list follows the chosen State, and optional fields appear only when needed.
 - **Forecast a Portfolio:** upload a CSV in the `Test.csv` layout, or use the sample, to get the expected number of claims with a likely range, a breakdown by product and start month, and a downloadable file. Files are checked for required columns, size and readable dates.

@@ -9,7 +9,7 @@ from pathlib import Path
 
 import nbformat as nbf
 
-APP_URL_TEXT = "https://auto-insurance-claim-predictor.streamlit.app"
+APP_URL_TEXT = "https://moto-insurance-claim-predictor.streamlit.app"
 
 cells = []
 

@@ -3,7 +3,7 @@
 GITHUB_USER = "dougieboat"
 REPO_NAME = "Auto-Insurance-Claim-Predictor"
 RAW_BASE_URL = f"https://raw.githubusercontent.com/{GITHUB_USER}/{REPO_NAME}/main/data"
-APP_URL = "https://auto-insurance-claim-predictor.streamlit.app"
+APP_URL = "https://moto-insurance-claim-predictor.streamlit.app"
 REPO_URL = f"https://github.com/{GITHUB_USER}/{REPO_NAME}"
 
 TRAIN_URL = f"{RAW_BASE_URL}/Train.csv"
