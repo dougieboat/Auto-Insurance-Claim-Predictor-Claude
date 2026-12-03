@@ -300,11 +300,13 @@ with tab_batch:
         scored["flagged"] = (scored["claim_likelihood"] >= threshold).astype(int)
         demand = expected_claims(scored["claim_likelihood"])
 
-        b1, b2, b3, b4 = st.columns(4)
-        b1.metric("Customers", f"{len(scored):,}")
-        b2.metric("Expected claims (next 3 months)", f"{demand['expected']:,.0f}",
+        # Two rows of two so the figures are never cut off on laptop screens with the sidebar open.
+        b1, b2 = st.columns(2)
+        b1.metric("Expected claims (next 3 months)", f"{demand['expected']:,.0f}",
                   help="The sum of the calibrated likelihoods.")
-        b3.metric("Likely range (95%)", f"{demand['low_95']:,.0f} to {demand['high_95']:,.0f}")
+        b2.metric("Likely range (95%)", f"{demand['low_95']:,.0f} to {demand['high_95']:,.0f}")
+        b3, b4 = st.columns(2)
+        b3.metric("Customers", f"{len(scored):,}")
         b4.metric("Flagged as likely claimants", f"{scored['flagged'].sum():,} ({scored['flagged'].mean():.0%})")
 
         g1, g2 = st.columns(2)
@@ -346,7 +348,7 @@ with tab_model:
         f"from {meta['holdout_rows']:,} holdout policies kept aside from all training and tuning. Policies with "
         "identical details were kept on the same side of the split, so none of these profiles was seen in training.")
     vol = meta["holdout_volume"]
-    k = st.columns(4)
+    k = st.columns(2) + st.columns(2)
     k[0].metric("Claims forecast vs actual", f"{vol['expected']:.0f} vs {vol['actual']}",
                 help="Sum of predicted likelihoods against the claims that really happened.")
     k[1].metric("ROC-AUC", f"{metrics['ROC-AUC']:.3f}", help="0.5 is a coin toss; 1.0 is perfect ranking.")
