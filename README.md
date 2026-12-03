@@ -1,4 +1,4 @@
-# Auto Insurance Claim Predictor
+# Moto Insurance Claim Predictor
 
 Anticipating claims demand at AutoInland: which vehicle insurance customers will submit a claim in the next three months, and how many claims to plan for.
 
@@ -101,7 +101,7 @@ The high-coverage rule (6.9% cut-off, based on an assumed 10:1 cost of a missed 
 | Test.csv forecast | [`data/test_predictions.csv`](data/test_predictions.csv) |
 
 ```
-Auto-Insurance-Claim-Predictor/
+Moto-Insurance-Claim-Predictor/
 ├── data/            source CSVs and the Test.csv forecast
 ├── notebooks/       analysis notebook and the script that generates it
 ├── src/             config, cleaning rules, transformers, pipeline, evaluation helpers, retraining CLI
@@ -119,8 +119,8 @@ Auto-Insurance-Claim-Predictor/
 You need Python 3.12. Node.js is only needed to rebuild the slide deck.
 
 ```bash
-git clone https://github.com/dougieboat/Auto-Insurance-Claim-Predictor.git
-cd Auto-Insurance-Claim-Predictor
+git clone https://github.com/dougieboat/Moto-Insurance-Claim-Predictor.git
+cd Moto-Insurance-Claim-Predictor
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt

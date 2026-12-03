@@ -129,7 +129,8 @@ function chartStyle(extra = {}) {
 // 5. Data and cleaning (O1) -------------------------------------------------------------------
 {
   const s = titled("Messy records, fixed with transparent rules", "Same histograms before (grey) and after (blue) cleaning", "O1");
-  s.addImage({ path: FIG("histograms_before_after.png"), x: M, y: 1.65, w: 9.0, h: 3.7 });
+  s.addImage({ path: FIG("histograms_before_after.png"), x: M, y: 1.65, w: 9.0, h: 3.7,
+    altText: "Histograms of age, policies held, policy duration and start month, before (grey) and after (blue) cleaning, on the same bins and axes" });
   s.addText(`Only Age changes: impossible values removed, skew from ${R.age_skew.before.toFixed(1)} to ${R.age_skew.after.toFixed(2)}. `
             + `${R.location.states_before} raw State values became ${R.location.states_after} real States via the official LGA list.`,
             { x: M, y: 5.5, w: 9.0, h: 1.2, fontFace: BODY, fontSize: 17, color: INK, valign: "top", margin: 0, isTextBox: true });
