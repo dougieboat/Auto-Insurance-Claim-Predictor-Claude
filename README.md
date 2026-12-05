@@ -28,8 +28,8 @@ The workflow covers data auditing and cleaning (with before and after histograms
 
 - **Check a Customer:** enter one customer's details to see the claim likelihood, how it compares with the average customer, the tier, a suggested action and the main reasons for the estimate. The LGA list follows the chosen State, and optional fields appear only when needed.
 - **Forecast a Portfolio:** upload a CSV in the `Test.csv` layout, or use the sample, to get the expected number of claims with a likely range, a breakdown by product and start month, and a downloadable file. Files are checked for required columns, size and readable dates.
-- **Model Performance:** holdout results in plain English, the flagging rules, and the claim rate by risk decile.
-- **About and Glossary:** how to use the tool, plain-English terms and its limits.
+- **Model Performance:** how the model did on the holdout set, the flagging rules, and the claim rate by risk decile.
+- **About and Glossary:** how to use the tool, the key terms and its limits.
 - **Sidebar:** choose the balanced or high-coverage flagging rule, or set a custom cut-off.
 
 ## Data Source
@@ -55,9 +55,9 @@ The data comes from the Zindi AutoInland Vehicle Insurance Claim Challenge and i
 - **The forecast adds up (O4).** On the holdout set it forecast 311 claims (likely range 282 to 340) and 291 happened. An out-of-time test shows drift: late-year starts were under-forecast (7.0% predicted against 9.4% actual).
 - **New customers (O5).** The 1,202 `Test.csv` customers are expected to produce about 139 claims in the next three months (likely range 119 to 159).
 
-**Recommendations:** plan claims capacity from the forecast (R1), run a claims-readiness list for flagged customers (R2), give high-demand products and fleet customers dedicated capacity (R3), fix data capture at the point of sale (R4), put the app in the hands of claims and finance teams (R5), and compare forecast and actual claims monthly with regular retraining (R6). Each recommendation is traced to its insight and objective in the notebook (Section 14), the slides and the PDF report.
+**Recommendations:** plan claims capacity from the forecast (R1), run a claims-readiness list for flagged customers (R2), give high-demand products and fleet customers dedicated capacity (R3), fix data capture at the point of sale (R4), put the app in the hands of claims and finance teams (R5), and compare forecast and actual claims monthly with regular retraining (R6). Each recommendation is traced to its insight and objective in the notebook (Insights and Recommendations), the slides and the PDF report.
 
-## Chosen Model & Plain-English Metrics
+## Chosen Model & Metrics
 
 **Model:** HistGradientBoosting (gradient-boosted decision trees) with sigmoid probability calibration, inside one scikit-learn / imbalanced-learn pipeline that also holds the cleaning rules: [`model/claim_model.joblib`](model/claim_model.joblib).
 

@@ -118,7 +118,7 @@ function chartStyle(extra = {}) {
 
 // 4. Key terms --------------------------------------------------------------------------------
 {
-  const s = titled("Key terms in plain English");
+  const s = titled("Key terms");
   const cw = 2.85, ch = 2.4, gx = 0.2;
   N.deck.terms.forEach(([h, b], i) => {
     const col = i % 4, row = Math.floor(i / 4);

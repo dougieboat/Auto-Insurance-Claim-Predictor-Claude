@@ -412,7 +412,7 @@ bullets(["<b>Check a Customer:</b> enter one customer's details (the LGA list fo
          "suggested action and the main reasons for the estimate.",
          "<b>Forecast a Portfolio:</b> upload a CSV in the Test.csv layout, or use the sample, to get the expected "
          "number of claims with a likely range, a breakdown by product and start month, and a downloadable file.",
-         "<b>Model Performance:</b> holdout results in plain English, the flagging rules and the decile table.",
+         "<b>Model Performance:</b> how the model did on the holdout set, the flagging rules and the decile table.",
          "<b>Sidebar:</b> choose the balanced or high-coverage flagging rule, or set a custom cut-off."])
 
 # ---------------------------------------------------------------------------

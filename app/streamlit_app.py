@@ -93,7 +93,7 @@ def raw_policy(v):
 
 
 def reasons(values, p):
-    """Plain-English drivers: swap one input at a time for its typical value and re-score."""
+    """Main reasons for one score: swap one input at a time for its typical value and re-score."""
     t = meta["typical_policy"]
     typical = {
         "ProductName": {"product": t["ProductName"]},
