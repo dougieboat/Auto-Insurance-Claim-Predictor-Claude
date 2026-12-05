@@ -18,8 +18,8 @@ N_FOLDS = 5
 
 # Columns produced by the cleaning step and consumed by the model.
 # Policy_Start_Quarter is engineered but never used: it repeats Policy_Start_Month
-# (very high VIF, notebook Section 8). Whether Policy_Start_Month itself is used is
-# decided by the out-of-time check in notebook Section 10 and stored in the metadata.
+# (very high VIF, see Multicollinearity in the notebook). Whether Policy_Start_Month itself
+# is used is decided by the notebook's out-of-time check and stored in the metadata.
 BASE_NUMERIC_FEATURES = ["No_Pol", "Policy_Duration_Days"]
 MONTH_FEATURE = "Policy_Start_Month"
 AGE_FEATURES = ["Age", "Gender"]  # Gender is needed to impute Age per segment

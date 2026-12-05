@@ -138,13 +138,15 @@ Run the tests:
 pytest
 ```
 
-Re-run the analysis notebook (writes the model, figures and `docs/results.json`):
+The notebook runs on its own: download just the `.ipynb` file, open it in Jupyter or Google Colab and run all cells (it reads the data from this repository, so it needs an internet connection). Run from inside `notebooks/` in a cloned copy, it also refreshes the figures, `docs/results.json`, `data/test_predictions.csv` and `model/model_metadata.json`:
 
 ```bash
-jupyter nbconvert --to notebook --execute --inplace notebooks/auto_insurance_claim_prediction.ipynb
+cd notebooks
+jupyter nbconvert --to notebook --execute --inplace auto_insurance_claim_prediction.ipynb
+cd ..
 ```
 
-Retrain and save the model with the tuned settings:
+Then rebuild the app's model file from those settings:
 
 ```bash
 python -m src.train

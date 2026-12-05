@@ -1,9 +1,9 @@
 """Reproducible command-line training script.
 
-Re-trains the final pipeline chosen in the notebook. The model, imbalance strategy,
-tuned hyperparameters, whether the start month is used, and the calibration method
-are read from model/model_metadata.json. Data is loaded straight from this
-repository's GitHub raw URLs, split with the same group-aware 80/20 split as the
+Retrains the final pipeline chosen in the notebook and saves it for the app. The model,
+imbalance strategy, tuned hyperparameters, whether the start month is used, and the
+calibration method are read from model/model_metadata.json. Data is loaded straight from
+this repository's GitHub raw URLs, split with the same group-aware 80/20 split as the
 notebook (identical policies kept together), and the result is saved to model/.
 
 Usage (from the repository root):

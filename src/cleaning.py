@@ -48,7 +48,7 @@ MAKE_FIXES = {
 }
 # Placeholder text typed into the make field. These are not manufacturers, but they
 # are not random noise either: "." and "As Attached" policies claim at about 32-46%
-# (see notebook Section 4), so they are kept together as one labelled level instead
+# (see the vehicle section of the notebook), so they are kept together as one labelled level instead
 # of being blanked.
 PLACEHOLDER = "Placeholder Entry"
 MAKE_PLACEHOLDERS = {".", "As Attached", "Black", "Motorcycle"}

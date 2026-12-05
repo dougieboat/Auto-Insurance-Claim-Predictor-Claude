@@ -1,7 +1,7 @@
 // Builds presentation/AutoInland_Claim_Prediction.pptx (12 slides).
 // Numbers come from docs/results.json and model/model_metadata.json (written by the notebook);
 // objectives, insights and recommendations come from presentation/insights.json, which the
-// PDF report (docs/build_report.py) also uses, so the deck, report and notebook agree.
+// PDF report (docs/build_report.py) also uses.
 // Usage (from the repository root):  npm install --prefix presentation && node presentation/build_presentation.js
 
 const fs = require("fs");

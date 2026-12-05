@@ -2,8 +2,7 @@
 
 Numbers come from docs/results.json and model/model_metadata.json (both written by the
 notebook), charts from presentation/figures, and the objectives, insights and
-recommendations from presentation/insights.json (shared with the slide deck), so the
-report, the deck and the notebook always agree.
+recommendations from presentation/insights.json (shared with the slide deck).
 
 Usage (from the repository root):  python docs/build_report.py
 """
