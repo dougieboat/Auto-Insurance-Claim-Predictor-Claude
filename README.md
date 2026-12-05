@@ -103,7 +103,7 @@ The high-coverage rule (6.9% cut-off, based on an assumed 10:1 cost of a missed 
 ```
 Moto-Insurance-Claim-Predictor/
 ├── data/            source CSVs and the Test.csv forecast
-├── notebooks/       analysis notebook and the script that generates it
+├── notebooks/       analysis notebook
 ├── src/             config, cleaning rules, transformers, pipeline, evaluation helpers, retraining CLI
 ├── model/           saved joblib pipeline and metadata
 ├── app/             Streamlit app
@@ -141,7 +141,6 @@ pytest
 Re-run the analysis notebook (writes the model, figures and `docs/results.json`):
 
 ```bash
-python notebooks/build_notebook.py
 jupyter nbconvert --to notebook --execute --inplace notebooks/auto_insurance_claim_prediction.ipynb
 ```
 
