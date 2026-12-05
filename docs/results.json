@@ -183,6 +183,10 @@
       "roc_auc": 0.8249
     }
   },
+  "skew_test": {
+    "Standard scaling": 0.3364,
+    "Yeo-Johnson transform": 0.3342
+  },
   "out_of_time": [
     {
       "start month used": true,

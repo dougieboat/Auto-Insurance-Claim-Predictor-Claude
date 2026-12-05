@@ -8,3 +8,4 @@ venv/
 *.log
 node_modules/
 catboost_info/
+notebooks/outputs/
